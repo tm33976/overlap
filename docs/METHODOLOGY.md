@@ -177,7 +177,7 @@ Offline pipeline (Node 24 scripts, cached HTTP)
 - **Rules first** keeps every email truthful, instant and free.
 - The email-pattern and normalisation modules are **plain TypeScript, shared by the app and the pipeline.** Node 24 runs them directly, so the website and the scripts can never disagree.
 
-Tests cover the parser (including a small-caps PDF regression), the ranking and the composer, and CI-style lint and build checks pass.
+Tests cover the parser (including a small-caps PDF regression), the ranking and the composer. A GitHub Actions workflow runs lint, the tests and a production build on every push.
 
 ## 7. Costs
 
