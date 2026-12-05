@@ -113,7 +113,7 @@ export const useStore = create<State>()(
               ...s.outreach,
               [personId]: withEvent(
                 { ...o, stage: o.stage === "to-send" ? "sent" : o.stage, sentAt: o.sentAt ?? at, sentTo: to, sentVia: via, followUpAt },
-                { at, kind: "sent", text: `Test email sent to ${to} via ${via}`, link },
+                { at, kind: "sent", text: `Test email (addressed to ${to}) via ${via}`, link },
               ),
             },
           };

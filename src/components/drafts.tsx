@@ -109,14 +109,14 @@ function DraftsHeader({ list }: { list: Draft[] }) {
       const data = await res.json().catch(() => ({}));
       if (res.ok) {
         ok++;
-        markSent(d.personId, { at: Date.now(), to: data.deliveredTo, via: data.mode === "smtp" ? "your SMTP" : "Ethereal test inbox", link: data.previewUrl ?? undefined });
+        markSent(d.personId, { at: Date.now(), to: data.deliveredTo, via: data.mode === "smtp" ? "your SMTP" : "the Ethereal sandbox (never delivered)", link: data.previewUrl ?? undefined });
       } else {
         toast(data.error ?? "A test send failed.", "error");
         break;
       }
     }
     setSending(false);
-    if (ok) toast(`${ok} test email${ok > 1 ? "s" : ""} sent to ${settings.testInbox}. Nothing went to founders.`, "success");
+    if (ok) toast(`${ok} test email${ok > 1 ? "s" : ""} sent. Nothing went to founders.`, "success");
   };
 
   return (
@@ -177,8 +177,12 @@ function Editor({ draft, person, company }: { draft: Draft; person: Person; comp
       const res = await fetch("/api/send", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ to: target, subject: draft.subject, body: draft.body, fromName: profile.name, intendedFor: { name: person.name, email: to } }) });
       const data = await res.json();
       if (!res.ok) throw new Error(data.error ?? "Send failed");
-      markSent(person.id, { at: Date.now(), to: data.deliveredTo, via: data.mode === "smtp" ? "your SMTP" : "Ethereal test inbox", link: data.previewUrl ?? undefined });
-      toast(`Test email delivered to ${data.deliveredTo}. ${person.firstName} received nothing.`, "success", data.previewUrl ? { label: "Open the delivered email", href: data.previewUrl } : undefined);
+      markSent(person.id, { at: Date.now(), to: data.deliveredTo, via: data.mode === "smtp" ? "your SMTP" : "the Ethereal sandbox (never delivered)", link: data.previewUrl ?? undefined });
+      toast(
+        data.mode === "smtp" ? `Test email sent to your inbox (${data.deliveredTo}). ${person.firstName} received nothing.` : `Test email captured by the Ethereal sandbox. Nothing was delivered to anyone, including ${person.firstName}.`,
+        "success",
+        data.previewUrl ? { label: "See the email exactly as sent", href: data.previewUrl } : undefined,
+      );
     } catch (e) {
       toast(e instanceof Error ? e.message : "Send failed", "error");
     } finally {
@@ -254,7 +258,7 @@ function Editor({ draft, person, company }: { draft: Draft; person: Person; comp
             <ShieldCheck className="size-4 shrink-0" />
             {settings.testInbox ? (
               <span>
-                Test mode: sends go to <b>{settings.testInbox}</b>, never to {person.firstName}.
+                Test mode: nothing ever goes to {person.firstName}. &ldquo;Send test&rdquo; uses a sandbox inbox (or your own SMTP if configured); &ldquo;Open in Gmail&rdquo; addresses it to <b>{settings.testInbox}</b>.
               </span>
             ) : (
               <span className="flex flex-1 flex-wrap items-center gap-2">

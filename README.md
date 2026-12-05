@@ -6,8 +6,8 @@ Upload your CV. Overlap reads your school, past companies, skills, projects and 
 
 Built by Tushar Mishra for the Proofr founding engineer assignment, using [Mapped](https://mpped.com) as the reference. Not affiliated with Mapped.
 
-- **Live app:** https://overlap-proofr.vercel.app
-- **Database and sources:** https://overlap-proofr.vercel.app/data
+- **Live app:** https://overlap-proofr-seven.vercel.app
+- **Database and sources:** https://overlap-proofr-seven.vercel.app/data
 - **Methodology:** [docs/METHODOLOGY.md](docs/METHODOLOGY.md) (also shared as a Google Doc)
 
 ## What it does
