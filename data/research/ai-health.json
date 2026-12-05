@@ -1,0 +1,667 @@
+{
+  "batch": "ai-health",
+  "researchedAt": "2026-12-06",
+  "companies": [
+    {
+      "name": "Sarvam AI",
+      "website": "https://www.sarvam.ai",
+      "emailDomain": "sarvam.ai",
+      "oneLiner": "Builds full-stack sovereign AI for India: Indic language, speech and vision models plus enterprise and government AI platforms.",
+      "hq": "Bengaluru",
+      "globalHq": null,
+      "founded": 2023,
+      "status": "private",
+      "stage": "Series B (2026)",
+      "headcount": null,
+      "notes": "Founded August 2023. Became a unicorn in June 2026: HCLTech ($150M) led a $234M first close of a $300M Series B at a $1.5B post-money valuation; an Nvidia-led ~Rs 698 Cr (~$75M) extension was reported from regulatory filings in Aug 2026. Mint and Business Today describe Pratyush Kumar as CEO; the company site lists both founders simply as co-founders. Sources differ on Pratyush Kumar's PhD institution; Business Standard says ETH Zurich (2014).",
+      "sources": [
+        { "url": "https://www.sarvam.ai/about-us", "title": "About us | Sarvam AI", "supports": "founders, founding date (Aug 2023), Bengaluru address, investors" },
+        { "url": "https://www.sarvam.ai/announcing-series-b", "title": "Sarvam raises $300M Series B | Sarvam AI", "supports": "Series B first close $234M at $1.5B valuation (Jun 2026), co-founder titles" },
+        { "url": "https://techcrunch.com/2026/06/15/sarvam-becomes-indias-newest-ai-unicorn-with-234-million-funding-round-led-by-hcltech/", "title": "Sarvam becomes India's newest AI unicorn with $234 million funding round led by HCLTech | TechCrunch", "supports": "unicorn status, Bengaluru base, earlier $41M seed + Series A" },
+        { "url": "https://www.thehindubusinessline.com/companies/sarvam-raises-75-million-from-nvidia-gaja-capital-indigo-ventures-in-series-b/article71309645.ece", "title": "Sarvam raises $75 million from Nvidia, Gaja Capital, Indigo Ventures in Series B | BusinessLine", "supports": "Nvidia-led Series B extension (Aug 2026)" },
+        { "url": "https://www.business-standard.com/companies/start-ups/sarvam-ai-story-history-founders-pratyush-kumar-vivek-raghavan-126021900804_1.html", "title": "How two engineers built Sarvam AI from an idea to a summit showcase | Business Standard", "supports": "founders' education and careers, Bengaluru HQ, founding year" },
+        { "url": "https://www.livemint.com/ai/artificial-intelligence/sarvam-to-launch-chatgpt-like-app-with-limited-access-soon-11771514340238.html", "title": "Sarvam to launch ChatGPT-like app with limited access soon | Mint", "supports": "Pratyush Kumar as chief executive, Vivek Raghavan as co-founder" },
+        { "url": "https://www.businesstoday.in/technology/news/story/meet-the-minds-behind-sarvam-ai-how-pratyush-kumar-and-vivek-raghavan-are-building-indias-sovereign-ai-stack-515472-2026-02-10", "title": "Meet the minds behind Sarvam AI | Business Today", "supports": "Pratyush Kumar CEO role and degrees, Vivek Raghavan CMU PhD and Magma role" },
+        { "url": "https://www.bvp.com/news/sarvam-ai-building-sovereign-ai-for-india", "title": "Sarvam AI: Building sovereign AI for India | Bessemer Venture Partners", "supports": "Pratyush Kumar co-founded AI4Bharat at IIT Madras" }
+      ],
+      "founders": [
+        {
+          "name": "Pratyush Kumar",
+          "role": "Co-founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Bombay (IIT Bombay)", "degree": "B.Tech", "field": "Electrical and Electronics Engineering", "endYear": null, "source": "https://www.businesstoday.in/technology/news/story/meet-the-minds-behind-sarvam-ai-how-pratyush-kumar-and-vivek-raghavan-are-building-indias-sovereign-ai-stack-515472-2026-02-10" },
+            { "school": "ETH Zurich", "degree": "PhD", "field": "Computer Engineering", "endYear": 2014, "source": "https://www.business-standard.com/companies/start-ups/sarvam-ai-story-history-founders-pratyush-kumar-vivek-raghavan-126021900804_1.html" }
+          ],
+          "experience": [
+            { "company": "IBM Research", "role": "Research Scientist", "source": "https://www.business-standard.com/companies/start-ups/sarvam-ai-story-history-founders-pratyush-kumar-vivek-raghavan-126021900804_1.html" },
+            { "company": "Microsoft Research", "role": null, "source": "https://www.business-standard.com/companies/start-ups/sarvam-ai-story-history-founders-pratyush-kumar-vivek-raghavan-126021900804_1.html" },
+            { "company": "IIT Madras", "role": "Faculty (2018-2021), later adjunct faculty", "source": "https://www.business-standard.com/companies/start-ups/sarvam-ai-story-history-founders-pratyush-kumar-vivek-raghavan-126021900804_1.html" },
+            { "company": "AI4Bharat", "role": "Co-founder", "source": "https://www.bvp.com/news/sarvam-ai-building-sovereign-ai-for-india" },
+            { "company": "One Fourth Labs", "role": "Co-founder", "source": "https://www.businesstoday.in/technology/news/story/meet-the-minds-behind-sarvam-ai-how-pratyush-kumar-and-vivek-raghavan-are-building-indias-sovereign-ai-stack-515472-2026-02-10" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Co-founded AI4Bharat at IIT Madras, India's leading open-source Indic-language AI initiative, before starting Sarvam.", "source": "https://www.bvp.com/news/sarvam-ai-building-sovereign-ai-for-india" },
+            { "text": "Taught at IIT Madras (2018-2021) after research stints at IBM Research and Microsoft Research.", "source": "https://www.business-standard.com/companies/start-ups/sarvam-ai-story-history-founders-pratyush-kumar-vivek-raghavan-126021900804_1.html" },
+            { "text": "At the India AI Impact Summit 2026 he argued Indian AI must move 'beyond English', with benchmarks reflecting local voice and context.", "source": "https://www.business-standard.com/companies/start-ups/sarvam-ai-story-history-founders-pratyush-kumar-vivek-raghavan-126021900804_1.html" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Vivek Raghavan",
+          "role": "Co-founder",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Delhi (IIT Delhi)", "degree": null, "field": "Electrical and Electronics Engineering", "endYear": null, "source": "https://www.business-standard.com/companies/start-ups/sarvam-ai-story-history-founders-pratyush-kumar-vivek-raghavan-126021900804_1.html" },
+            { "school": "Carnegie Mellon University (CMU)", "degree": "PhD", "field": "Electrical and Computer Engineering", "endYear": null, "source": "https://www.businesstoday.in/technology/news/story/meet-the-minds-behind-sarvam-ai-how-pratyush-kumar-and-vivek-raghavan-are-building-indias-sovereign-ai-stack-515472-2026-02-10" }
+          ],
+          "experience": [
+            { "company": "Mojave (EDA startup)", "role": "Founder", "source": "https://www.business-standard.com/companies/start-ups/sarvam-ai-story-history-founders-pratyush-kumar-vivek-raghavan-126021900804_1.html" },
+            { "company": "Magma Design Automation", "role": "Vice President", "source": "https://www.businesstoday.in/technology/news/story/meet-the-minds-behind-sarvam-ai-how-pratyush-kumar-and-vivek-raghavan-are-building-indias-sovereign-ai-stack-515472-2026-02-10" },
+            { "company": "Unique Identification Authority of India (UIDAI / Aadhaar)", "role": "Chief Product Manager & Biometric Architect", "source": "https://www.business-standard.com/companies/start-ups/sarvam-ai-story-history-founders-pratyush-kumar-vivek-raghavan-126021900804_1.html" },
+            { "company": "EkStep Foundation", "role": "Chief AI Evangelist", "source": "https://www.business-standard.com/companies/start-ups/sarvam-ai-story-history-founders-pratyush-kumar-vivek-raghavan-126021900804_1.html" },
+            { "company": "Nilekani Centre at AI4Bharat, IIT Madras", "role": "Chief Mentor", "source": "https://www.business-standard.com/companies/start-ups/sarvam-ai-story-history-founders-pratyush-kumar-vivek-raghavan-126021900804_1.html" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "As UIDAI's chief product manager and biometric architect he helped design and scale Aadhaar, from the first number to the billionth enrolment.", "source": "https://www.business-standard.com/companies/start-ups/sarvam-ai-story-history-founders-pratyush-kumar-vivek-raghavan-126021900804_1.html" },
+            { "text": "Started two chip-design (EDA) software companies after CMU; the first was acquired and Nvidia was an early customer of the second, Mojave.", "source": "https://www.business-standard.com/companies/start-ups/sarvam-ai-story-history-founders-pratyush-kumar-vivek-raghavan-126021900804_1.html" },
+            { "text": "Volunteered as CTO of Team Indus (India's Google Lunar X Prize entry) and oversaw the Supreme Court's SUVAS judgment-translation rollout.", "source": "https://www.business-standard.com/companies/start-ups/sarvam-ai-story-history-founders-pratyush-kumar-vivek-raghavan-126021900804_1.html" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    },
+    {
+      "name": "Composio",
+      "website": "https://composio.dev",
+      "emailDomain": "composio.dev",
+      "oneLiner": "Integration and skills infrastructure that lets AI agents securely use thousands of business apps and learn from usage.",
+      "hq": "Bengaluru",
+      "globalHq": "San Francisco",
+      "founded": 2023,
+      "status": "private",
+      "stage": "Series A (2025)",
+      "headcount": "~25 (Jan 2026)",
+      "notes": "Indian-founded (both founders are IIT Bombay 2017 CS graduates) and started in Bengaluru in 2023; now headquartered in San Francisco with an engineering team in Bengaluru. Legal entity reported as Sampark Inc. Latest disclosed round: $25M Series A led by Lightspeed (Jul 2025), ~$29M total; no 2026 round found. composio.dev is confirmed as the corporate email domain on a co-founder's personal site.",
+      "sources": [
+        { "url": "https://entrackr.com/news/agentic-ai-startup-composio-raises-25-mn-led-by-lightspeed-9525112", "title": "Agentic AI startup Composio raises $25 Mn led by Lightspeed | Entrackr", "supports": "founding year 2023, founders, San Francisco and Bengaluru base, Soham Ganatra CEO" },
+        { "url": "https://www.prnewswire.com/news-releases/composio-raises-29m-to-solve-ais-learning-problem-building-skills-that-actually-improve-over-time-302510684.html", "title": "Composio Raises $29M to Solve AI's Learning Problem | PR Newswire", "supports": "Series A $25M led by Lightspeed, $29M total" },
+        { "url": "https://www.cnbctv18.com/business/startup/composio-raises-25-million-dollars-to-build-learning-ai-for-enterprise-automation-19641586.htm", "title": "Composio raises $25 million to build learning AI for enterprise automation | CNBC TV18", "supports": "headquartered in San Francisco and Bengaluru" },
+        { "url": "https://acr.iitbombay.org/allstory/alumni-startup-spotlight-2/", "title": "Alumni Startup Spotlight | IIT Bombay", "supports": "both founders B.Tech CSE IIT Bombay 2017" },
+        { "url": "https://www.forbesindia.com/article/30-under-30-2026/soham-ganatra-making-machines-that-learn-from-mistakes/2990590/1", "title": "Soham Ganatra: Making machines that learn from mistakes | Forbes India 30 Under 30 2026", "supports": "Forbes India 30 Under 30 listing, ~25 employees, founded 2023" },
+        { "url": "https://www.forbesindia.com/article/30-under-30-2026/talent-may-eventually-decide-who-wins-the-ai-race-composio-co-founder/2990635/1", "title": "Talent may eventually decide who wins the AI race: Composio co-founder | Forbes India", "supports": "Soham Ganatra was first employee at Bureau" },
+        { "url": "https://kvaidya.com/", "title": "Karan Vaidya (personal site)", "supports": "Karan Vaidya CTO role, Rubrik, X and GitHub links, composio.dev email domain" },
+        { "url": "https://theneonshow.buzzsprout.com/1601695/episodes/20119008-mcp-vs-cli-how-ai-agents-should-really-use-your-apps-karan-vaidya-composio", "title": "MCP vs CLI: How AI Agents Should Really Use Your Apps | Karan Vaidya, Composio | The Neon Show (Nov 2026)", "supports": "Karan Vaidya's Rubrik and Nirvana roles, Bengaluru origins, Physics Olympiad, Jaipur" },
+        { "url": "https://amangoeliitb.medium.com/building-the-future-of-customer-experience-together-b11e47e9e863", "title": "Building the future of Customer Experience, together | Aman Goel (Cogno AI co-founder)", "supports": "Soham Ganatra co-founded Cogno AI, later acquired by Exotel" },
+        { "url": "https://siliconangle.com/2025/07/22/composio-raises-25m-funding-ease-ai-agent-development/", "title": "Composio raises $25M in funding to ease AI agent development | SiliconANGLE", "supports": "legal name Sampark Inc." }
+      ],
+      "founders": [
+        {
+          "name": "Soham Ganatra",
+          "role": "Co-founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Bombay (IIT Bombay)", "degree": "B.Tech", "field": "Computer Science and Engineering", "endYear": 2017, "source": "https://acr.iitbombay.org/allstory/alumni-startup-spotlight-2/" }
+          ],
+          "experience": [
+            { "company": "Cogno AI", "role": "Co-founder", "source": "https://amangoeliitb.medium.com/building-the-future-of-customer-experience-together-b11e47e9e863" },
+            { "company": "Bureau", "role": "First employee", "source": "https://www.forbesindia.com/article/30-under-30-2026/talent-may-eventually-decide-who-wins-the-ai-race-composio-co-founder/2990635/1" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Named to Forbes India 30 Under 30 (2026).", "source": "https://www.forbesindia.com/article/30-under-30-2026/soham-ganatra-making-machines-that-learn-from-mistakes/2990590/1" },
+            { "text": "Was the first employee at risk/fraud startup Bureau for about three years, through its Series B; integration pain there led to Composio.", "source": "https://www.forbesindia.com/article/30-under-30-2026/talent-may-eventually-decide-who-wins-the-ai-race-composio-co-founder/2990635/1" },
+            { "text": "Co-founded Cogno AI with Aman Goel while finishing IIT Bombay in 2017; he left in 2019, and Exotel later acquired the company.", "source": "https://amangoeliitb.medium.com/building-the-future-of-customer-experience-together-b11e47e9e863" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Karan Vaidya",
+          "role": "Co-founder & CTO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Bombay (IIT Bombay)", "degree": "B.Tech", "field": "Computer Science and Engineering", "endYear": 2017, "source": "https://acr.iitbombay.org/allstory/alumni-startup-spotlight-2/" }
+          ],
+          "experience": [
+            { "company": "Rubrik", "role": null, "source": "https://theneonshow.buzzsprout.com/1601695/episodes/20119008-mcp-vs-cli-how-ai-agents-should-really-use-your-apps-karan-vaidya-composio" },
+            { "company": "Nirvana Insurance", "role": "Second employee; led telematics-provider integrations team", "source": "https://theneonshow.buzzsprout.com/1601695/episodes/20119008-mcp-vs-cli-how-ai-agents-should-really-use-your-apps-karan-vaidya-composio" }
+          ],
+          "hometown": { "place": "Jaipur, Rajasthan", "source": "https://theneonshow.buzzsprout.com/1601695/episodes/20119008-mcp-vs-cli-how-ai-agents-should-really-use-your-apps-karan-vaidya-composio" },
+          "facts": [
+            { "text": "Met co-founder Soham Ganatra at a Physics Olympiad camp; they were later batchmates and wingmates at IIT Bombay.", "source": "https://theneonshow.buzzsprout.com/1601695/episodes/20119008-mcp-vs-cli-how-ai-agents-should-really-use-your-apps-karan-vaidya-composio" },
+            { "text": "Composio began in Bengaluru in 2023 building coding agents to automate integration work, then pivoted to tool infrastructure for all agents.", "source": "https://theneonshow.buzzsprout.com/1601695/episodes/20119008-mcp-vs-cli-how-ai-agents-should-really-use-your-apps-karan-vaidya-composio" },
+            { "text": "Was the second hire at Nirvana Insurance, where building telematics integrations showed him the problem Composio now solves.", "source": "https://theneonshow.buzzsprout.com/1601695/episodes/20119008-mcp-vs-cli-how-ai-agents-should-really-use-your-apps-karan-vaidya-composio" }
+          ],
+          "links": { "website": "https://kvaidya.com/", "x": "https://x.com/KaranVaidya6", "github": "https://github.com/kaavee315" }
+        }
+      ]
+    },
+    {
+      "name": "Bolna",
+      "website": "https://www.bolna.ai",
+      "emailDomain": "bolna.ai",
+      "oneLiner": "Self-serve voice AI orchestration platform for Indian enterprises to build, deploy and monitor multilingual calling agents.",
+      "hq": "Bengaluru",
+      "globalHq": null,
+      "founded": 2024,
+      "status": "private",
+      "stage": "Seed (2026)",
+      "headcount": "~21 (YC profile, 2026)",
+      "notes": "Y Combinator Fall 2025 company based in Bengaluru. Raised a $6.3M seed led by General Catalyst (Jan 2026); no later round found. Reported 1,050+ paying customers and 200,000+ calls/day at the time of the seed.",
+      "sources": [
+        { "url": "https://www.bolna.ai/newsroom/bolna-bags-63-million-seed-funding-led-by-general-catalyst-to-build-indias-voice-ai-platform", "title": "Bolna bags $6.3 million seed funding led by General Catalyst | Bolna", "supports": "founded 2024, Bengaluru, seed round, founder titles" },
+        { "url": "https://www.ycombinator.com/companies/bolna-ai", "title": "Bolna AI | Y Combinator", "supports": "YC F25, founders, Bengaluru location, team size 21, Prateek's prior companies" },
+        { "url": "https://techcrunch.com/2026/01/20/bolna-nabs-6-3-million-from-general-catalyst-for-its-india-focused-voice-orchestration-platform/", "title": "Bolna nabs $6.3M from General Catalyst | TechCrunch", "supports": "seed round, YC rejected the founders five times" },
+        { "url": "https://inc42.com/buzz/voice-ai-startup-bolna-raises-inr-57-cr-to-deepen-tech-stack/", "title": "Voice AI Startup Bolna Raises INR 57 Cr To Deepen Tech Stack | Inc42", "supports": "founded early 2024, Prateek Sachan IIT Delhi alumnus" },
+        { "url": "https://yourstory.com/2025/11/bengaluru-startup-bolna-ai-voice-infrastructure-enterprises-indian-languages", "title": "Bolna AI is building voice infrastructure for enterprises across Indian languages | YourStory", "supports": "Maitreya Wagh IIT Delhi, Bain, Probo; Prateek Sachan's Zomato, BrowserStack, Atlassian background" },
+        { "url": "https://www.generalcatalyst.com/stories/seeding-the-future-with-bolna", "title": "Seeding the Future with Bolna | General Catalyst", "supports": "Maitreya at Datamuni and Bain; Prateek at Zomato and Atlassian" },
+        { "url": "https://www.ycombinator.com/founders/maitreya-wagh", "title": "Maitreya Wagh | Y Combinator", "supports": "CEO role, IIT Delhi alumnus, self-description" },
+        { "url": "https://www.ycombinator.com/founders/prateek-sachan", "title": "Prateek Sachan | Y Combinator", "supports": "CTO role, IIT Delhi, prior companies" }
+      ],
+      "founders": [
+        {
+          "name": "Maitreya Wagh",
+          "role": "Founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Delhi (IIT Delhi)", "degree": null, "field": null, "endYear": null, "source": "https://yourstory.com/2025/11/bengaluru-startup-bolna-ai-voice-infrastructure-enterprises-indian-languages" }
+          ],
+          "experience": [
+            { "company": "Bain & Company", "role": null, "source": "https://yourstory.com/2025/11/bengaluru-startup-bolna-ai-voice-infrastructure-enterprises-indian-languages" },
+            { "company": "Probo", "role": "Founder's office", "source": "https://yourstory.com/2025/11/bengaluru-startup-bolna-ai-voice-infrastructure-enterprises-indian-languages" },
+            { "company": "Datamuni", "role": null, "source": "https://www.generalcatalyst.com/stories/seeding-the-future-with-bolna" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Y Combinator rejected Bolna five times before admitting it to the Fall 2025 batch.", "source": "https://techcrunch.com/2026/01/20/bolna-nabs-6-3-million-from-general-catalyst-for-its-india-focused-voice-orchestration-platform/" },
+            { "text": "Describes himself as an 'Engineer turned Consultant turned AI Founder'.", "source": "https://www.ycombinator.com/founders/maitreya-wagh" },
+            { "text": "Saw at opinion-trading startup Probo how fast-growing companies struggled to scale customer communication, which led to Bolna.", "source": "https://yourstory.com/2025/11/bengaluru-startup-bolna-ai-voice-infrastructure-enterprises-indian-languages" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Prateek Sachan",
+          "role": "Founder & CTO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Delhi (IIT Delhi)", "degree": null, "field": null, "endYear": null, "source": "https://inc42.com/buzz/voice-ai-startup-bolna-raises-inr-57-cr-to-deepen-tech-stack/" }
+          ],
+          "experience": [
+            { "company": "Zomato", "role": null, "source": "https://www.ycombinator.com/founders/prateek-sachan" },
+            { "company": "Tata 1mg", "role": null, "source": "https://www.ycombinator.com/founders/prateek-sachan" },
+            { "company": "BrowserStack", "role": null, "source": "https://www.ycombinator.com/founders/prateek-sachan" },
+            { "company": "Atlassian", "role": null, "source": "https://www.ycombinator.com/founders/prateek-sachan" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Previously built and scaled systems at Zomato, Tata 1mg, BrowserStack and Atlassian.", "source": "https://www.ycombinator.com/founders/prateek-sachan" },
+            { "text": "Argues no single foundation model fits enterprise voice AI; Bolna's orchestration layer routes each call to the best-fit model.", "source": "https://www.bolna.ai/newsroom/bolna-bags-63-million-seed-funding-led-by-general-catalyst-to-build-indias-voice-ai-platform" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    },
+    {
+      "name": "Smallest.ai",
+      "website": "https://smallest.ai",
+      "emailDomain": "smallest.ai",
+      "oneLiner": "Builds small, low-latency speech models (TTS, STT, speech-to-speech) and a voice-agent platform for enterprise contact centres.",
+      "hq": "Bengaluru",
+      "globalHq": "San Francisco",
+      "founded": 2023,
+      "status": "private",
+      "stage": "Series A (2026)",
+      "headcount": null,
+      "notes": "Founding year conflicts: the company, Inc42 and AIM say 2023 (launched Oct 2023), while TechCrunch and BW Disrupt say 2024. Incorporated as Smallest Inc. and headquartered in San Francisco, with engineering in Bengaluru, where it started. Raised a $13M Series A led by Seligman Ventures (Jul 2026), >$21M total.",
+      "sources": [
+        { "url": "https://smallest.ai/blog/series-a-funding-13m-next-generation-voice-ai", "title": "Announcing our Series A funding | Smallest", "supports": "Series A $13M led by Seligman Ventures, >$21M total" },
+        { "url": "https://www.prnewswire.com/news-releases/smallestai-gets-21-million-in-funding-to-build-voice-4-0--the-next-generation-of-enterprise-voice-ai-302839266.html", "title": "Smallest.ai gets $21 Million in Funding to Build Voice 4.0 | PR Newswire", "supports": "San Francisco HQ, Series A (Jul 2026), CEO title" },
+        { "url": "https://inc42.com/buzz/smallest-ai-raises-8-mn-to-build-enterprise-grade-voice-ai/", "title": "smallest.ai Raises $8 Mn To Build Enterprise-Grade Voice AI | Inc42", "supports": "founded 2023 by Kamath and Mandloi, seed round" },
+        { "url": "https://entrackr.com/snippets/smallestai-raises-8-mn-in-seed-funding-led-by-sierra-ventures-10600511", "title": "Smallest.ai raises $8 Mn in seed funding led by Sierra Ventures | Entrackr", "supports": "San Francisco and Bengaluru base" },
+        { "url": "https://analyticsindiamag.com/deep-tech/meet-the-creators-of-indias-awaaz", "title": "Meet the Creators of India's AWAAZ | AIM", "supports": "launched October 2023, founders are IIT Guwahati alumni" },
+        { "url": "https://www.sierraventures.com/content/sierra-ventures-our-early-stage-investment-in-smallest-ai", "title": "Sierra Ventures: Our Early-Stage Investment in Smallest AI", "supports": "founders were classmates at IIT Guwahati" },
+        { "url": "https://smallest.ai/author/sudarshan-kamath", "title": "Sudarshan Kamath | Smallest", "supports": "co-founder & CEO, started in 2023, IIT Guwahati graduate" },
+        { "url": "https://smallest.ai/author/akshat-mandloi", "title": "Akshat Mandloi | Smallest", "supports": "co-founder & CTO, IIT Guwahati graduate, former senior data scientist" },
+        { "url": "https://siliconangle.com/2025/10/09/exclusive-voice-ai-developer-smallest-ai-nabs-8m-investment/", "title": "Exclusive: Voice AI developer Smallest.ai nabs $8M investment | SiliconANGLE", "supports": "CEO/CTO titles, both previously held engineering roles at Robert Bosch" },
+        { "url": "https://www.bwdisrupt.com/article/voice-ai-startup-smallest-ai-raises-8-mn-seed-funding-from-sierra-ventures-3one4-capital-others-574944", "title": "Voice AI Startup Smallest.ai Raises $8 Mn Seed Funding | BW Disrupt", "supports": "founders are former Robert Bosch engineers" },
+        { "url": "https://timesofindia.indiatimes.com/education/news/who-is-sudarshan-kamath-indian-origin-founder-offering-jobs-to-laid-off-meta-employees/articleshow/124807736.cms", "title": "Who is Sudarshan Kamath? | The Times of India", "supports": "Kamath's Toppr, Bosch and Vakilsearch roles, San Francisco base" },
+        { "url": "https://neon.fund/podcasts/the-first-ai-market-with-8-billion-potential-users-sudarshan-kamath-smallest-ai/", "title": "The First AI Market With 8 Billion Potential Users | Sudarshan Kamath | Neon Fund podcast (Mar 2026)", "supports": "Kamath's hometown (Pune), smallest.ai domain purchase, self-driving work" },
+        { "url": "https://inc42.com/startups/how-smallest-ai-is-leveraging-small-models-to-fix-voice-ais-latency-problem/", "title": "How Smallest.ai Is Leveraging Small Models To Fix Voice AI's Latency Problem | Inc42", "supports": "bootstrapped early days, rolled out in 2023" },
+        { "url": "https://techcrunch.com/2026/07/31/smallest-ai-raises-13m-to-build-ultra-fast-voice-ai-that-sounds-genuinely-human/", "title": "Smallest.ai raises $13M to build ultra-fast voice AI | TechCrunch", "supports": "Series A; states founded late 2024 (conflicting year)" }
+      ],
+      "founders": [
+        {
+          "name": "Sudarshan Kamath",
+          "role": "Co-founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": "San Francisco",
+          "education": [
+            { "school": "Indian Institute of Technology Guwahati (IIT Guwahati)", "degree": null, "field": null, "endYear": null, "source": "https://smallest.ai/author/sudarshan-kamath" }
+          ],
+          "experience": [
+            { "company": "Toppr", "role": "Associate Product Manager", "source": "https://timesofindia.indiatimes.com/education/news/who-is-sudarshan-kamath-indian-origin-founder-offering-jobs-to-laid-off-meta-employees/articleshow/124807736.cms" },
+            { "company": "Robert Bosch", "role": "Engineer", "source": "https://www.bwdisrupt.com/article/voice-ai-startup-smallest-ai-raises-8-mn-seed-funding-from-sierra-ventures-3one4-capital-others-574944" },
+            { "company": "Vakilsearch", "role": "Lead Product Manager", "source": "https://timesofindia.indiatimes.com/education/news/who-is-sudarshan-kamath-indian-origin-founder-offering-jobs-to-laid-off-meta-employees/articleshow/124807736.cms" }
+          ],
+          "hometown": { "place": "Pune, Maharashtra", "source": "https://neon.fund/podcasts/the-first-ai-market-with-8-billion-potential-users-sudarshan-kamath-smallest-ai/" },
+          "facts": [
+            { "text": "Bought the smallest.ai domain for about $100 while researching small models, before the company existed.", "source": "https://neon.fund/podcasts/the-first-ai-market-with-8-billion-potential-users-sudarshan-kamath-smallest-ai/" },
+            { "text": "Worked on real-time Level 3 self-driving models, distilling large models to run on vehicle hardware, which showed him how powerful small models can be.", "source": "https://neon.fund/podcasts/the-first-ai-market-with-8-billion-potential-users-sudarshan-kamath-smallest-ai/" },
+            { "text": "Started as an associate product manager at Toppr, which was later acquired for about $150M.", "source": "https://timesofindia.indiatimes.com/education/news/who-is-sudarshan-kamath-indian-origin-founder-offering-jobs-to-laid-off-meta-employees/articleshow/124807736.cms" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Akshat Mandloi",
+          "role": "Co-founder & CTO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Guwahati (IIT Guwahati)", "degree": null, "field": null, "endYear": null, "source": "https://smallest.ai/author/akshat-mandloi" }
+          ],
+          "experience": [
+            { "company": "Robert Bosch", "role": "Engineer", "source": "https://siliconangle.com/2025/10/09/exclusive-voice-ai-developer-smallest-ai-nabs-8m-investment/" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "IIT Guwahati classmate of co-founder Sudarshan Kamath.", "source": "https://www.sierraventures.com/content/sierra-ventures-our-early-stage-investment-in-smallest-ai" },
+            { "text": "Leads research and engineering behind Smallest's Lightning TTS and Pulse STT models; previously a senior data scientist.", "source": "https://smallest.ai/author/akshat-mandloi" },
+            { "text": "The founders bootstrapped from bedrooms and cafes on their savings to build their first text-to-speech model.", "source": "https://inc42.com/startups/how-smallest-ai-is-leveraging-small-models-to-fix-voice-ais-latency-problem/" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    },
+    {
+      "name": "Gnani.ai",
+      "website": "https://www.gnani.ai",
+      "emailDomain": "gnani.ai",
+      "oneLiner": "Voice-first enterprise AI: proprietary Indic speech and language models powering voice agents, agent assist and voice biometrics.",
+      "hq": "Bengaluru",
+      "globalHq": null,
+      "founded": 2016,
+      "status": "private",
+      "stage": "Series B (2026)",
+      "headcount": null,
+      "notes": "Bengaluru-based; selected under the IndiaAI Mission to build sovereign voice foundation models. Raised a $10M first tranche of its Series B led by Aavishkaar Capital with Info Edge Ventures (Mar 2026). Entrackr reported FY25 revenue of Rs 53.87 Cr with a small net profit. Founded in 2016 by Gopalan and Nagaraj; Bharath Shankar is now also titled co-founder (Chief Product and Engineering Officer) but company materials name only the two as 2016 founders.",
+      "sources": [
+        { "url": "https://www.gnani.ai/about-us", "title": "About Gnani AI", "supports": "founded in Bengaluru in 2016, products" },
+        { "url": "https://www.business-standard.com/companies/start-ups/gnani-raises-10-mn-from-aavishkaar-info-edge-in-series-b-funding-round-126033100260_1.html", "title": "IndiaAI Mission startup Gnani raises $10 mn from Aavishkaar, Info Edge | Business Standard", "supports": "Series B, IndiaAI Mission, 5B-parameter voice model, co-founders" },
+        { "url": "https://www.moneycontrol.com/news/business/startup/gnani-ai-raises-10-million-from-aavishkaar-capital-info-edge-ventures-13875226.html", "title": "Gnani.ai raises $10 million from Aavishkaar Capital, Info Edge Ventures | Moneycontrol", "supports": "founder titles including Bharath Shankar as co-founder, founded 2016, Bengaluru" },
+        { "url": "https://entrackr.com/exclusive/exclusive-gnaniai-kicks-off-series-b-round-led-by-aavishkaar-capital-11433897", "title": "Gnani.ai raises $10 Mn in Series B round led by Aavishkaar Capital | Entrackr", "supports": "Series B, FY25 financials, founders" },
+        { "url": "https://www.gnani.ai/press-releases/gnani-ai-leadership-hires-after-series-b-first-tranche", "title": "Gnani AI accelerates growth with strategic leadership hires | Gnani AI", "supports": "Ganesh Gopalan co-founder & CEO (May 2026)" },
+        { "url": "https://www.gnani.ai/authors/ganesh-gopalan", "title": "Ganesh Gopalan | Gnani AI", "supports": "CEO role, Texas Instruments and IBM, ISB MBA, hobbies" },
+        { "url": "https://www.gnani.ai/authors/ananth-nagaraj", "title": "Ananth Nagaraj | Gnani AI", "supports": "CTO role, met Ganesh at Texas Instruments" },
+        { "url": "https://yourstory.com/2020/01/techie-tuesday-ananth-nagaraj-gnani-speech-recognition", "title": "[Techie Tuesday] Ananth Nagaraj, Gnani.ai | YourStory", "supports": "Ananth's education, career, hometown, founding story" }
+      ],
+      "founders": [
+        {
+          "name": "Ganesh Gopalan",
+          "role": "Co-founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": null,
+          "education": [
+            { "school": "Indian School of Business (ISB)", "degree": "MBA", "field": "Marketing and Technology", "endYear": null, "source": "https://www.gnani.ai/authors/ganesh-gopalan" }
+          ],
+          "experience": [
+            { "company": "Texas Instruments", "role": "Marketing Head", "source": "https://yourstory.com/2020/01/techie-tuesday-ananth-nagaraj-gnani-speech-recognition" },
+            { "company": "IBM", "role": null, "source": "https://www.gnani.ai/authors/ganesh-gopalan" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Was marketing head at Texas Instruments, where he met co-founder Ananth Nagaraj.", "source": "https://yourstory.com/2020/01/techie-tuesday-ananth-nagaraj-gnani-speech-recognition" },
+            { "text": "Says Gnani's 5B-parameter voice-to-voice model, launched at the India AI Impact Summit (Feb 2026), will expand to 14B and 70B versions.", "source": "https://www.business-standard.com/companies/start-ups/gnani-raises-10-mn-from-aavishkaar-info-edge-in-series-b-funding-round-126033100260_1.html" },
+            { "text": "Plays tennis and cricket and reads a lot of science fiction.", "source": "https://www.gnani.ai/authors/ganesh-gopalan" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Ananth Nagaraj",
+          "role": "Co-founder & CTO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": "Bengaluru",
+          "education": [
+            { "school": "Visvesvaraya Technological University (VTU)", "degree": "B.E.", "field": "Electronics and Communication", "endYear": null, "source": "https://yourstory.com/2020/01/techie-tuesday-ananth-nagaraj-gnani-speech-recognition" }
+          ],
+          "experience": [
+            { "company": "Kyocera Wireless", "role": "Engineer (4G communications stack)", "source": "https://yourstory.com/2020/01/techie-tuesday-ananth-nagaraj-gnani-speech-recognition" },
+            { "company": "Aricent Group", "role": "Signal Processing Engineer", "source": "https://yourstory.com/2020/01/techie-tuesday-ananth-nagaraj-gnani-speech-recognition" },
+            { "company": "Texas Instruments India", "role": "Led a team building 4G software", "source": "https://yourstory.com/2020/01/techie-tuesday-ananth-nagaraj-gnani-speech-recognition" },
+            { "company": "300 Feet Eco Solutions", "role": "Co-founder (part-time)", "source": "https://yourstory.com/2020/01/techie-tuesday-ananth-nagaraj-gnani-speech-recognition" }
+          ],
+          "hometown": { "place": "Bengaluru, Karnataka", "source": "https://yourstory.com/2020/01/techie-tuesday-ananth-nagaraj-gnani-speech-recognition" },
+          "facts": [
+            { "text": "A 2015 trip with a turmeric farmer who could not check crop prices online sparked the idea for vernacular voice tech.", "source": "https://yourstory.com/2020/01/techie-tuesday-ananth-nagaraj-gnani-speech-recognition" },
+            { "text": "Co-founded waste-management startup 300 Feet Eco Solutions in 2012 while working at Texas Instruments.", "source": "https://yourstory.com/2020/01/techie-tuesday-ananth-nagaraj-gnani-speech-recognition" },
+            { "text": "Gnani's first speech recognition engine was built for Kannada; the core IP took about two years.", "source": "https://yourstory.com/2020/01/techie-tuesday-ananth-nagaraj-gnani-speech-recognition" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Bharath Shankar",
+          "role": "Co-founder & Chief Product and Engineering Officer",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [],
+          "experience": [],
+          "hometown": null,
+          "facts": [
+            { "text": "Identified as Gnani.ai co-founder and chief product and engineering officer in Moneycontrol's Series B coverage (Mar 2026).", "source": "https://www.moneycontrol.com/news/business/startup/gnani-ai-raises-10-million-from-aavishkaar-capital-info-edge-ventures-13875226.html" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    },
+    {
+      "name": "Atomicwork",
+      "website": "https://www.atomicwork.com",
+      "emailDomain": "atomicwork.com",
+      "oneLiner": "AI-native IT service management platform that deploys governed AI agents to resolve employee IT and service requests.",
+      "hq": "Bengaluru",
+      "globalHq": "San Francisco",
+      "founded": 2022,
+      "status": "private",
+      "stage": "Series A (2025)",
+      "headcount": null,
+      "notes": "Founded Sep 2022; offices in San Francisco and Bengaluru (Reuters calls it San Francisco-based; some 2026 coverage says Palo Alto). $25M Series A co-led by Khosla Ventures and Z47 (Jan 2025; reported $150M valuation) plus an undisclosed Okta Ventures strategic investment (Sep 2025); ~$40M raised in total; no 2026 round found.",
+      "sources": [
+        { "url": "https://www.atomicwork.com/company/about", "title": "About Atomicwork", "supports": "co-founders and titles, prior roles, San Francisco and Bengaluru offices" },
+        { "url": "https://yourstory.com/2023/09/atomicwork-secures-11-million-seed-funding-round-matrix-partners-blume-storm-ventures", "title": "Atomicwork secures $11M in seed funding | YourStory", "supports": "founded Sep 2022, HQ San Francisco and Bengaluru, Minjar acquired by Nutanix, Freshworks founding team" },
+        { "url": "https://techcrunch.com/2023/09/04/atomicwork/", "title": "Atomicwork connects workers and their companies | TechCrunch", "supports": "founded Sep 2022, founders have known each other ~10 years" },
+        { "url": "https://www.globenewswire.com/news-release/2025/01/28/3016541/0/en/atomicwork-secures-25m-in-series-a-funding-to-transform-enterprise-it-with-agentic-ai.html", "title": "Atomicwork Secures $25M in Series A Funding | GlobeNewswire", "supports": "Series A led by Khosla Ventures and Z47" },
+        { "url": "https://www.reuters.com/technology/it-software-startup-atomicwork-raises-25-million-khosla-ventures-led-funding-2025-01-28/", "title": "IT software startup Atomicwork raises $25 million in Khosla Ventures-led funding round | Reuters", "supports": "San Francisco-based, reported $150M valuation" },
+        { "url": "https://www.prnewswire.com/news-releases/agentic-itsm-platform-atomicwork-announces-strategic-investment-from-okta-ventures-302558795.html", "title": "Agentic ITSM platform Atomicwork announces strategic investment from Okta Ventures | PR Newswire", "supports": "Okta Ventures investment (Sep 2025), >$40M raised" },
+        { "url": "https://thenextweb.com/news/atomicwork-governed-ai-workforce-enterprise-it", "title": "Atomicwork launches AI workers that IT departments can hire, budget, and audit | TNW (Jun 2026)", "supports": "2026 product direction, $40.3M raised, Palo Alto description" },
+        { "url": "https://www.peakxv.com/insight/freshworks-ipo-creating-a-kudumba-to-power-a-global-saas-powerhouse", "title": "Freshworks IPO: Creating a 'Kudumba' | Peak XV Partners", "supports": "Kiran Darisi Freshworks employee #5 and first VP Engineering; Parsuram employee #4, product designer" },
+        { "url": "https://www.atomicwork.com/blog/atomicwork-journey", "title": "Atomicwork - on the journey so far, and the way ahead | Atomicwork blog", "supports": "how the co-founders met, Zoho stint, post-IPO decision" },
+        { "url": "https://www.unite.ai/vijay-rayapati-ceo-and-co-founder-of-atomicwork-interview-series/", "title": "Vijay Rayapati, CEO and Co-Founder of Atomicwork - Interview Series | Unite.AI", "supports": "Rayapati's Kuliza and Trilogy roles, lessons from Minjar" },
+        { "url": "https://www.cnbctv18.com/videos/young-turks/young-turks-nutanix-acquires-minjar-heres-what-management-has-to-say-34875.htm", "title": "Young Turks: Nutanix acquires Minjar | CNBC TV18", "supports": "Minjar (Bengaluru) acquired by Nutanix in 2018" }
+      ],
+      "founders": [
+        {
+          "name": "Vijay Rayapati",
+          "role": "Co-founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [],
+          "experience": [
+            { "company": "Minjar", "role": "Founder", "source": "https://yourstory.com/2023/09/atomicwork-secures-11-million-seed-funding-round-matrix-partners-blume-storm-ventures" },
+            { "company": "Nutanix", "role": "VP & GM", "source": "https://www.atomicwork.com/company/about" },
+            { "company": "Kuliza", "role": "Engineering and product leadership", "source": "https://www.unite.ai/vijay-rayapati-ceo-and-co-founder-of-atomicwork-interview-series/" },
+            { "company": "Trilogy", "role": "Engineering and product leadership", "source": "https://www.unite.ai/vijay-rayapati-ceo-and-co-founder-of-atomicwork-interview-series/" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Second-time founder: sold cloud-management startup Minjar to Nutanix in 2018, then served there as VP and GM.", "source": "https://yourstory.com/2023/09/atomicwork-secures-11-million-seed-funding-round-matrix-partners-blume-storm-ventures" },
+            { "text": "First met co-founder Kiran Darisi around 2012-13, when Minjar was referred to help Freshdesk migrate to AWS.", "source": "https://www.atomicwork.com/blog/atomicwork-journey" },
+            { "text": "Says Minjar taught him enterprises need someone accountable for automation, the idea behind giving AI agents a place on the org chart.", "source": "https://www.unite.ai/vijay-rayapati-ceo-and-co-founder-of-atomicwork-interview-series/" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Kiran Darisi",
+          "role": "Co-founder & CTO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [],
+          "experience": [
+            { "company": "Freshworks", "role": "Founding team; first VP Engineering", "source": "https://www.peakxv.com/insight/freshworks-ipo-creating-a-kudumba-to-power-a-global-saas-powerhouse" },
+            { "company": "Zoho", "role": null, "source": "https://www.atomicwork.com/blog/atomicwork-journey" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Joined Freshworks as its fifth employee in January 2011 and became its first VP Engineering.", "source": "https://www.peakxv.com/insight/freshworks-ipo-creating-a-kudumba-to-power-a-global-saas-powerhouse" },
+            { "text": "Spent his first seven years at Freshworks in product development and reliability engineering.", "source": "https://www.atomicwork.com/blog/atomicwork-journey" },
+            { "text": "Began planning a new startup after Freshworks' IPO; a friend at the IPO celebration suggested he reconnect with Vijay Rayapati.", "source": "https://www.atomicwork.com/blog/atomicwork-journey" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Parsuram Vijayasankar",
+          "role": "Co-founder & Chief Designer",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [],
+          "experience": [
+            { "company": "Freshworks", "role": "Founding team; product designer, later client-side product engineering leader", "source": "https://www.peakxv.com/insight/freshworks-ipo-creating-a-kudumba-to-power-a-global-saas-powerhouse" },
+            { "company": "Zoho", "role": null, "source": "https://www.atomicwork.com/blog/atomicwork-journey" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Joined Freshworks as employee No. 4 in October 2010.", "source": "https://www.peakxv.com/insight/freshworks-ipo-creating-a-kudumba-to-power-a-global-saas-powerhouse" },
+            { "text": "A product designer by training who moved into client-side product engineering and later mentored senior architects at Freshworks.", "source": "https://www.peakxv.com/insight/freshworks-ipo-creating-a-kudumba-to-power-a-global-saas-powerhouse" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    },
+    {
+      "name": "Neysa",
+      "website": "https://neysa.ai",
+      "emailDomain": "neysa.ai",
+      "oneLiner": "India-based AI acceleration cloud offering GPU infrastructure and an MLOps platform to train, fine-tune and deploy AI workloads.",
+      "hq": "Mumbai",
+      "globalHq": null,
+      "founded": 2023,
+      "status": "private",
+      "stage": "Blackstone-led $600M equity round, controlling stake (2026)",
+      "headcount": "~110 (Feb 2026)",
+      "notes": "Status nuance: in Feb 2026 Blackstone led a $600M equity investment (with up to $600M of planned debt) at a reported ~$1.4B valuation and took a majority/controlling stake; the Competition Commission of India approved it on 20 May 2026. Neysa remains a private company led by its founders, with BV Jagadeesh as chairman. Founded Jan 2023; offices in Mumbai, Bengaluru and Chennai.",
+      "sources": [
+        { "url": "https://neysa.ai/press-release/blackstone-leads-funding-of-over-1-billion-dollar-to-neysa/", "title": "$1.2 Billion Funding Round: Blackstone Leads Investment in Neysa | Neysa", "supports": "founded 2023, Blackstone-led $1.2B raise, Sharad Sanghi co-founder & CEO" },
+        { "url": "https://www.vccircle.com/pemajor-blackstone-picks-up-majority-stake-in-ai-infra-startup-neysa", "title": "Blackstone to take majority stake in Neysa | VCCircle", "supports": "majority stake, Mumbai-based, founded Jan 2023 with Anindya Das (CTO), chairman BV Jagadeesh, prior rounds" },
+        { "url": "https://techcrunch.com/2026/02/15/blackstone-backs-neysa-in-up-to-1-2b-financing-as-india-pushes-to-build-domestic-ai-compute/", "title": "Blackstone backs Neysa in up to $1.2B financing | TechCrunch", "supports": "Mumbai HQ, ~110 employees, offices in Mumbai, Bengaluru, Chennai" },
+        { "url": "https://m.economictimes.com/tech/funding/blackstone-leads-600-million-raise-in-ai-cloud-neysa-at-1-4-billion-enterprise-value/amp_articleshow/128390049.cms", "title": "Blackstone leads $600 million raise in AI cloud startup Neysa at $1.4 billion valuation | The Economic Times", "supports": "~$1.4B valuation" },
+        { "url": "https://cci.gov.in/public/images/pressrelease/en/press-release1779281456.pdf", "title": "CCI Press Release No. 15/2026-27 | Competition Commission of India", "supports": "approval of Blackstone's controlling stake (20 May 2026)" },
+        { "url": "https://neysa.ai/why-us/", "title": "Why Choose Neysa", "supports": "founder titles, Anindya Das profile" },
+        { "url": "https://timesofindia.indiatimes.com/technology/times-techies/they-help-firms-scale-ai-solutions-confidently/articleshow/117101255.cms", "title": "They help firms scale AI solutions confidently | The Times of India", "supports": "founders' shared Netmagic/NTT history" },
+        { "url": "https://www.engineering.columbia.edu/board-of-visitors/sharad-sanghi", "title": "Sharad Sanghi | Columbia Engineering Board of Visitors", "supports": "Columbia Engineering '91, Netmagic, NTT and US career, TiE Hall of Fame" },
+        { "url": "https://www.ee.iitb.ac.in/~bh/pages/articles/Life-after-EE-at-IITB.html", "title": "Life after EE@IITB | IIT Bombay Electrical Engineering", "supports": "Sharad Sanghi graduated from IIT Bombay EE in 1989" },
+        { "url": "https://www.iit2020.org/speaker/sharad-sanghi/", "title": "Sharad Sanghi | IIT2020", "supports": "Master's degree from Columbia University" },
+        { "url": "https://www.techcircle.in/2016/08/19/netmagics-anindya-das-on-supporting-startups-fintech-firms-using-data-centres-and-more", "title": "Netmagic's Anindya Das on supporting startups | Techcircle", "supports": "Anindya Das was senior GM of IT engineering at Netmagic" }
+      ],
+      "founders": [
+        {
+          "name": "Sharad Sanghi",
+          "role": "Co-founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Bombay (IIT Bombay)", "degree": null, "field": "Electrical Engineering", "endYear": 1989, "source": "https://www.ee.iitb.ac.in/~bh/pages/articles/Life-after-EE-at-IITB.html" },
+            { "school": "Columbia University", "degree": "Master's", "field": null, "endYear": null, "source": "https://www.iit2020.org/speaker/sharad-sanghi/" }
+          ],
+          "experience": [
+            { "company": "Netmagic Solutions", "role": "Founder, MD & CEO", "source": "https://www.engineering.columbia.edu/board-of-visitors/sharad-sanghi" },
+            { "company": "NTT Ltd (India)", "role": "CEO, Global Data Centers and Cloud Infrastructure (India)", "source": "https://www.engineering.columbia.edu/board-of-visitors/sharad-sanghi" },
+            { "company": "AT&T Bell Labs", "role": "Unified Network Management Architecture Group", "source": "https://www.engineering.columbia.edu/board-of-visitors/sharad-sanghi" },
+            { "company": "NSFNET (ANS)", "role": "Backbone Engineering Group", "source": "https://www.engineering.columbia.edu/board-of-visitors/sharad-sanghi" },
+            { "company": "Advantis (IBM Global Network)", "role": "Router Systems Development Group", "source": "https://www.engineering.columbia.edu/board-of-visitors/sharad-sanghi" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Founded Netmagic in 1998, led NTT's 2012 majority acquisition of it, and built it into India's No. 1 data-centre company.", "source": "https://www.engineering.columbia.edu/board-of-visitors/sharad-sanghi" },
+            { "text": "Worked on NSFNET backbone engineering and at AT&T Bell Labs during a six-year stint in the US.", "source": "https://www.engineering.columbia.edu/board-of-visitors/sharad-sanghi" },
+            { "text": "Columbia Engineering alumnus ('91) who sits on its Board of Visitors; inducted into TiE Mumbai's Hall of Fame for deep tech.", "source": "https://www.engineering.columbia.edu/board-of-visitors/sharad-sanghi" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Anindya Das",
+          "role": "Co-founder & CTO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [],
+          "experience": [
+            { "company": "Netmagic Solutions", "role": "Senior General Manager, IT Engineering", "source": "https://www.techcircle.in/2016/08/19/netmagics-anindya-das-on-supporting-startups-fintech-firms-using-data-centres-and-more" },
+            { "company": "NTT (India)", "role": null, "source": "https://timesofindia.indiatimes.com/technology/times-techies/they-help-firms-scale-ai-solutions-confidently/articleshow/117101255.cms" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Teamed up with Sharad Sanghi about 25 years ago to build Netmagic, and later helped expand NTT's cloud services footprint.", "source": "https://timesofindia.indiatimes.com/technology/times-techies/they-help-firms-scale-ai-solutions-confidently/articleshow/117101255.cms" },
+            { "text": "Goes by 'Andy'; Neysa describes him as an 'infrastructure' person with 25+ years across data centres, networking and storage systems.", "source": "https://neysa.ai/why-us/" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    },
+    {
+      "name": "Qure.ai",
+      "website": "https://www.qure.ai",
+      "emailDomain": "qure.ai",
+      "oneLiner": "Deep-learning medical imaging software that reads X-rays and CT scans to detect TB, lung cancer and stroke.",
+      "hq": "Mumbai",
+      "globalHq": null,
+      "founded": 2016,
+      "status": "private",
+      "stage": "Series D (2024)",
+      "headcount": null,
+      "notes": "Mumbai-based and incubated by Fractal Analytics. Latest priced round: $65M Series D led by Lightspeed and 360 ONE Asset (Sep 2024). Not listed: the CEO told Reuters in May 2025 that an IPO was about two years away at the earliest. Entrackr (Nov 2026) reported FY26 revenue fell to Rs 120.4 Cr with a Rs 223 Cr net loss. Co-founder Pooja Rao no longer appears on the company's leadership or board listing; her current role was not verified from an allowed source.",
+      "sources": [
+        { "url": "https://www.qure.ai/us/about-us", "title": "About Us | Qure AI", "supports": "founded 2016, current leadership and board (Prashant Warier founder & CEO), Forbes leadership award" },
+        { "url": "https://www.globenewswire.com/news-release/2024/09/25/2953204/0/en/global-healthcare-ai-innovator-qure-ai-completes-65-million-series-d-funding-round-led-by-lightspeed-and-360one-asset.html", "title": "Qure.ai completes $65 million Series D funding round | GlobeNewswire", "supports": "Series D $65M led by Lightspeed and 360 ONE Asset" },
+        { "url": "https://www.vccircle.com/qureai-raises-series-d-funding-led-by-lightspeed-360-one-asset", "title": "Qure.ai raises Series D funding led by Lightspeed, 360 ONE Asset | VCCircle", "supports": "launched 2016 by Prashant Warier and Pooja Rao, incubated by Fractal" },
+        { "url": "https://www.business-standard.com/article/technology/can-you-trust-a-diagnosis-made-with-the-help-of-artificial-intelligence-118030300001_1.html", "title": "Can you trust a diagnosis made with the help of Artificial Intelligence? | Business Standard", "supports": "founded July 2016, Mumbai HQ, both founders' backgrounds" },
+        { "url": "https://www.prnewswire.com/news-releases/fractal-analytics-acquires-ai-startup-to-expand-customer-genomics-538234801.html", "title": "Fractal Analytics Acquires AI Startup to Expand Customer Genomics | PR Newswire", "supports": "Imagna Analytics acquisition, Warier's IIT Delhi and Georgia Tech degrees, Chief Data Scientist role" },
+        { "url": "https://indiaai.gov.in/people/prashant-warier", "title": "Prashant Warier | IndiaAI", "supports": "SAP senior research scientist" },
+        { "url": "https://indiaai.gov.in/people/pooja-rao", "title": "Pooja Rao | IndiaAI", "supports": "Pooja Rao's R&D head role, MBBS, PhD and prior roles" },
+        { "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/indian-healthcare-ai-startup-qureai-aiming-ipo-two-years-ceo-says-2025-05-20/", "title": "Indian healthcare AI startup Qure.AI aiming for IPO in two years, CEO says | Reuters", "supports": "IPO ambition, not yet listed" },
+        { "url": "https://entrackr.com/fintrackr/qureais-revenue-plunges-to-rs-120-cr-in-fy26-losses-jump-248x-to-rs-223-cr-12853434", "title": "Qure.ai's revenue plunges to Rs 120 Cr in FY26 | Entrackr", "supports": "FY26 financials, Mumbai base, Warier founder & CEO" }
+      ],
+      "founders": [
+        {
+          "name": "Prashant Warier",
+          "role": "Co-founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Delhi (IIT Delhi)", "degree": "B.Tech", "field": null, "endYear": null, "source": "https://www.business-standard.com/article/technology/can-you-trust-a-diagnosis-made-with-the-help-of-artificial-intelligence-118030300001_1.html" },
+            { "school": "Georgia Institute of Technology (Georgia Tech)", "degree": "PhD", "field": "Operations Research", "endYear": null, "source": "https://www.prnewswire.com/news-releases/fractal-analytics-acquires-ai-startup-to-expand-customer-genomics-538234801.html" }
+          ],
+          "experience": [
+            { "company": "SAP", "role": "Senior Research Scientist", "source": "https://indiaai.gov.in/people/prashant-warier" },
+            { "company": "Imagna Analytics", "role": "Founder", "source": "https://www.prnewswire.com/news-releases/fractal-analytics-acquires-ai-startup-to-expand-customer-genomics-538234801.html" },
+            { "company": "Fractal Analytics", "role": "Chief Data Scientist", "source": "https://www.prnewswire.com/news-releases/fractal-analytics-acquires-ai-startup-to-expand-customer-genomics-538234801.html" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Founded AI personalisation startup Imagna Analytics in 2012; Fractal Analytics acquired it in 2015 and made him Chief Data Scientist.", "source": "https://www.prnewswire.com/news-releases/fractal-analytics-acquires-ai-startup-to-expand-customer-genomics-538234801.html" },
+            { "text": "Returned to India in 2011 after about five years working in the US.", "source": "https://www.business-standard.com/article/technology/can-you-trust-a-diagnosis-made-with-the-help-of-artificial-intelligence-118030300001_1.html" },
+            { "text": "Received a Forbes Leadership Award in 2021 for Qure.ai's work during COVID-19.", "source": "https://www.qure.ai/us/about-us" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Pooja Rao",
+          "role": "Co-founder (former Head of R&D)",
+          "currentlyAtCompany": false,
+          "technical": true,
+          "location": null,
+          "education": [
+            { "school": "Maharashtra University of Health Sciences", "degree": "MBBS", "field": "Medicine", "endYear": null, "source": "https://indiaai.gov.in/people/pooja-rao" },
+            { "school": "International Max Planck Research School for Neuroscience (Germany)", "degree": "PhD", "field": "Neuroscience", "endYear": null, "source": "https://indiaai.gov.in/people/pooja-rao" }
+          ],
+          "experience": [
+            { "company": "Aditya Birla Memorial Hospital", "role": "Resident Doctor", "source": "https://indiaai.gov.in/people/pooja-rao" },
+            { "company": "GenomeScan (Leiden)", "role": "Research Scientist, Bioinformatics", "source": "https://indiaai.gov.in/people/pooja-rao" },
+            { "company": "GoDataDriven (Amsterdam)", "role": "Data Scientist", "source": "https://www.business-standard.com/article/technology/can-you-trust-a-diagnosis-made-with-the-help-of-artificial-intelligence-118030300001_1.html" },
+            { "company": "Kolabtree", "role": "Freelance Data Scientist", "source": "https://indiaai.gov.in/people/pooja-rao" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Physician by training with a PhD focused on neuroscience and machine learning from the International Max Planck Research School.", "source": "https://www.business-standard.com/article/technology/can-you-trust-a-diagnosis-made-with-the-help-of-artificial-intelligence-118030300001_1.html" },
+            { "text": "Led R&D at Qure.ai as co-founder.", "source": "https://indiaai.gov.in/people/pooja-rao" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    },
+    {
+      "name": "Eka Care",
+      "website": "https://www.eka.care",
+      "emailDomain": "eka.care",
+      "oneLiner": "Connected health platform: AI-powered EMR and clinic tools for doctors plus a personal health records app for patients.",
+      "hq": "Bengaluru",
+      "globalHq": null,
+      "founded": 2020,
+      "status": "private",
+      "stage": "Series A (2022)",
+      "headcount": null,
+      "notes": "Bengaluru-based; founded Dec 2020 by two Goibibo co-founders. Last confirmed priced round: ~$15M Series A led by Hummingbird Ventures (Jul 2022). PitchBook lists an undisclosed later-stage deal in Feb 2026 that could not be confirmed in press.",
+      "sources": [
+        { "url": "https://www.eka.care/team", "title": "Team | eka.care", "supports": "founding team titles (Vikalp Sahni Founder & CEO, Deepak Tuli Co-Founder & COO)" },
+        { "url": "https://techcrunch.com/2022/07/18/eka-care-15-million-dollar-series-a-round-funding-hummingbird-ventures-health-tech-startup/", "title": "Eka Care raises $15 million | TechCrunch", "supports": "founded Dec 2020, Series A, founders' Goibibo background, Aarogya Setu" },
+        { "url": "https://frontiertech.niti.gov.in/story/the-ai-tools-managing-admin-work-for-physicians/", "title": "The AI Tools Managing Admin Work for 55,000+ Physicians | NITI Frontier Tech Hub", "supports": "Bengaluru base, founded 2020, AI tools for physicians" },
+        { "url": "https://yourstory.com/2020/07/techie-tuesday-vikalp-sahni-goibibo-aarogya-setu", "title": "[Techie Tuesday] Vikalp Sahni's journey | YourStory", "supports": "Vikalp's NIT Silchar education, Bixee/ibibo/Goibibo career, Goibibo co-founders incl. Deepak Tuli, Aarogya Setu" },
+        { "url": "https://yourstory.com/2021/05/startups-fight-covid-19-aarogya-setu-vikalp-sahni-healthcare-eka-care", "title": "After Aarogya Setu, Vikalp Sahni is set to further digitise healthcare with Eka Care | YourStory", "supports": "partnership with Deepak Tuli dating to Goibibo and MakeMyTrip" },
+        { "url": "https://www.cxooutlook.com/the-missing-piece-in-indian-healthcare-structured-health-care-data/", "title": "The Missing Piece in Indian Healthcare: Structured Health Care Data | CXO Outlook", "supports": "Deepak Tuli's Eka COO role and Indiatimes start" }
+      ],
+      "founders": [
+        {
+          "name": "Vikalp Sahni",
+          "role": "Founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [
+            { "school": "National Institute of Technology Silchar (NIT Silchar)", "degree": null, "field": "Civil Engineering", "endYear": null, "source": "https://yourstory.com/2020/07/techie-tuesday-vikalp-sahni-goibibo-aarogya-setu" }
+          ],
+          "experience": [
+            { "company": "Bixee / ibibo (MIH India, Naspers)", "role": "Core engineer", "source": "https://yourstory.com/2020/07/techie-tuesday-vikalp-sahni-goibibo-aarogya-setu" },
+            { "company": "Goibibo", "role": "Co-founder & CTO", "source": "https://yourstory.com/2020/07/techie-tuesday-vikalp-sahni-goibibo-aarogya-setu" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Built the first Aarogya Setu prototype with Goibibo developers in two days in 2020, which NITI Aayog then took forward.", "source": "https://yourstory.com/2020/07/techie-tuesday-vikalp-sahni-goibibo-aarogya-setu" },
+            { "text": "Kept coding hands-on as Goibibo's CTO, always picking one project to contribute code to.", "source": "https://yourstory.com/2020/07/techie-tuesday-vikalp-sahni-goibibo-aarogya-setu" },
+            { "text": "Won a prize as an NIT Silchar first-year by coding a racing-car simulation in ActionScript.", "source": "https://yourstory.com/2020/07/techie-tuesday-vikalp-sahni-goibibo-aarogya-setu" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Deepak Tuli",
+          "role": "Co-founder & COO",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": null,
+          "education": [],
+          "experience": [
+            { "company": "Indiatimes", "role": null, "source": "https://www.cxooutlook.com/the-missing-piece-in-indian-healthcare-structured-health-care-data/" },
+            { "company": "Goibibo", "role": "Co-founder", "source": "https://yourstory.com/2020/07/techie-tuesday-vikalp-sahni-goibibo-aarogya-setu" },
+            { "company": "MakeMyTrip", "role": null, "source": "https://yourstory.com/2021/05/startups-fight-covid-19-aarogya-setu-vikalp-sahni-healthcare-eka-care" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Built Goibibo from the ground up with Vikalp Sahni and later worked with him at MakeMyTrip.", "source": "https://yourstory.com/2021/05/startups-fight-covid-19-aarogya-setu-vikalp-sahni-healthcare-eka-care" },
+            { "text": "Spent 16+ years in India's digital industry, most recently digitising hotel distribution, before moving to health records at Eka Care.", "source": "https://www.cxooutlook.com/the-missing-piece-in-indian-healthcare-structured-health-care-data/" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    }
+  ]
+}

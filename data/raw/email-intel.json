@@ -1,0 +1,2377 @@
+{
+  "generatedAt": "2026-12-05T22:14:20.886Z",
+  "domains": {
+    "sarvam.ai": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:04:30.468Z",
+      "mx": [
+        "smtp.google.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "quarantine",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://www.sarvam.ai/",
+        "https://www.sarvam.ai/contact-us",
+        "https://www.sarvam.ai/contact-us",
+        "https://www.sarvam.ai/about-us",
+        "https://www.sarvam.ai/privacy-policy",
+        "https://www.sarvam.ai/privacy-policy",
+        "https://www.sarvam.ai/terms-of-service",
+        "https://www.sarvam.ai/careers"
+      ],
+      "obfuscatedPages": 5,
+      "roleAddresses": [],
+      "patternEvidence": [],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "composio.dev": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:04:34.227Z",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "reject",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://composio.dev/",
+        "https://composio.dev/contact",
+        "https://composio.dev/privacy",
+        "https://composio.dev/privacy",
+        "https://composio.dev/terms",
+        "https://composio.dev/terms",
+        "https://composio.dev/legal",
+        "https://jobs.ashbyhq.com/composio",
+        "https://composio.dev/firewall",
+        "https://composio.dev/.well-known/security.txt",
+        "https://composio.dev/product/composio-for-it-security"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [
+        {
+          "email": "support@composio.dev",
+          "page": "https://composio.dev/contact"
+        },
+        {
+          "email": "security@composio.dev",
+          "page": "https://composio.dev/.well-known/security.txt"
+        }
+      ],
+      "patternEvidence": [],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "bolna.ai": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:04:32.066Z",
+      "mx": [
+        "smtp.google.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": false,
+      "dmarc": "none",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://www.bolna.ai/",
+        "https://www.bolna.ai/contact-us",
+        "https://www.bolna.ai/privacy-policy",
+        "https://www.bolna.ai/privacy-policy",
+        "https://www.bolna.ai/terms-of-service",
+        "https://jobs.ashbyhq.com/bolna",
+        "https://www.bolna.ai/docs/concepts/security"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [
+        {
+          "email": "hello@bolna.ai",
+          "page": "https://www.bolna.ai/contact-us"
+        },
+        {
+          "email": "support@bolna.ai",
+          "page": "https://www.bolna.ai/docs/concepts/security"
+        }
+      ],
+      "patternEvidence": [],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "smallest.ai": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:04:35.797Z",
+      "mx": [
+        "smtp.google.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "quarantine",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://smallest.ai/",
+        "https://smallest.ai/about",
+        "https://smallest.ai/privacy-policy",
+        "https://smallest.ai/terms-of-service",
+        "https://smallest.ai/terms-and-conditions",
+        "https://smallest.ai/legal",
+        "https://smallest.ai/careers",
+        "https://smallest.ai/.well-known/security.txt",
+        "https://smallest.ai/privacy-notice",
+        "https://smallest.ai/prohibited-use-policy",
+        "https://smallest.ai/copyright-and-ip-policy"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [
+        {
+          "email": "legal@smallest.ai",
+          "page": "https://smallest.ai/privacy-policy"
+        },
+        {
+          "email": "legalteam@smallest.ai",
+          "page": "https://smallest.ai/terms-of-service"
+        },
+        {
+          "email": "info@smallest.ai",
+          "page": "https://smallest.ai/terms-and-conditions"
+        },
+        {
+          "email": "security@smallest.ai",
+          "page": "https://smallest.ai/.well-known/security.txt"
+        }
+      ],
+      "patternEvidence": [],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "gnani.ai": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:04:34.893Z",
+      "mx": [
+        "gnani-ai.mail.protection.outlook.com"
+      ],
+      "provider": "Microsoft 365",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "quarantine",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://www.gnani.ai/",
+        "https://www.gnani.ai/book-demo",
+        "https://www.gnani.ai/about-us",
+        "https://www.gnani.ai/about-us",
+        "https://www.gnani.ai/legal/privacy",
+        "https://www.gnani.ai/careers",
+        "https://www.gnani.ai/legal/privacy",
+        "https://www.gnani.ai/legal/eula"
+      ],
+      "obfuscatedPages": 3,
+      "roleAddresses": [
+        {
+          "email": "hello@gnani.ai",
+          "page": "https://www.gnani.ai/"
+        }
+      ],
+      "patternEvidence": [],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "atomicwork.com": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:04:38.807Z",
+      "mx": [
+        "atomicwork-com.mail.protection.outlook.com"
+      ],
+      "provider": "Microsoft 365",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "quarantine",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://www.atomicwork.com/",
+        "https://www.atomicwork.com/company/contact",
+        "https://www.atomicwork.com/company/about",
+        "https://www.atomicwork.com/privacy",
+        "https://www.atomicwork.com/terms",
+        "https://www.atomicwork.com/legal",
+        "https://www.atomicwork.com/security",
+        "https://www.atomicwork.com/integrations/microsoft-teams",
+        "https://www.atomicwork.com/company/about",
+        "https://www.atomicwork.com/company/press-kit",
+        "https://www.atomicwork.com/company/contact",
+        "https://www.atomicwork.com/company/careers",
+        "https://www.atomicwork.com/company/newsroom",
+        "https://www.atomicwork.com/security/responsible-disclosure"
+      ],
+      "obfuscatedPages": 9,
+      "roleAddresses": [
+        {
+          "email": "hello@atomicwork.com",
+          "page": "https://www.atomicwork.com/company/newsroom"
+        }
+      ],
+      "patternEvidence": [],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "eka.care": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:04:45.527Z",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "quarantine",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://www.eka.care/",
+        "https://www.eka.care/contact-us",
+        "https://www.eka.care/team",
+        "https://www.eka.care/privacy-policy",
+        "https://www.eka.care/security"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [
+        {
+          "email": "contact@eka.care",
+          "page": "https://www.eka.care/contact-us"
+        },
+        {
+          "email": "support@eka.care",
+          "page": "https://www.eka.care/privacy-policy"
+        }
+      ],
+      "patternEvidence": [],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "qure.ai": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:04:44.927Z",
+      "mx": [
+        "qure-ai.mail.protection.outlook.com"
+      ],
+      "provider": "Microsoft 365",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "quarantine",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://www.qure.ai/",
+        "https://www.qure.ai/contact-us",
+        "https://www.qure.ai/about-us",
+        "https://www.qure.ai/privacy-policy",
+        "https://www.qure.ai/legal",
+        "https://www.qure.ai/regulatory-and-privacy"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [
+        {
+          "email": "partner@qure.ai",
+          "page": "https://www.qure.ai/contact-us"
+        },
+        {
+          "email": "careers@qure.ai",
+          "page": "https://www.qure.ai/about-us"
+        },
+        {
+          "email": "dpo@qure.ai",
+          "page": "https://www.qure.ai/privacy-policy"
+        },
+        {
+          "email": "finance@qure.ai",
+          "page": "https://www.qure.ai/legal"
+        },
+        {
+          "email": "compliance@qure.ai",
+          "page": "https://www.qure.ai/legal"
+        }
+      ],
+      "patternEvidence": [
+        {
+          "masked": "c********@qure.ai",
+          "localShape": "a",
+          "nameInitials": null,
+          "patterns": [],
+          "page": "https://www.qure.ai/legal"
+        }
+      ],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "browserstack.com": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:04:48.413Z",
+      "mx": [
+        "smtp.google.com",
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "reject",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://www.browserstack.com/",
+        "https://www.browserstack.com/contact",
+        "https://www.browserstack.com/company",
+        "https://www.browserstack.com/privacy",
+        "https://www.browserstack.com/terms",
+        "https://www.browserstack.com/careers",
+        "https://www.browserstack.com/security",
+        "https://www.browserstack.com/case-study/helping-the-intercom-team-deploy-faster-and-safer-with-automated-visual-testing",
+        "https://www.browserstack.com/case-study/the-weather-company-automates-testing-on-browserstack-to-improve-speed-to-market",
+        "https://www.browserstack.com/cookie-policy"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [
+        {
+          "email": "press@browserstack.com",
+          "page": "https://www.browserstack.com/"
+        },
+        {
+          "email": "support@browserstack.com",
+          "page": "https://www.browserstack.com/contact"
+        },
+        {
+          "email": "compliance@browserstack.com",
+          "page": "https://www.browserstack.com/privacy"
+        },
+        {
+          "email": "careers@browserstack.com",
+          "page": "https://www.browserstack.com/careers"
+        }
+      ],
+      "patternEvidence": [],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "neysa.ai": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:04:43.924Z",
+      "mx": [
+        "neysa-ai.mail.protection.outlook.com"
+      ],
+      "provider": "Microsoft 365",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "quarantine",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://neysa.ai/",
+        "https://neysa.ai/contact-us/",
+        "https://neysa.ai/contact-us/",
+        "https://neysa.ai/about-us/",
+        "https://neysa.ai/about-us/",
+        "https://neysa.ai/privacy-policy/",
+        "https://neysa.ai/privacy-policy/",
+        "https://neysa.ai/careers/",
+        "https://neysa.ai/policies/security-shared-responsibility-model/",
+        "https://neysa.ai/neysa-velocis/ai-infrastructure-security/"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [
+        {
+          "email": "support@neysa.ai",
+          "page": "https://neysa.ai/contact-us/"
+        },
+        {
+          "email": "hello@neysa.ai",
+          "page": "https://neysa.ai/contact-us/"
+        },
+        {
+          "email": "partners@neysa.ai",
+          "page": "https://neysa.ai/contact-us/"
+        },
+        {
+          "email": "whistleblower@neysa.ai",
+          "page": "https://neysa.ai/contact-us/"
+        },
+        {
+          "email": "infosec@neysa.ai",
+          "page": "https://neysa.ai/privacy-policy/"
+        },
+        {
+          "email": "legal@neysa.ai",
+          "page": "https://neysa.ai/privacy-policy/"
+        }
+      ],
+      "patternEvidence": [],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "appsmith.com": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:04:54.070Z",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "quarantine",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://www.appsmith.com/",
+        "https://www.appsmith.com/about-us",
+        "https://www.appsmith.com/about-us",
+        "https://www.appsmith.com/team",
+        "https://www.appsmith.com/privacy-policy",
+        "https://www.appsmith.com/terms-and-conditions",
+        "https://www.appsmith.com/careers",
+        "https://www.appsmith.com/blog/appsmith-business-for-teams-who-need-more-for-their-internal-tools"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [
+        {
+          "email": "sales@appsmith.com",
+          "page": "https://www.appsmith.com/"
+        },
+        {
+          "email": "privacy@appsmith.com",
+          "page": "https://www.appsmith.com/privacy-policy"
+        },
+        {
+          "email": "support@appsmith.com",
+          "page": "https://www.appsmith.com/terms-and-conditions"
+        }
+      ],
+      "patternEvidence": [],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "hasura.io": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:04:46.613Z",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "reject",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://hasura.io/",
+        "https://hasura.io/contact-us",
+        "https://hasura.io/contact-us",
+        "https://promptql.io/about",
+        "https://hasura.io/about/",
+        "https://hasura.io/legal",
+        "https://promptql.io/careers",
+        "https://hasura.io/security"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [],
+      "patternEvidence": [
+        {
+          "masked": "b****@hasura.io",
+          "localShape": "a",
+          "nameInitials": null,
+          "patterns": [],
+          "page": "https://hasura.io/about/"
+        }
+      ],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "postman.com": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:04:50.546Z",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "quarantine",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://www.postman.com/",
+        "https://www.postman.com/company/contact-us/",
+        "https://www.postman.com/company/contact-us/",
+        "https://www.postman.com/company/about-postman/",
+        "https://www.postman.com/company/about-postman/",
+        "https://www.postman.com/company/about-postman/",
+        "https://www.postman.com/pricing/",
+        "https://privacy.postman.com/policies/",
+        "https://www.postman.com/privacy-policy",
+        "https://www.postman.com/terms-of-service",
+        "https://www.postman.com/terms-and-conditions",
+        "https://www.postman.com/grievance",
+        "https://www.postman.com/grievance-redressal",
+        "https://www.postman.com/legal/",
+        "https://www.postman.com/company/careers/",
+        "https://www.postman.com/security/",
+        "https://www.postman.com/.well-known/security.txt",
+        "https://www.postman.com/logo/external/black-and-white/microsoft-company-logo-black-and-white.svg",
+        "https://www.postman.com/logo/external/black-and-white/meta-company-logo-black-and-white.svg",
+        "https://www.postman.com/logo/external/black-and-white/aws-company-logo-black-and-white.svg",
+        "https://www.postman.com/logo/external/black-and-white/cover-genius-company-logo-black-and-white.svg",
+        "https://www.postman.com/company/press-media/"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [
+        {
+          "email": "info@postman.com",
+          "page": "https://www.postman.com/company/contact-us/"
+        },
+        {
+          "email": "info-jp@postman.com",
+          "page": "https://www.postman.com/company/contact-us/"
+        },
+        {
+          "email": "security@postman.com",
+          "page": "https://www.postman.com/security/"
+        }
+      ],
+      "patternEvidence": [
+        {
+          "masked": "a*************@postman.com",
+          "localShape": "a",
+          "nameInitials": null,
+          "patterns": [],
+          "page": "https://www.postman.com/company/careers/"
+        }
+      ],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "tooljet.com": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:04:54.921Z",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "quarantine",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://tooljet.com/",
+        "https://tooljet.com/about",
+        "https://tooljet.com/privacy",
+        "https://tooljet.com/terms",
+        "https://wellfound.com/company/tooljet/jobs",
+        "https://tooljet.com/security",
+        "https://tooljet.com/feature/built-in-security",
+        "https://tooljet.com/team-developers",
+        "https://tooljet.com/team-engineering",
+        "https://tooljet.com/enterprise-security"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [
+        {
+          "email": "hello@tooljet.com",
+          "page": "https://tooljet.com/"
+        },
+        {
+          "email": "support@tooljet.com",
+          "page": "https://tooljet.com/"
+        }
+      ],
+      "patternEvidence": [
+        {
+          "masked": "o*@tooljet.com",
+          "localShape": "a",
+          "nameInitials": null,
+          "patterns": [],
+          "page": "https://tooljet.com/team-engineering"
+        }
+      ],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "signoz.io": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:04:56.405Z",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "reject",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://signoz.io/",
+        "https://signoz.io/contact-us/",
+        "https://signoz.io/contact-us/",
+        "https://signoz.io/about-us/",
+        "https://signoz.io/legal/privacy/",
+        "https://signoz.io/legal/terms-of-service/",
+        "https://signoz.io/legal/",
+        "https://jobs.ashbyhq.com/SigNoz",
+        "https://trust.signoz.io/",
+        "https://signoz.io/teams/",
+        "https://signoz.io/legal/terms-of-service/",
+        "https://signoz.io/legal/privacy/",
+        "https://signoz.io/legal/cookie-policy/"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [
+        {
+          "email": "hello@signoz.io",
+          "page": "https://signoz.io/"
+        },
+        {
+          "email": "support@signoz.io",
+          "page": "https://signoz.io/legal/privacy/"
+        }
+      ],
+      "patternEvidence": [
+        {
+          "masked": "p*****@signoz.io",
+          "localShape": "a",
+          "nameInitials": null,
+          "patterns": [],
+          "page": "https://signoz.io/about-us/"
+        },
+        {
+          "masked": "a****@signoz.io",
+          "localShape": "a",
+          "nameInitials": "AN",
+          "patterns": [
+            "first"
+          ],
+          "page": "https://signoz.io/legal/privacy/"
+        }
+      ],
+      "inferredPattern": "first",
+      "patternSupport": 1,
+      "patternBasis": "named"
+    },
+    "atlan.com": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:04:57.926Z",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "quarantine",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://atlan.com/",
+        "https://atlan.com/contact/",
+        "https://atlan.com/contact-us/",
+        "https://atlan.com/about/",
+        "https://atlan.com/about-us/",
+        "https://atlan.com/company/",
+        "https://atlan.com/privacy/",
+        "https://6880682.fs1.hubspotusercontent-na1.net/hubfs/6880682/Legal/Atlan%20Privacy%20Notice%20Final-060423.pdf?ref=https%3A%2F%2Fatlan.com%2F",
+        "https://atlan.com/terms/",
+        "https://atlan.com/legal/",
+        "https://atlan.com/careers/",
+        "https://atlan.com/security/",
+        "https://atlan.com/.well-known/security.txt",
+        "https://atlan.com/forms/talk-to-sales-contact/",
+        "https://atlan.com/cookie-policy/"
+      ],
+      "obfuscatedPages": 1,
+      "roleAddresses": [
+        {
+          "email": "privacy@atlan.com",
+          "page": "https://6880682.fs1.hubspotusercontent-na1.net/hubfs/6880682/Legal/Atlan%20Privacy%20Notice%20Final-060423.pdf?ref=https%3A%2F%2Fatlan.com%2F"
+        },
+        {
+          "email": "security@atlan.com",
+          "page": "https://atlan.com/.well-known/security.txt"
+        }
+      ],
+      "patternEvidence": [],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "hevodata.com": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:05:06.469Z",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "reject",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://hevodata.com/",
+        "https://hevodata.com/contact/",
+        "https://hevodata.com/team/",
+        "https://hevodata.com/privacy/",
+        "https://hevodata.com/terms/",
+        "https://hevodata.com/careers/",
+        "https://hevodata.com/security/",
+        "https://hevodata.com/.well-known/security.txt",
+        "https://hevodata.com/legal-resources/"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [
+        {
+          "email": "privacy@hevodata.com",
+          "page": "https://hevodata.com/privacy/"
+        },
+        {
+          "email": "support@hevodata.com",
+          "page": "https://hevodata.com/terms/"
+        },
+        {
+          "email": "billing@hevodata.com",
+          "page": "https://hevodata.com/terms/"
+        },
+        {
+          "email": "careers@hevodata.com",
+          "page": "https://hevodata.com/careers/"
+        },
+        {
+          "email": "marketing@hevodata.com",
+          "page": "https://hevodata.com/careers/"
+        },
+        {
+          "email": "security@hevodata.com",
+          "page": "https://hevodata.com/.well-known/security.txt"
+        }
+      ],
+      "patternEvidence": [],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "plane.so": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:05:01.111Z",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "quarantine",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://plane.so/",
+        "https://plane.so/contact",
+        "https://plane.so/contact",
+        "https://plane.so/about",
+        "https://plane.so/legals/privacy-policy",
+        "https://plane.so/legals/terms-and-conditions",
+        "https://plane.so/careers",
+        "https://plane.so/security",
+        "https://plane.so/solutions/enterprise-teams",
+        "https://plane.so/teamspaces",
+        "https://plane.so/solutions/growing-teams",
+        "https://plane.so/legals/terms-and-conditions",
+        "https://plane.so/legals/privacy-policy",
+        "https://plane.so/legals"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [
+        {
+          "email": "support@plane.so",
+          "page": "https://plane.so/"
+        },
+        {
+          "email": "hello@plane.so",
+          "page": "https://plane.so/contact"
+        },
+        {
+          "email": "legal@plane.so",
+          "page": "https://plane.so/legals/privacy-policy"
+        },
+        {
+          "email": "sales@plane.so",
+          "page": "https://plane.so/legals/terms-and-conditions"
+        },
+        {
+          "email": "careers@plane.so",
+          "page": "https://plane.so/careers"
+        }
+      ],
+      "patternEvidence": [],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "rocketlane.com": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:05:04.675Z",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "inbound-smtp.us-east-1.amazonaws.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "zmyise7rtc7vcxavtcg5vwviuhbfo4gcpigqyrirbxsmevbq3gwa.mx-verification.google.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "quarantine",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://www.rocketlane.com/",
+        "https://www.rocketlane.com/",
+        "https://www.rocketlane.com/privacy-policy",
+        "https://www.rocketlane.com/contact-sales",
+        "https://www.rocketlane.com/legal/terms",
+        "https://www.rocketlane.com/legal/privacy-policy",
+        "https://www.rocketlane.com/forward-deployed-teams",
+        "https://www.rocketlane.com/customers/how-earthwise-pets-captures-100-of-franchise-commitments-with-rocketlanes-ai-teammate",
+        "https://www.rocketlane.com/legal/data-processing-agreement"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [
+        {
+          "email": "care@rocketlane.com",
+          "page": "https://www.rocketlane.com/"
+        }
+      ],
+      "patternEvidence": [],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "razorpay.com": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:05:14.044Z",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "quarantine",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://razorpay.com/",
+        "https://razorpay.com/support/",
+        "https://razorpay.com/about/",
+        "https://razorpay.com/about/",
+        "https://razorpay.com/privacy-policy/",
+        "https://razorpay.com/privacy-policy/",
+        "https://razorpay.com/terms/",
+        "https://razorpay.com/grievance-redressal/",
+        "https://razorpay.com/careers/",
+        "https://razorpay.com/security",
+        "https://razorpay.com/terms/90-day-free-pg-offer/",
+        "https://razorpay.com/terms/rsl/"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [
+        {
+          "email": "dpo@razorpay.com",
+          "page": "https://razorpay.com/privacy-policy/"
+        },
+        {
+          "email": "nodal-officer@razorpay.com",
+          "page": "https://razorpay.com/terms/"
+        }
+      ],
+      "patternEvidence": [
+        {
+          "masked": "d**********@razorpay.com",
+          "localShape": "a",
+          "nameInitials": null,
+          "patterns": [],
+          "page": "https://razorpay.com/privacy-policy/"
+        }
+      ],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "cred.club": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:05:15.704Z",
+      "mx": [
+        "smtp.google.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "quarantine",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://cred.club/",
+        "https://cred.club/about",
+        "https://cred.club/privacy",
+        "https://cred.club/terms",
+        "https://cred.club/security",
+        "https://cred.club/transaction-and-user-verification-policy",
+        "https://cred.club/return-policy",
+        "https://cred.club/legal/other-disclosures"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [
+        {
+          "email": "security@cred.club",
+          "page": "https://cred.club/privacy"
+        },
+        {
+          "email": "grievanceofficer@cred.club",
+          "page": "https://cred.club/terms"
+        },
+        {
+          "email": "support@cred.club",
+          "page": "https://cred.club/terms"
+        }
+      ],
+      "patternEvidence": [],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "juspay.in": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:05:19.233Z",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "quarantine",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://juspay.io/in",
+        "https://juspay.io/contact?country=IN",
+        "https://juspay.io/about",
+        "https://juspay.io/privacy-policy",
+        "https://juspay.io/terms",
+        "https://juspay.io/careers"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [
+        {
+          "email": "biz@juspay.in",
+          "page": "https://juspay.io/in"
+        },
+        {
+          "email": "media@juspay.in",
+          "page": "https://juspay.io/contact?country=IN"
+        },
+        {
+          "email": "privacy@juspay.in",
+          "page": "https://juspay.io/privacy-policy"
+        },
+        {
+          "email": "dpo-singapore@juspay.in",
+          "page": "https://juspay.io/privacy-policy"
+        }
+      ],
+      "patternEvidence": [
+        {
+          "masked": "b*********@juspay.in",
+          "localShape": "a",
+          "nameInitials": null,
+          "patterns": [],
+          "page": "https://juspay.io/contact?country=IN"
+        },
+        {
+          "masked": "p********.d********@juspay.in",
+          "localShape": "a.a",
+          "nameInitials": null,
+          "patterns": [],
+          "page": "https://juspay.io/privacy-policy"
+        },
+        {
+          "masked": "s************@juspay.in",
+          "localShape": "a",
+          "nameInitials": null,
+          "patterns": [],
+          "page": "https://juspay.io/privacy-policy"
+        }
+      ],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "setu.co": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:05:25.381Z",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "quarantine",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://setu.co/",
+        "https://setu.co/about",
+        "https://setu.co/team",
+        "https://setu.co/privacy-policy",
+        "https://setu.co/terms",
+        "https://setu.co/careers",
+        "https://setu.co/contact-sales",
+        "https://setu.co/grievance-policy"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [
+        {
+          "email": "sales@setu.co",
+          "page": "https://setu.co/contact-sales"
+        },
+        {
+          "email": "support@setu.co",
+          "page": "https://setu.co/grievance-policy"
+        },
+        {
+          "email": "legal@setu.co",
+          "page": "https://setu.co/grievance-policy"
+        }
+      ],
+      "patternEvidence": [
+        {
+          "masked": "r******@setu.co",
+          "localShape": "a",
+          "nameInitials": null,
+          "patterns": [],
+          "page": "https://setu.co/grievance-policy"
+        }
+      ],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "cashfree.com": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:05:23.235Z",
+      "mx": [
+        "aspmx.l.google.com",
+        "smtp.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx3.googlemail.com",
+        "aspmx2.googlemail.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "none",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://www.cashfree.com/",
+        "https://www.cashfree.com/contact-us",
+        "https://www.cashfree.com/about-us",
+        "https://www.cashfree.com/careers/",
+        "https://www.cashfree.com/customer-reward-scheme-terms-and-conditions",
+        "https://www.cashfree.com/privacypolicy",
+        "https://www.cashfree.com/grievance-redressal-policy/"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [
+        {
+          "email": "care@cashfree.com",
+          "page": "https://www.cashfree.com/"
+        },
+        {
+          "email": "grievances@cashfree.com",
+          "page": "https://www.cashfree.com/privacypolicy"
+        },
+        {
+          "email": "escalations@cashfree.com",
+          "page": "https://www.cashfree.com/grievance-redressal-policy/"
+        }
+      ],
+      "patternEvidence": [
+        {
+          "masked": "r**********@cashfree.com",
+          "localShape": "a",
+          "nameInitials": null,
+          "patterns": [],
+          "page": "https://www.cashfree.com/contact-us"
+        },
+        {
+          "masked": "c********@cashfree.com",
+          "localShape": "a",
+          "nameInitials": null,
+          "patterns": [],
+          "page": "https://www.cashfree.com/grievance-redressal-policy/"
+        }
+      ],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "smallcase.com": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:05:26.683Z",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "quarantine",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://www.smallcase.com/",
+        "https://www.smallcase.com/about",
+        "https://www.smallcase.com/meta/terms-and-conditions/",
+        "https://www.smallcase.com/meta/privacy/"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [
+        {
+          "email": "support@smallcase.com",
+          "page": "https://www.smallcase.com/"
+        },
+        {
+          "email": "press@smallcase.com",
+          "page": "https://www.smallcase.com/about"
+        },
+        {
+          "email": "help@smallcase.com",
+          "page": "https://www.smallcase.com/meta/terms-and-conditions/"
+        },
+        {
+          "email": "eophelpdesk@smallcase.com",
+          "page": "https://www.smallcase.com/meta/terms-and-conditions/"
+        },
+        {
+          "email": "eopescalation@smallcase.com",
+          "page": "https://www.smallcase.com/meta/terms-and-conditions/"
+        }
+      ],
+      "patternEvidence": [
+        {
+          "masked": "w***@smallcase.com",
+          "localShape": "a",
+          "nameInitials": null,
+          "patterns": [],
+          "page": "https://www.smallcase.com/about"
+        },
+        {
+          "masked": "e**.i**@smallcase.com",
+          "localShape": "a.a",
+          "nameInitials": null,
+          "patterns": [],
+          "page": "https://www.smallcase.com/meta/terms-and-conditions/"
+        }
+      ],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "khatabook.com": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:05:32.854Z",
+      "mx": [
+        "d366665a.ess.barracudanetworks.com",
+        "d366665b.ess.barracudanetworks.com"
+      ],
+      "provider": "Barracuda gateway",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "quarantine",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://khatabook.com/",
+        "https://khatabook.com/contact/",
+        "https://khatabook.com/contact-us",
+        "https://khatabook.com/about/",
+        "https://khatabook.com/about/",
+        "https://khatabook.com/privacy",
+        "https://khatabook.com/terms",
+        "https://khatabook.com/hiring/"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [
+        {
+          "email": "feedback@khatabook.com",
+          "page": "https://khatabook.com/contact/"
+        }
+      ],
+      "patternEvidence": [
+        {
+          "masked": "s******@khatabook.com",
+          "localShape": "a",
+          "nameInitials": null,
+          "patterns": [],
+          "page": "https://khatabook.com/"
+        }
+      ],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "myjar.app": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:05:31.022Z",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "reject",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://www.myjar.app/",
+        "https://www.myjar.app/",
+        "https://www.myjar.app/",
+        "https://www.myjar.app/about",
+        "https://www.myjar.app/about",
+        "https://www.myjar.app/",
+        "https://www.myjar.app/authors/team-jar",
+        "https://www.myjar.app/privacy-policy",
+        "https://www.myjar.app/privacy-policy",
+        "https://www.myjar.app/terms-and-conditions",
+        "https://www.myjar.app/",
+        "https://www.myjar.app/terms-and-conditions",
+        "https://www.myjar.app/",
+        "https://www.myjar.app/",
+        "https://www.myjar.app/",
+        "https://www.myjar.app/careers",
+        "https://www.myjar.app/",
+        "https://www.myjar.app/",
+        "https://www.myjar.app/isms-policy"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [],
+      "patternEvidence": [],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "zeptonow.com": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:05:33.023Z",
+      "mx": [
+        "smtp.google.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "quarantine",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://zeptonow.com/",
+        "https://zeptonow.com/contact",
+        "https://zeptonow.com/contact-us",
+        "https://zeptonow.com/about",
+        "https://zeptonow.com/about-us",
+        "https://zeptonow.com/company",
+        "https://zeptonow.com/team",
+        "https://zeptonow.com/privacy",
+        "https://zeptonow.com/privacy-policy",
+        "https://zeptonow.com/terms",
+        "https://zeptonow.com/terms-of-service",
+        "https://zeptonow.com/terms-and-conditions",
+        "https://zeptonow.com/grievance",
+        "https://zeptonow.com/grievance-redressal",
+        "https://zeptonow.com/legal",
+        "https://zeptonow.com/careers",
+        "https://zeptonow.com/security"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [],
+      "patternEvidence": [],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "zerodha.com": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:06:34.648Z",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "aspmx3.googlemail.com",
+        "aspmx2.googlemail.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "quarantine",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://zerodha.com/",
+        "https://zerodha.com/contact",
+        "https://zerodha.com/about"
+      ],
+      "obfuscatedPages": 3,
+      "roleAddresses": [],
+      "patternEvidence": [],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "rapido.bike": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:05:35.146Z",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "inbound-smtp.eu-west-1.amazonaws.com",
+        "alt4.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "none",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://rapido.bike/",
+        "https://rapido.bike/About",
+        "https://rapido.bike/Careers",
+        "https://rapido.bike/Contact",
+        "https://rapido.bike/Privacy",
+        "https://rapido.bike/CustomerTerms",
+        "https://rapido.bike/CaptainTerms"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [
+        {
+          "email": "nodalofficer@rapido.bike",
+          "page": "https://rapido.bike/Privacy"
+        },
+        {
+          "email": "captaincare@rapido.bike",
+          "page": "https://rapido.bike/CaptainTerms"
+        }
+      ],
+      "patternEvidence": [
+        {
+          "masked": "s*******@rapido.bike",
+          "localShape": "a",
+          "nameInitials": null,
+          "patterns": [],
+          "page": "https://rapido.bike/CaptainTerms"
+        }
+      ],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "pocketfm.com": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:05:37.092Z",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "reject",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://pocketfm.com/",
+        "https://pocketfm.com/",
+        "https://pocketfm.com/contact-us",
+        "https://pocketfm.com/",
+        "https://pocketfm.com/about-us",
+        "https://pocketfm.com/",
+        "https://pocketfm.com/",
+        "https://pocketfm.com/",
+        "https://pocketfm.com/privacy-policy",
+        "https://pocketfm.com/",
+        "https://pocketfm.com/terms-of-service",
+        "https://pocketfm.com/terms-of-service",
+        "https://pocketfm.com/",
+        "https://pocketfm.com/",
+        "https://pocketfm.com/",
+        "https://pocketfm.com/",
+        "https://pocketfm.com/"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [
+        {
+          "email": "privacy@pocketfm.com",
+          "page": "https://pocketfm.com/privacy-policy"
+        },
+        {
+          "email": "legal@pocketfm.com",
+          "page": "https://pocketfm.com/terms-of-service"
+        },
+        {
+          "email": "grievances@pocketfm.com",
+          "page": "https://pocketfm.com/terms-of-service"
+        }
+      ],
+      "patternEvidence": [],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "kukufm.com": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:05:39.100Z",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "x6v4bajtph34efzfpikweqqbpumaxwwvnmqo3xrgplya7yxxgo2q.mx-verification.google.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "none",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://kukufm.com/",
+        "https://kukufm.com/contact-us",
+        "https://kuku.app/about/",
+        "https://kukufm.com/privacy-policy",
+        "https://kukufm.com/legal",
+        "https://kuku.app/careers/",
+        "https://kukufm.com/terms-condition",
+        "https://kukufm.com/cookie-policy",
+        "https://kukufm.com/content-grievance-redressal"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [
+        {
+          "email": "support@kukufm.com",
+          "page": "https://kukufm.com/contact-us"
+        },
+        {
+          "email": "grievance@kukufm.com",
+          "page": "https://kukufm.com/legal"
+        }
+      ],
+      "patternEvidence": [
+        {
+          "masked": "c********@kukufm.com",
+          "localShape": "a",
+          "nameInitials": null,
+          "patterns": [],
+          "page": "https://kukufm.com/terms-condition"
+        }
+      ],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "ultrahuman.com": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:05:41.523Z",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "tpgzqpfbcofjvk3bogble33kxnbczfyvpnn5fuf7hcx3o6ufzqzq.mx-verification.google.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "none",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://www.ultrahuman.com/in/",
+        "https://www.ultrahuman.com/security/",
+        "https://www.ultrahuman.com/.well-known/security.txt",
+        "https://www.ultrahuman.com/in/performance-lab/contact/",
+        "https://www.ultrahuman.com/in/termsOfSale/UltrahumanRing/",
+        "https://www.ultrahuman.com/in/termsOfSale/UltrahumanM1/",
+        "https://www.ultrahuman.com/in/privacyPolicy/",
+        "https://www.ultrahuman.com/in/termsAndCondition/"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [
+        {
+          "email": "support@ultrahuman.com",
+          "page": "https://www.ultrahuman.com/in/"
+        },
+        {
+          "email": "security@ultrahuman.com",
+          "page": "https://www.ultrahuman.com/security/"
+        },
+        {
+          "email": "feedback@ultrahuman.com",
+          "page": "https://www.ultrahuman.com/security/"
+        },
+        {
+          "email": "hello@ultrahuman.com",
+          "page": "https://www.ultrahuman.com/in/performance-lab/contact/"
+        },
+        {
+          "email": "legal@ultrahuman.com",
+          "page": "https://www.ultrahuman.com/in/termsOfSale/UltrahumanRing/"
+        }
+      ],
+      "patternEvidence": [
+        {
+          "masked": "c*****@ultrahuman.com",
+          "localShape": "a",
+          "nameInitials": null,
+          "patterns": [],
+          "page": "https://www.ultrahuman.com/in/termsAndCondition/"
+        },
+        {
+          "masked": "r***@ultrahuman.com",
+          "localShape": "a",
+          "nameInitials": null,
+          "patterns": [],
+          "page": "https://www.ultrahuman.com/in/termsAndCondition/"
+        }
+      ],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "scaler.com": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:06:03.500Z",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "quarantine",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://www.scaler.com/",
+        "https://www.scaler.com/contact/",
+        "https://www.scaler.com/about/",
+        "https://www.scaler.com/privacy",
+        "https://www.scaler.com/terms",
+        "https://www.scaler.com/careers"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [
+        {
+          "email": "support@scaler.com",
+          "page": "https://www.scaler.com/contact/"
+        },
+        {
+          "email": "info@scaler.com",
+          "page": "https://www.scaler.com/contact/"
+        },
+        {
+          "email": "hello@scaler.com",
+          "page": "https://www.scaler.com/contact/"
+        },
+        {
+          "email": "refund@scaler.com",
+          "page": "https://www.scaler.com/terms"
+        }
+      ],
+      "patternEvidence": [
+        {
+          "masked": "c*********@scaler.com",
+          "localShape": "a16",
+          "nameInitials": null,
+          "patterns": [],
+          "page": "https://www.scaler.com/contact/"
+        },
+        {
+          "masked": "p*****.j**@scaler.com",
+          "localShape": "a.a",
+          "nameInitials": "PJ",
+          "patterns": [
+            "first.last"
+          ],
+          "page": "https://www.scaler.com/terms"
+        }
+      ],
+      "inferredPattern": "first.last",
+      "patternSupport": 1,
+      "patternBasis": "named"
+    },
+    "spinny.com": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:05:46.965Z",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "reject",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://www.spinny.com/",
+        "https://www.spinny.com/contact-us/",
+        "https://www.spinny.com/contact-us/",
+        "https://www.spinny.com/about-us/",
+        "https://www.spinny.com/about-us/",
+        "https://www.spinny.com/privacy-policy/",
+        "https://www.spinny.com/terms-and-conditions/",
+        "https://www.spinny.com/careers/"
+      ],
+      "obfuscatedPages": 4,
+      "roleAddresses": [
+        {
+          "email": "contact@spinny.com",
+          "page": "https://www.spinny.com/"
+        }
+      ],
+      "patternEvidence": [],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "newtonschool.co": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:05:59.811Z",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "reject",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://www.newtonschool.co/",
+        "https://www.newtonschool.co/contact",
+        "https://www.newtonschool.co/about-us",
+        "https://www.newtonschool.co/about-us",
+        "https://www.newtonschool.co/privacy-policy",
+        "https://my.newtonschool.co/terms-and-conditions",
+        "https://www.newtonschool.co/terms-and-conditions",
+        "https://www.newtonschool.co/grievance-redressal",
+        "https://careers.newtonschool.co/newtonschool/",
+        "https://www.newtonschool.co/data-science-terms-and-conditions"
+      ],
+      "obfuscatedPages": 5,
+      "roleAddresses": [],
+      "patternEvidence": [],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "agnikul.in": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:06:01.532Z",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": null,
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://agnikul.in/",
+        "https://agnikul.in/contact-us/",
+        "https://agnikul.in/contact-us/",
+        "https://agnikul.in/careers/",
+        "https://agnikul.in/wp-content/uploads/2026/08/Agnikul-Cosmos_Privacy-Policy.pdf",
+        "https://agnikul.in/wp-content/uploads/2026/08/Agnikul-Cosmos_-Terms-of-Use.pdf"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [
+        {
+          "email": "vendor_relations@agnikul.in",
+          "page": "https://agnikul.in/"
+        }
+      ],
+      "patternEvidence": [
+        {
+          "masked": "c******@agnikul.in",
+          "localShape": "a",
+          "nameInitials": null,
+          "patterns": [],
+          "page": "https://agnikul.in/careers/"
+        },
+        {
+          "masked": "h***********@agnikul.in",
+          "localShape": "a",
+          "nameInitials": null,
+          "patterns": [],
+          "page": "https://agnikul.in/careers/"
+        },
+        {
+          "masked": "p************@agnikul.in",
+          "localShape": "a",
+          "nameInitials": null,
+          "patterns": [],
+          "page": "https://agnikul.in/careers/"
+        },
+        {
+          "masked": "c***************@agnikul.in",
+          "localShape": "a",
+          "nameInitials": null,
+          "patterns": [],
+          "page": "https://agnikul.in/wp-content/uploads/2026/08/Agnikul-Cosmos_Privacy-Policy.pdf"
+        }
+      ],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "skyroot.in": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:06:01.006Z",
+      "mx": [
+        "skyroot-in-1.fortimailcloud.com",
+        "skyroot-in-2.fortimailcloud.com",
+        "skyroot-in.mail.protection.outlook.com"
+      ],
+      "provider": "Microsoft 365",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "quarantine",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://www.skyroot.in/",
+        "https://www.skyroot.in/contact",
+        "https://www.skyroot.in/about-skyroot",
+        "https://www.skyroot.in/careers",
+        "https://www.skyroot.in/about-skyroot"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [],
+      "patternEvidence": [],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "digantara.co.in": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:06:02.846Z",
+      "mx": [
+        "digantara-co-in.mail.protection.outlook.com"
+      ],
+      "provider": "Microsoft 365",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "none",
+      "robotsFound": false,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://www.digantara.co.in/",
+        "https://www.digantara.co.in/privacy-policy",
+        "https://www.digantara.co.in/terms-of-service",
+        "https://www.digantara.co.in/careers",
+        "https://www.digantara.co.in/cookie-policy"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [
+        {
+          "email": "info@digantara.co.in",
+          "page": "https://www.digantara.co.in/"
+        }
+      ],
+      "patternEvidence": [],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "pixxel.space": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:06:02.659Z",
+      "mx": [
+        "smtp.google.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "reject",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://www.pixxel.space/",
+        "https://www.pixxel.space/contact",
+        "https://www.pixxel.space/about-us",
+        "https://www.pixxel.space/team",
+        "https://www.pixxel.space/privacy-policy",
+        "https://www.pixxel.space/careers"
+      ],
+      "obfuscatedPages": 2,
+      "roleAddresses": [],
+      "patternEvidence": [],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "apna.co": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:05:54.783Z",
+      "mx": [
+        "smtp.google.com",
+        "aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "ms81285017.msv1.invalid"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "quarantine",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://apna.co/",
+        "https://apna.co/contact-us",
+        "https://apna.co/privacy",
+        "https://apna.co/terms-of-service",
+        "https://apna.co/terms-and-conditions",
+        "https://careers.apna.co/",
+        "https://apna.co/jobs/it-information-security-jobs",
+        "https://apna.co/jobs/legal-regulatory-jobs",
+        "https://apna.co/jobs/security-services-jobs",
+        "https://apna.co/vulnerability-disclosure-policy",
+        "https://apna.co/terms-conditions-monetisation",
+        "https://apna.co/jobs/tata-aia-life-insurance-company-limited-jobs",
+        "https://apna.co/jobs/bharti-axa-life-insurance-company-limited-jobs",
+        "https://apna.co/jobs/teamlease-services-limited-jobs",
+        "https://apna.co/jobs/sbi-life-insurance-company-limited-jobs",
+        "https://apna.co/jobs/hdfc-life-insurance-company-limited-jobs",
+        "https://apna.co/jobs/security-guard-jobs",
+        "https://apna.co/jobs/legal-jobs"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [
+        {
+          "email": "support@apna.co",
+          "page": "https://apna.co/"
+        },
+        {
+          "email": "apna_escalations@apna.co",
+          "page": "https://apna.co/contact-us"
+        },
+        {
+          "email": "ankit.grievance@apna.co",
+          "page": "https://apna.co/terms-and-conditions"
+        },
+        {
+          "email": "fasttrack-support@apna.co",
+          "page": "https://apna.co/terms-and-conditions"
+        },
+        {
+          "email": "security@apna.co",
+          "page": "https://apna.co/vulnerability-disclosure-policy"
+        }
+      ],
+      "patternEvidence": [],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "exponent.energy": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:06:04.699Z",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "none",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://www.exponent.energy/",
+        "https://www.exponent.energy/legal",
+        "https://www.exponent.energy/careers",
+        "https://www.exponent.energy/vehicles/contact-us",
+        "https://www.exponent.energy/ESG-Policy-Statement"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [
+        {
+          "email": "grievances@exponent.energy",
+          "page": "https://www.exponent.energy/"
+        },
+        {
+          "email": "partnerships@exponent.energy",
+          "page": "https://www.exponent.energy/"
+        },
+        {
+          "email": "hey@exponent.energy",
+          "page": "https://www.exponent.energy/legal"
+        },
+        {
+          "email": "hr@exponent.energy",
+          "page": "https://www.exponent.energy/careers"
+        }
+      ],
+      "patternEvidence": [],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "eulermotors.com": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:06:05.754Z",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "quarantine",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://www.eulermotors.com/en/",
+        "https://www.eulermotors.com/en/contact-us/",
+        "https://www.eulermotors.com/en/about-us/",
+        "https://www.eulermotors.com/en/terms/"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [
+        {
+          "email": "customercare@eulermotors.com",
+          "page": "https://www.eulermotors.com/en/"
+        },
+        {
+          "email": "hr@eulermotors.com",
+          "page": "https://www.eulermotors.com/en/contact-us/"
+        }
+      ],
+      "patternEvidence": [
+        {
+          "masked": "e*****@eulermotors.com",
+          "localShape": "a",
+          "nameInitials": "EE",
+          "patterns": [
+            "first"
+          ],
+          "page": "https://www.eulermotors.com/en/contact-us/"
+        }
+      ],
+      "inferredPattern": "first",
+      "patternSupport": 1,
+      "patternBasis": "named"
+    },
+    "cynlr.com": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:06:05.548Z",
+      "mx": [
+        "cynlr-com.mail.protection.outlook.com"
+      ],
+      "provider": "Microsoft 365",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "quarantine",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://www.cynlr.com/",
+        "https://www.cynlr.com/contact-us",
+        "https://www.cynlr.com/privacy-policy",
+        "https://www.cynlr.com/careers",
+        "https://www.cynlr.com/terms-of-use"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [
+        {
+          "email": "contact@cynlr.com",
+          "page": "https://www.cynlr.com/privacy-policy"
+        },
+        {
+          "email": "talent@cynlr.com",
+          "page": "https://www.cynlr.com/careers"
+        }
+      ],
+      "patternEvidence": [
+        {
+          "masked": "r****.g******@cynlr.com",
+          "localShape": "a.a",
+          "nameInitials": null,
+          "patterns": [],
+          "page": "https://www.cynlr.com/careers"
+        },
+        {
+          "masked": "s********.j*@cynlr.com",
+          "localShape": "a.a",
+          "nameInitials": null,
+          "patterns": [],
+          "page": "https://www.cynlr.com/careers"
+        },
+        {
+          "masked": "c***.j****@cynlr.com",
+          "localShape": "a.a",
+          "nameInitials": null,
+          "patterns": [],
+          "page": "https://www.cynlr.com/careers"
+        },
+        {
+          "masked": "s***.c*@cynlr.com",
+          "localShape": "a.a",
+          "nameInitials": null,
+          "patterns": [],
+          "page": "https://www.cynlr.com/careers"
+        },
+        {
+          "masked": "s*********.s***@cynlr.com",
+          "localShape": "a.a",
+          "nameInitials": null,
+          "patterns": [],
+          "page": "https://www.cynlr.com/careers"
+        },
+        {
+          "masked": "t****.s*****@cynlr.com",
+          "localShape": "a.a",
+          "nameInitials": null,
+          "patterns": [],
+          "page": "https://www.cynlr.com/careers"
+        }
+      ],
+      "inferredPattern": "first.last",
+      "patternSupport": 0.5,
+      "patternBasis": "shape"
+    },
+    "classplus.co": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:07:04.747Z",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "none",
+      "robotsFound": false,
+      "robotsBlocked": [],
+      "pagesFetched": [],
+      "obfuscatedPages": 0,
+      "roleAddresses": [],
+      "patternEvidence": [],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "seekho.ai": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:14:20.592Z",
+      "mx": [],
+      "provider": "None",
+      "acceptsMail": false,
+      "spf": false,
+      "dmarc": null,
+      "robotsFound": false,
+      "robotsBlocked": [],
+      "pagesFetched": [],
+      "obfuscatedPages": 0,
+      "roleAddresses": [],
+      "patternEvidence": [],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "classplusapp.com": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:06:06.236Z",
+      "mx": [],
+      "provider": "None",
+      "acceptsMail": false,
+      "spf": true,
+      "dmarc": "none",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://classplusapp.com/",
+        "https://classplusapp.com/contact",
+        "https://classplusapp.com/about-us",
+        "https://classplusapp.com/privacyPolicy",
+        "https://classplusapp.com/terms",
+        "https://classplusapp.com/careers"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [
+        {
+          "email": "support@classplusapp.com",
+          "page": "https://classplusapp.com/terms"
+        }
+      ],
+      "patternEvidence": [],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "seekhoapp.com": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:06:07.269Z",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "none",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://seekho.in/",
+        "https://seekho.in/contact-us/",
+        "https://seekho.in/team/",
+        "https://seekho.in/privacy-policy/",
+        "https://seekho.in/terms-and-conditions/"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [
+        {
+          "email": "support@seekhoapp.com",
+          "page": "https://seekho.in/"
+        }
+      ],
+      "patternEvidence": [],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "seekho.in": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:06:07.530Z",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": null,
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://seekho.in/",
+        "https://seekho.in/contact-us/",
+        "https://seekho.in/team/",
+        "https://seekho.in/privacy-policy/",
+        "https://seekho.in/terms-and-conditions/",
+        "https://seekho.in/cancellation-policy/"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [],
+      "patternEvidence": [],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "zepto.com": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:06:06.010Z",
+      "mx": [
+        "smtp.google.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "quarantine",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://www.zepto.com/",
+        "https://www.zepto.com/contact",
+        "https://www.zepto.com/contact-us",
+        "https://www.zepto.com/about",
+        "https://www.zepto.com/about-us",
+        "https://www.zepto.com/company",
+        "https://www.zepto.com/team",
+        "https://www.zepto.com/privacy",
+        "https://www.zepto.com/privacy-policy",
+        "https://www.zepto.com/terms",
+        "https://www.zepto.com/terms-of-service",
+        "https://www.zepto.com/terms-and-conditions",
+        "https://www.zepto.com/grievance",
+        "https://www.zepto.com/grievance-redressal",
+        "https://www.zepto.com/legal",
+        "https://www.zepto.com/careers",
+        "https://www.zepto.com/security"
+      ],
+      "obfuscatedPages": 0,
+      "roleAddresses": [],
+      "patternEvidence": [],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "changejar.in": {
+      "version": 4,
+      "checkedAt": "2026-12-05T22:06:46.400Z",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "reject",
+      "robotsFound": false,
+      "robotsBlocked": [],
+      "pagesFetched": [],
+      "obfuscatedPages": 0,
+      "roleAddresses": [],
+      "patternEvidence": [],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    }
+  }
+}

@@ -1,0 +1,683 @@
+{
+  "batch": "consumer-edtech",
+  "researchedAt": "2026-12-06",
+  "companies": [
+    {
+      "name": "Zepto",
+      "website": "https://www.zeptonow.com",
+      "emailDomain": "zepto.com",
+      "oneLiner": "Quick-commerce app delivering groceries and household essentials in about 10 minutes from a network of dark stores.",
+      "hq": "Bengaluru",
+      "globalHq": null,
+      "founded": 2021,
+      "status": "private",
+      "stage": "Pre-IPO private placement (Aug 2026)",
+      "headcount": null,
+      "notes": "Legal entity Zepto Limited (formerly Kiranakart Technologies Pvt Ltd), incorporated in Mumbai in Dec 2020; the Zepto app launched in 2021 (YC lists founding as 2020; YC W21). Registered office Mumbai, corporate office Bengaluru (moved from Mumbai during FY25). SEBI-approved UDRHP filed June 2026, but the IPO was paused on 1 Aug 2026 in favour of a pre-IPO placement (reported at ~$4.5B vs $7B in Oct 2025); the CEO told staff the new target is a Feb-May 2027 listing. IPO filings list the website as zepto.com and use @zepto.com addresses, so founders most likely use zepto.com rather than zeptonow.com.",
+      "sources": [
+        { "url": "https://cdn.zeptonow.com/investors/documents/Zepto%20Limited%20-%20UDRHP-I.pdf", "title": "Zepto Limited - Updated Draft Red Herring Prospectus-I (June 2026)", "supports": "incorporation Dec 2020 as Kiranakart Technologies, registered office Mumbai, corporate office Bengaluru, website and email domain zepto.com" },
+        { "url": "https://cdn.zeptonow.com/investors/documents/Press%20Release.pdf", "title": "Zepto announces Primary Pre-IPO Private Placement (press release)", "supports": "IPO deferred, pre-IPO placement, cash position" },
+        { "url": "https://www.business-standard.com/markets/news/zepto-seals-pre-ipo-fundraise-defers-listing-to-focus-on-execution-126080101115_1.html", "title": "Zepto seals pre-IPO fundraise, defers listing to focus on execution | Business Standard", "supports": "status (private, listing deferred Aug 2026), ~$4.5B placement valuation, founders as Stanford dropouts" },
+        { "url": "https://inc42.com/buzz/zepto-to-now-re-attempt-ipo-by-may-2027-report/", "title": "Zepto Confirms IPO Pause, Plans Pre-IPO Fundraise | Inc42", "supports": "new IPO window Feb-May 2027, FY26 financials" },
+        { "url": "https://inc42.com/buzz/zepto-drhp-a-look-at-shareholding-pattern-key-executives/", "title": "Zepto DRHP: A Look At Shareholding Pattern & Key Executives | Inc42", "supports": "founder titles (MD & CEO; Whole-Time Director & President - Technology and Product)" },
+        { "url": "https://www.ycombinator.com/companies/zepto", "title": "Zepto | Y Combinator", "supports": "YC Winter 2021 batch, founders" },
+        { "url": "https://www.businesstoday.in/latest/corporate/story/how-two-19-year-old-stanford-dropouts-founded-zepto-312034-2021-11-12", "title": "How two 19-year-old Stanford dropouts founded Zepto | BusinessToday", "supports": "Zepto founded April 2021 after KiranaKart, founders' Stanford CS enrolment" }
+      ],
+      "founders": [
+        {
+          "name": "Aadit Palicha",
+          "role": "Co-founder, Managing Director & CEO",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": null,
+          "education": [
+            { "school": "GEMS Modern Academy, Dubai", "degree": null, "field": null, "endYear": null, "source": "https://gulfnews.com/uae/dubai-students-car-pool-app-is-a-runaway-hit-with-parents-1.66994020" },
+            { "school": "Stanford University", "degree": "Undergraduate (dropped out)", "field": "Computer Science", "endYear": null, "source": "https://www.businesstoday.in/latest/corporate/story/how-two-19-year-old-stanford-dropouts-founded-zepto-312034-2021-11-12" }
+          ],
+          "experience": [
+            { "company": "GoPool", "role": "Founder", "source": "https://gulfnews.com/uae/dubai-students-car-pool-app-is-a-runaway-hit-with-parents-1.66994020" },
+            { "company": "KiranaKart", "role": "Co-founder", "source": "https://www.businesstoday.in/latest/corporate/story/how-two-19-year-old-stanford-dropouts-founded-zepto-312034-2021-11-12" }
+          ],
+          "hometown": { "place": "Mumbai, Maharashtra", "source": "https://neon.fund/podcasts/how-zepto-made-10-mins-grocery-delivery-possible-in-india-at-scale-with-founder-ceo-aadit-palicha/" },
+          "facts": [
+            { "text": "While a student at GEMS Modern Academy in Dubai, built GoPool, a school carpooling app that won a Dh53,550 grant from Emirates NBD.", "source": "https://gulfnews.com/uae/dubai-students-car-pool-app-is-a-runaway-hit-with-parents-1.66994020" },
+            { "text": "Dropped out of Stanford CS to run KiranaKart (45-minute grocery delivery in Mumbai), then pivoted to 10-minute delivery as Zepto in 2021.", "source": "https://www.businesstoday.in/latest/corporate/story/how-two-19-year-old-stanford-dropouts-founded-zepto-312034-2021-11-12" },
+            { "text": "Told employees at a July 2026 town hall that Zepto now plans to list between February and May 2027.", "source": "https://inc42.com/buzz/zepto-to-now-re-attempt-ipo-by-may-2027-report/" }
+          ],
+          "links": { "website": null, "x": "https://x.com/aadit_palicha", "github": null }
+        },
+        {
+          "name": "Kaivalya Vohra",
+          "role": "Co-founder, Whole-time Director & President - Technology and Product",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [
+            { "school": "Dubai College, Dubai", "degree": "GCE A-Level", "field": "Computer Science", "endYear": null, "source": "https://cms.unlistedzone.com/api/public/reports/annual-reports/2026/233/2026-annual-report-1787804102.pdf" },
+            { "school": "Stanford University", "degree": "Undergraduate (dropped out)", "field": "Computer Science", "endYear": null, "source": "https://www.businesstoday.in/latest/corporate/story/how-two-19-year-old-stanford-dropouts-founded-zepto-312034-2021-11-12" }
+          ],
+          "experience": [
+            { "company": "KiranaKart", "role": "Co-founder", "source": "https://www.businesstoday.in/latest/corporate/story/how-two-19-year-old-stanford-dropouts-founded-zepto-312034-2021-11-12" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Was Zepto's CTO until January 2024, when first employee Nikhil Mittal was elevated to CTO, with the CTO and CPO reporting to him.", "source": "https://www.business-standard.com/companies/start-ups/quick-commerce-app-zepto-elevates-nikhil-mittal-to-chief-technology-officer-124012400842_1.html" },
+            { "text": "Worked with Aadit Palicha on earlier projects, including a ride-hailing commute app for school kids, before KiranaKart and Zepto.", "source": "https://techcrunch.com/2021/10/31/indias-zepto-a-10-minute-grocery-delivery-app-founded-by-two-19-year-old-stanford-dropouts-raises-60-million/" },
+            { "text": "Told Digit (June 2026) that Zepto uses AI across search, product discovery, recommendations and customer support.", "source": "https://www.digit.in/features/general/zepto-co-founder-kaivalya-vohra-on-how-ai-is-changing-quick-commerce.html" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    },
+    {
+      "name": "Rapido",
+      "website": "https://www.rapido.bike",
+      "emailDomain": "rapido.bike",
+      "oneLiner": "Ride-hailing app offering bike taxis, autos and cabs across 400+ Indian cities, with a zero-commission driver model.",
+      "hq": "Bengaluru",
+      "globalHq": null,
+      "founded": 2015,
+      "status": "private",
+      "stage": "Series F (2026)",
+      "headcount": null,
+      "notes": "Operated by Roppen Transportation Services Pvt Ltd. Raised $240M primary (part of a $730M primary + secondary deal) led by Prosus in May 2026 at a ~$3B valuation. The co-founders were reclassified as non-promoter shareholders in 2025 ahead of a planned IPO; in Dec 2026 they said the company is operationally profitable and a listing is likely in 2-3 years. Also runs a food-delivery pilot, Ownly, in Bengaluru. Corporate emails on rapido.bike (privacy and terms contacts).",
+      "sources": [
+        { "url": "https://www.prosus.com/news-insights/2026/prosus-leads-us-dollars-240m-primary-funding-in-rapido-demonstrating-conviction-in-indias-digital-economy", "title": "Prosus leads US$240 million primary funding in Rapido | Prosus", "supports": "May 2026 funding, $3B post-money valuation, legal entity" },
+        { "url": "https://entrackr.com/decoding/westbridge-and-prosus-own-56-stake-in-rapido-after-latest-240-mn-funding-round-11902875", "title": "WestBridge and Prosus own 56% stake in Rapido after latest $240 Mn funding round | Entrackr", "supports": "Series F CCPS, Bengaluru base, founded 2015, three co-founders" },
+        { "url": "https://www.livemint.com/companies/start-ups/rapido-founders-promoters-ipo-process-public-market-debut-11770783740891.html", "title": "Rapido founders shed 'promoter' tags for IPO | Mint", "supports": "founders reclassified as non-promoters, Aravind Sanka continues as CEO" },
+        { "url": "https://www.cnbctv18.com/business/startup/rapido-ipo-plans-operational-profitability-aravind-sanka-pavan-guntupalli-20047678.htm", "title": "Rapido eyes IPO in 2-3 years, says no rush as it turns operationally profitable | CNBC TV18", "supports": "Dec 2026 status, IPO timeline, zero-commission model" },
+        { "url": "https://www.newindianexpress.com/business/2026/Jun/15/well-capitalised-not-chasing-ipo-timeline-rapido-co-founder-aravind-sanka", "title": "Well capitalised, not chasing IPO timeline: Rapido co-founder Aravind Sanka | The New Indian Express", "supports": "400-city footprint, Ownly food delivery in Bengaluru" },
+        { "url": "https://www.rapido.bike/About", "title": "About Us | Rapido", "supports": "founders, inception in 2015" },
+        { "url": "https://www.rapido.bike/privacy.html", "title": "Rapido - Privacy Policy", "supports": "rapido.bike email domain" }
+      ],
+      "founders": [
+        {
+          "name": "Aravind Sanka",
+          "role": "Co-founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Bhubaneswar (IIT Bhubaneswar)", "degree": "B.Tech", "field": "Mechanical Engineering", "endYear": 2012, "source": "https://www.dnaindia.com/business/report-meet-aravind-sanka-iit-alumnus-and-former-flipkart-employee-who-cofounded-rs-6800-crore-company-rapido-3041181" }
+          ],
+          "experience": [
+            { "company": "Flipkart", "role": "Supply Chain Finance Business Partner", "source": "https://yourstory.com/people/aravind-sanka" },
+            { "company": "theKarrier", "role": "Co-founder", "source": "https://yourstory.com/people/aravind-sanka" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Joined Flipkart as a management trainee and worked on financial planning for the expansion of its Ekart logistics arm.", "source": "https://www.dnaindia.com/business/report-meet-aravind-sanka-iit-alumnus-and-former-flipkart-employee-who-cofounded-rs-6800-crore-company-rapido-3041181" },
+            { "text": "His founder experience in intra-city logistics at theKarrier led directly to Rapido's two-wheeler ride-sharing idea.", "source": "https://westbridgecap.com/people/founder/aravind-sanka" },
+            { "text": "Told The New Indian Express (June 2026) Rapido is well capitalised and not chasing an IPO timeline after growing from under 100 to ~400 cities.", "source": "https://www.newindianexpress.com/business/2026/Jun/15/well-capitalised-not-chasing-ipo-timeline-rapido-co-founder-aravind-sanka" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Pavan Guntupalli",
+          "role": "Co-founder",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": "Bengaluru",
+          "education": [
+            { "school": "Indian Institute of Technology Kharagpur (IIT Kharagpur)", "degree": "B.Tech", "field": "Electronics and Electrical Communication Engineering", "endYear": 2012, "source": "https://kgpchronicle.iitkgp.ac.in/iit-kgp-alumnus-led-rapido-becomes-unicorn-with-fresh-120-million-funding/" }
+          ],
+          "experience": [
+            { "company": "Samsung Research India", "role": "Software Developer", "source": "https://kgpchronicle.iitkgp.ac.in/iit-kgp-alumnus-led-rapido-becomes-unicorn-with-fresh-120-million-funding/" },
+            { "company": "Roppen Labs", "role": "Co-founder", "source": "https://westbridgecap.com/people/founder/pavan-guntupalli" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "A programmer by training who is fluent in Korean, per his WestBridge Capital founder profile.", "source": "https://westbridgecap.com/people/founder/pavan-guntupalli" },
+            { "text": "Told Business Today (Dec 2026) bike-taxi platforms could deploy up to 80 million two-wheelers by 2030, citing the Supreme Court's Karnataka bike-taxi ruling.", "source": "https://www.businesstoday.in/latest/corporate/story/rapido-estimates-80-million-bikes-by-2030-sees-big-bike-taxi-opportunity-570269-2026-11-30" },
+            { "text": "Appeared with Aravind Sanka on CNBC-TV18's Young Turks (Dec 2026), saying Rapido is operationally profitable and in no rush to list.", "source": "https://www.cnbctv18.com/business/startup/rapido-ipo-plans-operational-profitability-aravind-sanka-pavan-guntupalli-20047678.htm" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Rishikesh SR",
+          "role": "Co-founder",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [
+            { "school": "PES University, Bengaluru", "degree": null, "field": "Computer Science", "endYear": null, "source": "https://westbridgecap.com/people/founder/rishikesh-s-r" }
+          ],
+          "experience": [
+            { "company": "IMPStant", "role": "Founder", "source": "https://westbridgecap.com/people/founder/rishikesh-s-r" },
+            { "company": "Karrier (theKarrier)", "role": "Founder", "source": "https://westbridgecap.com/people/founder/rishikesh-s-r" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Started two startups after graduating, fintech IMPStant and mini-truck logistics aggregator Karrier, before co-founding Rapido.", "source": "https://westbridgecap.com/people/founder/rishikesh-s-r" },
+            { "text": "Said at Inc42's AI Summit (May 2026) that about two-thirds of Rapido's coding is AI-assisted, cutting idea-to-production from ~2.5 months to ~2 weeks.", "source": "https://inc42.com/buzz/over-60-of-coding-at-rapido-is-done-by-ai-cofounder-rishikesh-sr/" },
+            { "text": "Told BW Disrupt (Oct 2026) Rapido went from ~90 to 400+ cities in 18 months and is now pushing into district towns ('Deeper Bharat').", "source": "https://www.bwdisrupt.com/article/we-have-moved-beyond-thinking-of-rapido-as-only-bike-taxi-company-co-founder-rishikesh-sr-629278" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    },
+    {
+      "name": "Pocket FM",
+      "website": "https://www.pocketfm.com",
+      "emailDomain": "pocketfm.com",
+      "oneLiner": "AI-assisted serialized audio-drama platform where listeners pay per episode; most revenue now comes from the US.",
+      "hq": "Bengaluru",
+      "globalHq": "Culver City, California, USA",
+      "founded": 2018,
+      "status": "private",
+      "stage": "Series D (2024)",
+      "headcount": null,
+      "notes": "Operated by US-domiciled parent Pocket Entertainment (also runs AI microdrama app Pocket Saga), which describes itself as headquartered in both Bengaluru and Culver City. Last closed round was a $103M Series D (Mar 2024, ~$750M valuation). In 2026 it reported a $500M revenue run rate with the US at ~70% of it, and was in talks to raise $100-120M (not confirmed closed). ET reported reverse-flip talks to move the holding company to India for a possible domestic IPO, but the CEO told TechCrunch there are no IPO plans for the next 24 months. Shut its Pocket TV microdrama app. Company email addresses use pocketfm.com.",
+      "sources": [
+        { "url": "https://www.prnewswire.com/news-releases/pocket-entertainment-surpasses-500m-arr-as-ai-reshapes-how-entertainment-is-created-and-scaled-302875605.html", "title": "Pocket Entertainment Surpasses $500M ARR | PR Newswire", "supports": "parent company, HQ in Bengaluru and Culver City, founded 2018, founders, pocketfm.com email domain" },
+        { "url": "https://techcrunch.com/2026/09/10/indias-pocket-fm-doubles-revenue-run-rate-to-500m-as-ai-powers-93-of-audio-content/", "title": "India's Pocket FM doubles revenue run rate to $500M as AI powers 93% of audio content | TechCrunch", "supports": "US share of revenue, pay-per-episode model, Pocket Saga, funding talks, no near-term IPO" },
+        { "url": "https://www.livemint.com/companies/news/pocket-fm-fundraise-talks-audio-entertainment-platform-india-ai-11777519441949.html", "title": "Pocket FM revives funding talks, seeks to raise around $120 million | Mint", "supports": "last round Series D Mar 2024 at ~$750M, Rohan Nayak as CEO" },
+        { "url": "https://m.economictimes.com/tech/startups/pocket-fm-begins-reverse-flip-talks-eyes-potential-india-ipo/amp_articleshow/131781036.cms", "title": "Pocket FM begins reverse flip talks; eyes potential India IPO | The Economic Times", "supports": "US-housed holding company, reverse-flip talks" },
+        { "url": "https://inc42.com/buzz/pocket-fm-eyes-15-20-ebitda-margin-global-expansion-with-ai-led-content-push/", "title": "Pocket FM Eyes 15%-20% EBITDA Margin, Global Expansion With AI-Led Content Push | Inc42", "supports": "Pocket TV shutdown, Sherpa launch, Series D details" },
+        { "url": "https://www.fortuneindia.com/people/rohan-nayak-prateek-dixit-nishant-ks", "title": "Rohan Nayak, Prateek Dixit, Nishant KS | Fortune India 40 Under 40 2023", "supports": "founders' IIT Kharagpur link, Prateek Dixit as CTO" },
+        { "url": "https://pocketfm.com/privacy-policy", "title": "Pocket FM Privacy Policy", "supports": "pocketfm.com email domain" }
+      ],
+      "founders": [
+        {
+          "name": "Rohan Nayak",
+          "role": "Co-founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Kharagpur (IIT Kharagpur)", "degree": null, "field": null, "endYear": null, "source": "https://www.fortuneindia.com/people/rohan-nayak-prateek-dixit-nishant-ks" }
+          ],
+          "experience": [
+            { "company": "Cube26", "role": "Product Lead", "source": "https://yourstory.com/2024/04/how-pocket-fm-%63racked-audio-entertainment-rohan-nayak-interview" },
+            { "company": "Paytm", "role": null, "source": "https://yourstory.com/2024/04/how-pocket-fm-%63racked-audio-entertainment-rohan-nayak-interview" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Came up with Pocket FM during three-hour metro commutes from Gurugram to Paytm's Noida office, after Paytm acquired his employer Cube26.", "source": "https://yourstory.com/2024/04/how-pocket-fm-%63racked-audio-entertainment-rohan-nayak-interview" },
+            { "text": "Told TechCrunch (Sep 2026) AI now powers 93% of Pocket FM's catalog and has made production about 80x cheaper.", "source": "https://techcrunch.com/2026/09/10/indias-pocket-fm-doubles-revenue-run-rate-to-500m-as-ai-powers-93-of-audio-content/" },
+            { "text": "Named to Fortune India's 40 Under 40 (2023) with his co-founders.", "source": "https://www.fortuneindia.com/people/rohan-nayak-prateek-dixit-nishant-ks" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Prateek Dixit",
+          "role": "Co-founder & CTO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Information Technology, Allahabad (IIIT Allahabad)", "degree": "B.Tech", "field": "Information Technology", "endYear": 2012, "source": "https://alumni.iiita.ac.in/wp-content/uploads/2022/04/IIITA-Alumni-Newsletter-Jan-March-2022.pdf" }
+          ],
+          "experience": [
+            { "company": "Flipkart", "role": null, "source": "https://www.analyticsinsight.net/author/prateek-dixit" },
+            { "company": "Grofers", "role": null, "source": "https://www.analyticsinsight.net/author/prateek-dixit" },
+            { "company": "Hike", "role": null, "source": "https://www.analyticsinsight.net/author/prateek-dixit" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Said more than 70% of the code behind Pocket FM's AI algorithms was built in-house (Fortune India, 2023).", "source": "https://www.fortuneindia.com/people/rohan-nayak-prateek-dixit-nishant-ks" },
+            { "text": "Launched Sherpa, a multi-agent fiction-writing platform for 10- to 1,000-episode stories trained on Pocket FM engagement data (Sep 2026).", "source": "https://inc42.com/buzz/pocket-fm-eyes-15-20-ebitda-margin-global-expansion-with-ai-led-content-push/" },
+            { "text": "Told Inc42 (Sep 2026) he aims to lift Pocket FM's EBITDA margin from ~5% to 15-20% using AI, with Japan and South Korea launches planned.", "source": "https://inc42.com/buzz/pocket-fm-eyes-15-20-ebitda-margin-global-expansion-with-ai-led-content-push/" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Nishanth KS",
+          "role": "Co-founder (oversees product strategy and technology)",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Kharagpur (IIT Kharagpur)", "degree": null, "field": null, "endYear": null, "source": "https://www.fortuneindia.com/people/rohan-nayak-prateek-dixit-nishant-ks" }
+          ],
+          "experience": [
+            { "company": "JioSaavn", "role": "Director of Product Management", "source": "https://entrackr.com/author/nishanth" },
+            { "company": "Grofers", "role": "Senior Product Manager", "source": "https://entrackr.com/author/nishanth" },
+            { "company": "Townrush", "role": "Founding member", "source": "https://entrackr.com/author/nishanth" },
+            { "company": "Flipkart", "role": "Analytics and operations roles", "source": "https://entrackr.com/author/nishanth" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "IIT Kharagpur batchmate of CEO Rohan Nayak; the two had long planned to start a company together.", "source": "https://www.fortuneindia.com/people/rohan-nayak-prateek-dixit-nishant-ks" },
+            { "text": "Led Pocket TV, Pocket FM's microdrama vertical.", "source": "https://entrackr.com/guest-post/microdrama-has-a-retention-problem-everything-else-flows-from-it-12121705" },
+            { "text": "Argued in an Entrackr op-ed (July 2026) that microdrama's core problem is retention and AI's real value is catalogue depth, not cheaper content.", "source": "https://entrackr.com/guest-post/microdrama-has-a-retention-problem-everything-else-flows-from-it-12121705" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    },
+    {
+      "name": "Kuku FM",
+      "website": "https://kukufm.com",
+      "emailDomain": "kukufm.com",
+      "oneLiner": "Subscription apps for vernacular audio series (Kuku FM) and microdramas (Kuku TV), mainly for Indian audiences.",
+      "hq": "Bengaluru",
+      "globalHq": null,
+      "founded": 2018,
+      "status": "private",
+      "stage": "Series D (2025)",
+      "headcount": null,
+      "notes": "Parent Kuku Technologies Ltd (formerly Mebigo Labs), incorporated Aug 2018; registered office Mumbai, corporate office Bengaluru (HSR Layout). Filed a confidential DRHP in June 2026; SEBI issued observations on 11 Sep 2026, allowing an IPO of up to ~Rs 3,500 Cr targeted for H1 2027 (not yet listed). Last private round: $85M Series D led by Granite Asia (Oct 2025). FY26 revenue Rs 1,484 Cr with a Rs 183 Cr net profit (about half from a one-time tax credit). The corporate site is now kuku.app, but support and grievance addresses use @kukufm.com.",
+      "sources": [
+        { "url": "https://inc42.com/buzz/sebi-greenlights-kuku-technologies-%E2%82%B93500-cr-ipo/", "title": "SEBI Greenlights Kuku Technologies' Rs 3,500 Cr IPO | Inc42", "supports": "SEBI observation letter Sep 2026, founded 2018, founders, Kuku FM / Kuku TV / Guru" },
+        { "url": "https://www.moneycontrol.com/news/business/startup/kuku-files-confidentially-for-an-ipo-plans-to-raise-upto-360-million-at-a-valuation-of-1-8-billion-13940491.html", "title": "Kuku files confidentially for an IPO | Moneycontrol", "supports": "confidential IPO filing June 2026, $85M round Oct 2025" },
+        { "url": "https://news.ventureintelligence.com/public-market/audio-storytelling-platform-kuku-fm-to-file-updated-drhp", "title": "Audio storytelling platform Kuku FM to file updated DRHP | Venture Intelligence", "supports": "Bengaluru base, listing targeted for H1 2027" },
+        { "url": "https://kuku.app/newsroom/", "title": "Kuku Newsroom | Kuku", "supports": "founder titles, registered office Mumbai, corporate office Bengaluru" },
+        { "url": "https://kukufm.com/privacy-policy", "title": "Privacy Policy | Kuku FM", "supports": "kukufm.com email domain, Bengaluru corporate office, legal entity name" },
+        { "url": "https://indianstartupnews.com/news/kuku-fms-parent-posts-rs-183-crore-profit-in-fy26-but-about-half-the-profit-is-a-one-time-tax-gain-12837041", "title": "Kuku FM's parent posts Rs 183 crore profit in FY26 | Indian Startup News", "supports": "FY26 financials, Series D led by Granite Asia, IPO not yet priced" },
+        { "url": "https://www.livemint.com/mint-lounge/business-of-life/lal-chand-bisu-co-founder-kuku-fm-profile-interview-mint-business-lounge-11755158472904.html", "title": "Lal Chand Bisu of Kuku FM believes in pumping up the volume | Mint", "supports": "founders' IIT Jodhpur background, EasyPrep, Bengaluru office" },
+        { "url": "https://yourstory.com/2020/10/iit-mumbai-podcast-startup-kuku-fm-3one4", "title": "This podcast startup by IIT alumni is revolutionising the traditional radio | YourStory", "supports": "co-founders' prior ventures (EasyPrep, Toppr Doubts)" }
+      ],
+      "founders": [
+        {
+          "name": "Lal Chand Bisu",
+          "role": "Co-founder, Chairperson, Managing Director & CEO",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Jodhpur (IIT Jodhpur)", "degree": null, "field": null, "endYear": 2012, "source": "https://www.livemint.com/mint-lounge/business-of-life/lal-chand-bisu-co-founder-kuku-fm-profile-interview-mint-business-lounge-11755158472904.html" }
+          ],
+          "experience": [
+            { "company": "EasyPrep", "role": "Founder", "source": "https://www.livemint.com/mint-lounge/business-of-life/lal-chand-bisu-co-founder-kuku-fm-profile-interview-mint-business-lounge-11755158472904.html" }
+          ],
+          "hometown": { "place": "Bathoth, Sikar district, Rajasthan", "source": "https://www.livemint.com/mint-lounge/business-of-life/lal-chand-bisu-co-founder-kuku-fm-profile-interview-mint-business-lounge-11755158472904.html" },
+          "facts": [
+            { "text": "Founded test-prep startup EasyPrep in 2013; it was acquired by Toppr in 2015.", "source": "https://www.livemint.com/mint-lounge/business-of-life/lal-chand-bisu-co-founder-kuku-fm-profile-interview-mint-business-lounge-11755158472904.html" },
+            { "text": "Got the idea for Kuku FM from listening to 2+ hours of podcasts a day on long Mumbai commutes.", "source": "https://www.livemint.com/mint-lounge/business-of-life/lal-chand-bisu-co-founder-kuku-fm-profile-interview-mint-business-lounge-11755158472904.html" },
+            { "text": "Says 70-80% of Kuku's conceptualising and writing work is done with in-house AI tools.", "source": "https://www.livemint.com/mint-lounge/business-of-life/lal-chand-bisu-co-founder-kuku-fm-profile-interview-mint-business-lounge-11755158472904.html" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Vinod Kumar Meena",
+          "role": "Co-founder, Whole-time Director & COO",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Jodhpur (IIT Jodhpur)", "degree": null, "field": null, "endYear": 2014, "source": "https://www.livemint.com/mint-lounge/business-of-life/lal-chand-bisu-co-founder-kuku-fm-profile-interview-mint-business-lounge-11755158472904.html" }
+          ],
+          "experience": [
+            { "company": "EasyPrep", "role": "Co-founder", "source": "https://yourstory.com/2020/10/iit-mumbai-podcast-startup-kuku-fm-3one4" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Second-time founder: co-built test-prep startup EasyPrep with Lal Chand Bisu, which Toppr acquired in 2015.", "source": "https://www.techcircle.in/2019/11/06/vernacular-podcast-startup-kuku-fm-raises-funding-from-shunwei-capital-others/" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Vikas Goyal",
+          "role": "Co-founder, Whole-time Director & CTPO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Jodhpur (IIT Jodhpur)", "degree": null, "field": null, "endYear": 2014, "source": "https://www.livemint.com/mint-lounge/business-of-life/lal-chand-bisu-co-founder-kuku-fm-profile-interview-mint-business-lounge-11755158472904.html" }
+          ],
+          "experience": [
+            { "company": "Toppr", "role": "Engineering lead, Toppr Doubts", "source": "https://yourstory.com/2020/10/iit-mumbai-podcast-startup-kuku-fm-3one4" },
+            { "company": "Samsung Electronics", "role": null, "source": "https://www.techcircle.in/2019/11/06/vernacular-podcast-startup-kuku-fm-raises-funding-from-shunwei-capital-others/" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Led engineering for Toppr's flagship product Toppr Doubts before co-founding Kuku FM.", "source": "https://yourstory.com/2020/10/iit-mumbai-podcast-startup-kuku-fm-3one4" },
+            { "text": "As CTPO, describes Kuku's roadmap as building the technology layer from intelligent discovery to AI-driven production.", "source": "https://kuku.app/newsroom/" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    },
+    {
+      "name": "Ultrahuman",
+      "website": "https://www.ultrahuman.com",
+      "emailDomain": "ultrahuman.com",
+      "oneLiner": "Builds the Ultrahuman smart ring plus glucose monitoring, blood testing and home sensors for health tracking.",
+      "hq": "Bengaluru",
+      "globalHq": null,
+      "founded": 2019,
+      "status": "private",
+      "stage": "Growth round, $70M (Sep 2026)",
+      "headcount": null,
+      "notes": "Raised $70M ($65M equity + $5M debt) in Sep 2026 from Qualcomm Ventures, Labcorp, Alpha Wave, Blume, Nexus and Alteria at a reported ~$365M valuation; the previous round was a $35M Series B. The US is its largest market (~45% of revenue), but it had to stop selling Ring AIR there for much of the past year after a patent dispute with Oura, returning with the redesigned Ring PRO in 2026. The CEO sees 2028 as the earliest IPO window. Press contact uses @ultrahuman.com.",
+      "sources": [
+        { "url": "https://techcrunch.com/2026/09/03/qualcomm-backs-ultrahuman-in-70m-round-on-bet-to-turn-smart-rings-into-computers/", "title": "Qualcomm backs Ultrahuman in $70M round | TechCrunch", "supports": "Sep 2026 round, ~$365M valuation, Bengaluru base, founded 2019, Oura dispute, IPO timeline" },
+        { "url": "https://cyborg.ultrahuman.com/press-releases/ultrahuman-raises-70-million-to-build-the-next-generation-of-human-computer-interface-for-health", "title": "Ultrahuman raises $70 million (press release)", "supports": "investors, product lineup, Mohit Kumar as Founder & CEO, ultrahuman.com email domain" },
+        { "url": "https://entrackr.com/news/ultrahuman-raises-70-mn-from-qualcomm-alpha-wave-nexus-and-others-12489004", "title": "Ultrahuman raises $70 Mn from Qualcomm, Alpha Wave, Nexus and others | Entrackr", "supports": "prior Series B, founders sold Runnr to Zomato" },
+        { "url": "https://lifestyle.livemint.com/news/big-story/mohit-kumar-bets-big-on-wearables-111666919856333.html", "title": "Ultrahuman's Mohit Kumar bets big on wearables | Mint Lounge", "supports": "founders' education and prior careers" },
+        { "url": "https://m.economictimes.com/tech/funding/d2c-consumer-tech-startup-edt-raises-1-4-million-led-by-sauce-vc/amp_articleshow/125983607.cms", "title": "Consumer brand startup EDT raises $1.4 million in funding | The Economic Times", "supports": "Vatsal Singhal's title as co-founder and CTO" }
+      ],
+      "founders": [
+        {
+          "name": "Mohit Kumar",
+          "role": "Founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": null,
+          "education": [
+            { "school": "PES University, Bengaluru", "degree": "Bachelor of Engineering", "field": null, "endYear": 2010, "source": "https://lifestyle.livemint.com/news/big-story/mohit-kumar-bets-big-on-wearables-111666919856333.html" }
+          ],
+          "experience": [
+            { "company": "HolidayIQ", "role": null, "source": "https://lifestyle.livemint.com/news/big-story/mohit-kumar-bets-big-on-wearables-111666919856333.html" },
+            { "company": "Ola Cabs", "role": null, "source": "https://lifestyle.livemint.com/news/big-story/mohit-kumar-bets-big-on-wearables-111666919856333.html" },
+            { "company": "Runnr", "role": "Co-founder", "source": "https://lifestyle.livemint.com/news/big-story/mohit-kumar-bets-big-on-wearables-111666919856333.html" },
+            { "company": "Zomato", "role": "COO, Food Delivery", "source": "https://lifestyle.livemint.com/news/big-story/mohit-kumar-bets-big-on-wearables-111666919856333.html" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Co-founded logistics startup Runnr in 2015; after Zomato acquired it in 2017 he became Zomato's COO for food delivery.", "source": "https://lifestyle.livemint.com/news/big-story/mohit-kumar-bets-big-on-wearables-111666919856333.html" },
+            { "text": "A cyclist and Brazilian Jiu-Jitsu enthusiast; training at Tiger Muay Thai in Phuket shaped his idea of data-driven fitness.", "source": "https://lifestyle.livemint.com/news/big-story/mohit-kumar-bets-big-on-wearables-111666919856333.html" },
+            { "text": "Told TechCrunch (Sep 2026) Ultrahuman is building a ring on Qualcomm silicon to run more software on-device.", "source": "https://techcrunch.com/2026/09/03/qualcomm-backs-ultrahuman-in-70m-round-on-bet-to-turn-smart-rings-into-computers/" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Vatsal Singhal",
+          "role": "Co-founder & CTO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [
+            { "school": "PES University, Bengaluru", "degree": "Bachelor of Engineering", "field": null, "endYear": 2010, "source": "https://lifestyle.livemint.com/news/big-story/mohit-kumar-bets-big-on-wearables-111666919856333.html" }
+          ],
+          "experience": [
+            { "company": "Thoughtworks", "role": null, "source": "https://lifestyle.livemint.com/news/big-story/mohit-kumar-bets-big-on-wearables-111666919856333.html" },
+            { "company": "Runnr", "role": "Co-founder", "source": "https://lifestyle.livemint.com/news/big-story/mohit-kumar-bets-big-on-wearables-111666919856333.html" },
+            { "company": "Zomato", "role": "Head of Product and Engineering, listing business", "source": "https://lifestyle.livemint.com/news/big-story/mohit-kumar-bets-big-on-wearables-111666919856333.html" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "College friend of Mohit Kumar; together they built Runnr (acquired by Zomato in 2017) before starting Ultrahuman in 2019.", "source": "https://lifestyle.livemint.com/news/big-story/mohit-kumar-bets-big-on-wearables-111666919856333.html" },
+            { "text": "An avid CrossFitter and biohacker, per Mint Lounge.", "source": "https://lifestyle.livemint.com/news/big-story/mohit-kumar-bets-big-on-wearables-111666919856333.html" },
+            { "text": "Angel investor in D2C home-appliance brand EDT's $1.4M pre-seed round (Dec 2025).", "source": "https://m.economictimes.com/tech/funding/d2c-consumer-tech-startup-edt-raises-1-4-million-led-by-sauce-vc/amp_articleshow/125983607.cms" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    },
+    {
+      "name": "Apna",
+      "website": "https://apna.co",
+      "emailDomain": "apna.co",
+      "oneLiner": "Jobs and professional-networking app for India's blue- and grey-collar workers, plus AI hiring and voice-agent tools.",
+      "hq": "Bengaluru",
+      "globalHq": null,
+      "founded": 2019,
+      "status": "private",
+      "stage": "Series C (2021)",
+      "headcount": null,
+      "notes": "Operating company Apnatime Tech Pvt Ltd (Bengaluru) is a wholly owned subsidiary of Apna Time Inc., incorporated in Delaware. Became a unicorn with a $100M Series C ($1.1B, Sep 2021) and has raised no new round since. FY25 operating revenue was Rs 122 Cr with a Rs 50.1 Cr net loss. Launched Blue Machines, an enterprise voice-AI platform. Solo founder.",
+      "sources": [
+        { "url": "https://inc42.com/buzz/apna-narrows-fy25-loss-to-inr-50-cr-even-as-revenue-dips/", "title": "Apna Narrows FY25 Loss To INR 50 Cr Even As Revenue Dips | Inc42", "supports": "status, no funding since 2021 Series C, FY25 financials" },
+        { "url": "https://www.financialexpress.com/business/news/access-engine-how-nirmit-parikhs-apna-is-changing-indias-job-market/4173566/", "title": "Access engine: How Nirmit Parikh's Apna is changing India's job market | Financial Express", "supports": "founded 2019, Blue Machines, founder's education and earlier ventures" },
+        { "url": "https://indiankanoon.org/doc/118947215/", "title": "Apnatime Tech Private Limited vs Anik Dev Nath (Delhi High Court, 2025)", "supports": "Indian entity is a subsidiary of Delaware-incorporated Apna Time Inc., apna.co domain" },
+        { "url": "https://apna.co/terms-and-conditions", "title": "Apna | Terms and Conditions", "supports": "Bengaluru corporate office, apna.co email domain" },
+        { "url": "https://yourstory.com/2021/10/the-turning-point-youngest-unicorn-apna-blue-collar-jobs", "title": "Youngest unicorn Apna was started by serial entrepreneur Nirmit Parikh | YourStory", "supports": "Bengaluru base, unicorn round, founder background" },
+        { "url": "https://www.forbesindia.com/article/take-one-big-story-of-the-day/how-apna-became-one-of-indias-fastest-unicorns-with-almost-zero-annual-revenue/70429/1", "title": "How apna became one of India's fastest unicorns | Forbes India", "supports": "founder background and origin story" }
+      ],
+      "founders": [
+        {
+          "name": "Nirmit Parikh",
+          "role": "Founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": null,
+          "education": [
+            { "school": "Institute of Technology, Nirma University, Ahmedabad", "degree": null, "field": "Instrumentation and Control Engineering", "endYear": null, "source": "https://www.financialexpress.com/business/news/access-engine-how-nirmit-parikhs-apna-is-changing-indias-job-market/4173566/" },
+            { "school": "Stanford Graduate School of Business (Stanford GSB)", "degree": "MBA", "field": null, "endYear": null, "source": "https://www.weforum.org/people/nirmit-parikh/" }
+          ],
+          "experience": [
+            { "company": "Incone Technologies", "role": "Founder", "source": "https://www.forbesindia.com/article/take-one-big-story-of-the-day/how-apna-became-one-of-indias-fastest-unicorns-with-almost-zero-annual-revenue/70429/1" },
+            { "company": "Cruxbot", "role": "Founder", "source": "https://www.forbesindia.com/article/take-one-big-story-of-the-day/how-apna-became-one-of-indias-fastest-unicorns-with-almost-zero-annual-revenue/70429/1" },
+            { "company": "Intel Education", "role": "Director", "source": "https://www.forbesindia.com/article/take-one-big-story-of-the-day/how-apna-became-one-of-indias-fastest-unicorns-with-almost-zero-annual-revenue/70429/1" },
+            { "company": "Apple", "role": "Product and strategy, iPhone Ops", "source": "https://yourstory.com/2021/10/the-turning-point-youngest-unicorn-apna-blue-collar-jobs" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Went undercover as an electrician, foreman and shop-floor worker to understand blue-collar hiring before building apna.", "source": "https://www.forbesindia.com/article/take-one-big-story-of-the-day/how-apna-became-one-of-indias-fastest-unicorns-with-almost-zero-annual-revenue/70429/1" },
+            { "text": "Named the company after the Gully Boy line 'apna time aayega'.", "source": "https://www.financialexpress.com/business/news/access-engine-how-nirmit-parikhs-apna-is-changing-indias-job-market/4173566/" },
+            { "text": "Started dam-automation venture Incone in 2009, work that made him a World Economic Forum Global Shaper; later sold summarisation startup Cruxbot to Kno (later Intel).", "source": "https://yourstory.com/2021/10/the-turning-point-youngest-unicorn-apna-blue-collar-jobs" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    },
+    {
+      "name": "Spinny",
+      "website": "https://www.spinny.com",
+      "emailDomain": "spinny.com",
+      "oneLiner": "Full-stack used-car retailer that buys, inspects, refurbishes and resells cars, with financing, insurance and servicing.",
+      "hq": "Gurugram",
+      "globalHq": null,
+      "founded": 2015,
+      "status": "private",
+      "stage": "Series G (2025-26)",
+      "headcount": null,
+      "notes": "Parent Valuedrive Technologies, converted to a public limited company in Aug 2026; filed confidential IPO papers with SEBI in Sep 2026 for a Rs 2,500-3,000 Cr issue targeting a 2027 listing. Raised $170M led by Fidelity and Accel Leaders Fund in Feb 2026 at ~$1.5B (down from ~$1.7B in 2025), plus a small Rs 50 Cr Series G extension in Dec 2026. Acquired GoMechanic (Nov 2025) and owns Truebil and Autocar India. Lending arm Spinny Capital has its own CEO (Amit Kakkar). Ganesh Pawar, named as a co-founder at launch, later left. Corporate contacts use spinny.com.",
+      "sources": [
+        { "url": "https://www.moneycontrol.com/news/business/startup/sachin-tendulkar-backed-spinny-files-confidential-papers-for-up-to-rs-3-000-crore-ipo-14034992.html", "title": "Sachin Tendulkar-backed Spinny files confidential papers for up to Rs 3,000 crore IPO | Moneycontrol", "supports": "confidential IPO filing Sep 2026, Niraj Singh as CEO, acquisitions" },
+        { "url": "https://inc42.com/buzz/spinny-confidentially-files-ipo-papers-eyes-up-to-%E2%82%B93000-cr-issue/", "title": "Spinny Confidentially Files IPO Papers, Eyes Up To Rs 3,000 Cr Issue | Inc42", "supports": "Gurugram HQ, founded 2015, three current co-founders, Feb 2026 round at ~$1.5B" },
+        { "url": "https://www.medianama.com/2026/12/223-spinny-raise-series-g-funding-sagefund/", "title": "Exclusive: Spinny to raise Rs 50 cr in Series G funding led by SageFund | MediaNama", "supports": "Dec 2026 Series G extension, GoMechanic acquisition" },
+        { "url": "https://www.spinny.com/contact-us/", "title": "Contact Us | Spinny", "supports": "spinny.com email domain, Gurugram registered office" },
+        { "url": "https://www.spinny.com/blog/the-story-behind-spinny/", "title": "The Story behind Spinny | Spinny Drive", "supports": "co-founders' backgrounds and roles" },
+        { "url": "https://yourstory.com/2015/08/spinny-used-cars-platform", "title": "Flipkart and Adobe executives join hands with an angel to float platform for used cars, Spinny | YourStory", "supports": "four original co-founders including Ganesh Pawar, prior roles" }
+      ],
+      "founders": [
+        {
+          "name": "Niraj Singh",
+          "role": "Co-founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Delhi (IIT Delhi)", "degree": null, "field": "Electrical Engineering", "endYear": null, "source": "https://www.forbesindia.com/article/take-one-big-story-of-the-day/rearview-mirror-lost-alignment-and-a-leap-of-faith-how-spinny-emerged-as-a-dark-horse/85135/1" }
+          ],
+          "experience": [
+            { "company": "Locus Education", "role": "Founder", "source": "https://www.forbesindia.com/article/take-one-big-story-of-the-day/rearview-mirror-lost-alignment-and-a-leap-of-faith-how-spinny-emerged-as-a-dark-horse/85135/1" },
+            { "company": "TechMonkey", "role": "Founder", "source": "https://www.forbesindia.com/article/take-one-big-story-of-the-day/rearview-mirror-lost-alignment-and-a-leap-of-faith-how-spinny-emerged-as-a-dark-horse/85135/1" },
+            { "company": "Outbox Ventures", "role": "Partner", "source": "https://yourstory.com/2015/08/spinny-used-cars-platform" }
+          ],
+          "hometown": { "place": "Daltonganj, Jharkhand", "source": "https://www.forbesindia.com/article/take-one-big-story-of-the-day/rearview-mirror-lost-alignment-and-a-leap-of-faith-how-spinny-emerged-as-a-dark-horse/85135/1" },
+          "facts": [
+            { "text": "Spinny is his third venture, after edtech Locus Education (shut in 2011) and content platform TechMonkey (shut in 2014).", "source": "https://www.forbesindia.com/article/take-one-big-story-of-the-day/rearview-mirror-lost-alignment-and-a-leap-of-faith-how-spinny-emerged-as-a-dark-horse/85135/1" },
+            { "text": "Cleared IIT on his first attempt and began architecture at Roorkee, then retook the exam to study electrical engineering at IIT Delhi.", "source": "https://www.forbesindia.com/article/take-one-big-story-of-the-day/rearview-mirror-lost-alignment-and-a-leap-of-faith-how-spinny-emerged-as-a-dark-horse/85135/1" },
+            { "text": "As an Outbox Ventures partner he sat on the boards of startups including Tripoto, ShaadiSaga and JustRide.", "source": "https://yourstory.com/2015/08/spinny-used-cars-platform" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Ramanshu Mahaur",
+          "role": "Co-founder & CTO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": "Gurugram",
+          "education": [
+            { "school": "Indian Institute of Technology Delhi (IIT Delhi)", "degree": "Bachelor's", "field": "Computer Science", "endYear": null, "source": "https://yourstory.com/people/ramanshu-mahaur" }
+          ],
+          "experience": [
+            { "company": "Adobe", "role": "Member of Technical Staff", "source": "https://yourstory.com/people/ramanshu-mahaur" },
+            { "company": "Karmabite", "role": "Founder", "source": "https://yourstory.com/people/ramanshu-mahaur" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Previously a Member of Technical Staff at Adobe and founder of Karmabite; now leads Spinny's technology as CTO.", "source": "https://yourstory.com/people/ramanshu-mahaur" },
+            { "text": "An amateur guitarist and singer, per Spinny's founding-story blog post.", "source": "https://www.spinny.com/blog/the-story-behind-spinny/" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Mohit Gupta",
+          "role": "Co-founder (heads operations)",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": null,
+          "education": [
+            { "school": "Institute of Management Technology, Ghaziabad (IMT Ghaziabad)", "degree": null, "field": null, "endYear": null, "source": "https://yourstory.com/2015/08/spinny-used-cars-platform" }
+          ],
+          "experience": [
+            { "company": "Flipkart", "role": "Associate Director", "source": "https://yourstory.com/2015/08/spinny-used-cars-platform" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Left an associate director role at Flipkart to co-found Spinny in 2015.", "source": "https://yourstory.com/2015/08/spinny-used-cars-platform" },
+            { "text": "Heads operations at Spinny, per the company's founding-story blog post.", "source": "https://www.spinny.com/blog/the-story-behind-spinny/" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Ganesh Pawar",
+          "role": "Former co-founder (now founder of Furnishka)",
+          "currentlyAtCompany": false,
+          "technical": false,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Management Ahmedabad (IIM Ahmedabad)", "degree": null, "field": null, "endYear": null, "source": "https://indianstartupnews.com/funding/home-furnishing-startup-furnishka-raises-rs-27-crore-funding-7240843" }
+          ],
+          "experience": [
+            { "company": "Flipkart", "role": null, "source": "https://yourstory.com/2015/08/spinny-used-cars-platform" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Listed among Spinny's co-founders at its 2015 launch, alongside Niraj Singh, Ramanshu Mahaur and Mohit Gupta.", "source": "https://yourstory.com/2015/08/spinny-used-cars-platform" },
+            { "text": "Former Spinny co-founder who founded Bengaluru home-furnishing startup Furnishka in 2023; it raised a Rs 27 Cr pre-Series A in Oct 2024.", "source": "https://indianstartupnews.com/funding/home-furnishing-startup-furnishka-raises-rs-27-crore-funding-7240843" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    },
+    {
+      "name": "Scaler",
+      "website": "https://www.scaler.com",
+      "emailDomain": "scaler.com",
+      "oneLiner": "Tech upskilling company running live online programs for software engineers plus a four-year campus CS school.",
+      "hq": "Bengaluru",
+      "globalHq": null,
+      "founded": 2015,
+      "status": "private",
+      "stage": "Series B (2022)",
+      "headcount": null,
+      "notes": "Founding year is for InterviewBit (2015); the Scaler Academy brand launched in 2019. scaler.com's terms name InterviewBit Technologies Pte. Ltd. (Singapore) as the platform operator; the Indian operating entity is InterviewBit Software Services Pvt Ltd (Electronic City, Bengaluru). Last confirmed round: $55M Series B (Feb 2022, ~$710M). Entrackr reported a ~$40M down round at $350-370M in June 2025, but no closing was confirmed. Professional CEOs now run the online business (Amar Srivastava, Apr 2026) and the campus schools SST and SSB (Vidit Jain, Nov 2026); both founders remain co-founders. Emails on scaler.com (interviewbit.com also used).",
+      "sources": [
+        { "url": "https://www.iiit.ac.in/scaler/", "title": "IIITH Alumni Startups InterviewBit and Scaler Academy | IIIT Hyderabad", "supports": "founders, InterviewBit 2015, Scaler Academy 2019, founders' backgrounds" },
+        { "url": "https://www.scaler.com/about/", "title": "About Us | Scaler", "supports": "founders' prior roles at Facebook and Fab.com" },
+        { "url": "https://entrackr.com/exclusive/exclusive-scaler-to-raise-40-mn-at-reduced-valuation-9339652", "title": "Exclusive: Scaler to raise $40 Mn at reduced valuation | Entrackr", "supports": "Series B Feb 2022 at $710M, reported 2025 down round" },
+        { "url": "https://www.businessworld.in/article/scaler-appoints-amar-srivastava-as-ceo-for-online-business-rejigs-leadership-on-ai-601182", "title": "Scaler Appoints Amar Srivastava As CEO For Online Business | BW Businessworld", "supports": "Apr 2026 leadership changes, Abhimanyu Saxena as co-founder" },
+        { "url": "https://www.exchange4media.com/people-movement-news/scaler-elevates-vidit-jain-to-ceo-offline-business-160575.html", "title": "Scaler elevates Vidit Jain to CEO, Offline Business | exchange4media", "supports": "Nov 2026 leadership, SST/SSB on Bengaluru Electronic City campus" },
+        { "url": "https://fp.scaler.com/privacy/", "title": "Privacy Policy | Scaler", "supports": "InterviewBit Software Services Pvt Ltd, Bengaluru registered office, scaler.com email domain" },
+        { "url": "https://www.scaler.com/terms", "title": "Terms and Conditions | Scaler", "supports": "platform operated by InterviewBit Technologies Pte. Ltd." }
+      ],
+      "founders": [
+        {
+          "name": "Abhimanyu Saxena",
+          "role": "Co-founder",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [
+            { "school": "International Institute of Information Technology, Hyderabad (IIIT Hyderabad)", "degree": null, "field": "Computer Science", "endYear": 2010, "source": "https://www.iiit.ac.in/scaler/" }
+          ],
+          "experience": [
+            { "company": "Progress Software", "role": "Programmer", "source": "https://www.iiit.ac.in/scaler/" },
+            { "company": "Fab.com", "role": "Front-end engineering team lead", "source": "https://www.scaler.com/about/" }
+          ],
+          "hometown": { "place": "Amarkantak, Madhya Pradesh", "source": "https://www.iiit.ac.in/scaler/" },
+          "facts": [
+            { "text": "Led the team that designed NYC-based marketplace Fab.com's entire front end.", "source": "https://www.scaler.com/about/" },
+            { "text": "Spent a year at NIT Nagpur before switching to IIIT Hyderabad for computer science, where he met co-founder Anshuman Singh.", "source": "https://www.iiit.ac.in/scaler/" },
+            { "text": "Co-founded Daksh, a home-automation venture, while still an engineering student.", "source": "https://www.scaler.com/about/" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Anshuman Singh",
+          "role": "Co-founder",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [
+            { "school": "International Institute of Information Technology, Hyderabad (IIIT Hyderabad)", "degree": null, "field": "Computer Science", "endYear": 2010, "source": "https://www.iiit.ac.in/scaler/" }
+          ],
+          "experience": [
+            { "company": "Facebook", "role": "Technical Team Lead", "source": "https://www.scaler.com/about/" }
+          ],
+          "hometown": { "place": "Akbarpur, Uttar Pradesh", "source": "https://www.iiit.ac.in/scaler/" },
+          "facts": [
+            { "text": "Two-time ACM ICPC World Finalist.", "source": "https://www.scaler.com/about/" },
+            { "text": "Among the first programmers Facebook hired directly from India; worked on the team that built Facebook Messenger.", "source": "https://www.iiit.ac.in/scaler/" },
+            { "text": "Was part of the small team that set up Facebook's London engineering office from scratch.", "source": "https://www.iiit.ac.in/scaler/" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    },
+    {
+      "name": "Newton School",
+      "website": "https://www.newtonschool.co",
+      "emailDomain": "newtonschool.co",
+      "oneLiner": "Tech-education company offering online upskilling courses and an industry-led four-year B.Tech via university partners.",
+      "hq": "Bengaluru",
+      "globalHq": null,
+      "founded": 2019,
+      "status": "private",
+      "stage": "Series B extension (2026)",
+      "headcount": null,
+      "notes": "Operated by Incanus Technologies Pvt Ltd (incorporated Aug 2018; registered office Bengaluru); the founders' earlier app Bolo was renamed Newton School in Oct 2019. Entrackr described it as Gurugram-based in Mar 2026, but company filings and most press say Bengaluru. Raised a $25M Series B led by Steadview (Apr 2022) and a Rs 25 Cr Series B extension from PhysicsWallah co-founder Prateek Boob (Mar 2026, ~Rs 1,055 Cr valuation). Newton School of Technology (launched 2023) runs four-year programs with Rishihood University (Sonipat) and Ajeenkya DY Patil University (Pune). Also runs Koyo, an AI interviewing product. Emails on newtonschool.co.",
+      "sources": [
+        { "url": "https://entrackr.com/exclusive/exclusive-physicswallah-co-founder-prateek-boob-set-to-invest-in-newton-school-11209111", "title": "Exclusive: PhysicsWallah co-founder Prateek Boob set to invest in Newton School | Entrackr", "supports": "Mar 2026 Series B extension, valuation, 2022 Series B, FY25 financials" },
+        { "url": "https://www.forbesindia.com/article/30-under-30-2022/nishant-chandra-siddharth-maheshwari-the-job-givers/73595/1", "title": "Nishant Chandra, Siddharth Maheshwari: The job givers | Forbes India 30 Under 30 2022", "supports": "founders, IIT Roorkee, Bolo renamed Newton School Oct 2019" },
+        { "url": "https://www.newtonschool.co/about-us", "title": "About Us | Newton School", "supports": "founders' backgrounds" },
+        { "url": "https://www.newtonschool.co/terms-and-conditions", "title": "Terms And Conditions | Newton School", "supports": "Incanus Technologies Pvt Ltd, Bengaluru registered office, newtonschool.co email domain" },
+        { "url": "https://www.nexusvp.com/companies/newton-school", "title": "Newton School | Nexus Venture Partners", "supports": "Nishant Chandra as CEO & co-founder" },
+        { "url": "https://educationworld.in/new-technologies-edupreneur-siddharth-maheshwari/", "title": "New technologies edupreneur: Siddharth Maheshwari | EducationWorld", "supports": "Newton School of Technology (est. 2023) and its university campuses" },
+        { "url": "https://heykoyo.com/privacy-policy", "title": "Koyo Privacy Policy", "supports": "Koyo AI interviewing product operated by Incanus Technologies" }
+      ],
+      "founders": [
+        {
+          "name": "Nishant Chandra",
+          "role": "Co-founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Roorkee (IIT Roorkee)", "degree": "B.Tech", "field": null, "endYear": null, "source": "https://india.entrepreneur.com/starting-a-business/the-skill-enablers/447686" },
+            { "school": "Indian Institute of Management Calcutta (IIM Calcutta)", "degree": "MBA", "field": null, "endYear": null, "source": "https://india.entrepreneur.com/starting-a-business/the-skill-enablers/447686" }
+          ],
+          "experience": [
+            { "company": "Unacademy", "role": "Category Head and Product Manager", "source": "https://www.newtonschool.co/about-us" },
+            { "company": "Bolo", "role": "Co-founder", "source": "https://www.forbesindia.com/article/30-under-30-2022/nishant-chandra-siddharth-maheshwari-the-job-givers/73595/1" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Was Secretary of IIT Roorkee's Entrepreneurship Development Cell and founded two edtech startups while still a student.", "source": "https://india.entrepreneur.com/starting-a-business/the-skill-enablers/447686" },
+            { "text": "Says Newton School started building AI tools on GPT-3 in 2022 for doubt-solving, mock interviews and resume reviews.", "source": "https://analyticsindiamag.com/ai-features/newton-school-turns-small-town-struggles-into-a-mission-to-democratise-tech-education" },
+            { "text": "Featured in Forbes India 30 Under 30 (2022) with co-founder Siddharth Maheshwari.", "source": "https://www.forbesindia.com/article/30-under-30-2022/nishant-chandra-siddharth-maheshwari-the-job-givers/73595/1" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Siddharth Maheshwari",
+          "role": "Co-founder",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": "Bengaluru",
+          "education": [
+            { "school": "Indian Institute of Technology Roorkee (IIT Roorkee)", "degree": "B.Tech", "field": "Computer Science", "endYear": 2014, "source": "https://www.highereducationdigest.com/expanding-geographic-tiers-to-empower-talent-in-tech/" }
+          ],
+          "experience": [
+            { "company": "InMobi", "role": "Software Development Engineer", "source": "https://www.highereducationdigest.com/expanding-geographic-tiers-to-empower-talent-in-tech/" },
+            { "company": "Flicksup", "role": "Co-founder & CTO", "source": "https://www.highereducationdigest.com/expanding-geographic-tiers-to-empower-talent-in-tech/" },
+            { "company": "Bolo", "role": "Co-founder & CTO", "source": "https://www.highereducationdigest.com/expanding-geographic-tiers-to-empower-talent-in-tech/" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Was CTO of two funded startups, content-discovery network Flicksup and video Q&A app Bolo, before Newton School.", "source": "https://www.highereducationdigest.com/expanding-geographic-tiers-to-empower-talent-in-tech/" },
+            { "text": "Lived in the same IIT Roorkee hostel as co-founder Nishant Chandra for four years.", "source": "https://www.forbesindia.com/article/30-under-30-2022/nishant-chandra-siddharth-maheshwari-the-job-givers/73595/1" },
+            { "text": "Explains that Newton School of Technology's partner universities provide campuses while Newton supplies curriculum and faculty, with a standalone Bengaluru campus planned.", "source": "https://educationworld.in/new-technologies-edupreneur-siddharth-maheshwari/" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    }
+  ]
+}

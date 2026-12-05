@@ -1,0 +1,11 @@
+{
+  "about": "Manual decisions layered on top of the automated pipeline. Everything here is a judgment call I made by hand and is shown in the app's data explorer.",
+  "githubOrgs": {
+    "Zerodha": "zerodha"
+  },
+  "rejectGithubOrgs": ["https-zerodha-com-open-account-c-ZMPNWD"],
+  "excludeFromRecommendations": {
+    "CRED": "Kunal Shah, the sole founder, now leads WhatsApp at Meta, so there is no founder at CRED to write to.",
+    "Setu": "Acquired by Pine Labs; both co-founders have moved on to other roles."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-12-05T22:29:18.788Z",
+  "published": {
+    "Composio::Karan Vaidya": {
+      "company": "Composio",
+      "name": "Karan Vaidya",
+      "address": "karan@composio.dev",
+      "patterns": [
+        "first"
+      ],
+      "page": "https://kvaidya.com/"
+    },
+    "Razorpay::Shashank Kumar": {
+      "company": "Razorpay",
+      "name": "Shashank Kumar",
+      "address": "shashank@razorpay.com",
+      "patterns": [
+        "first"
+      ],
+      "page": "https://shashankkr.com/"
+    }
+  }
+}

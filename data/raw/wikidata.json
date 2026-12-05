@@ -1,0 +1,3077 @@
+{
+  "fetchedAt": "2026-12-05T21:30:35.890Z",
+  "companies": [
+    {
+      "name": "Razorpay",
+      "wiki": "Razorpay",
+      "sector": "fintech",
+      "site": "razorpay.com",
+      "qid": "Q109985545",
+      "wikiTitle": null,
+      "resolvedVia": "search+website",
+      "wikidata": {
+        "founders": [],
+        "industries": [
+          "software industry",
+          "payment system"
+        ],
+        "websites": [
+          "https://razorpay.com"
+        ],
+        "hq": [
+          "Bengaluru"
+        ],
+        "parents": [],
+        "listedOn": [],
+        "github": [
+          "razorpay"
+        ],
+        "twitter": [
+          "razorpay"
+        ],
+        "linkedin": [
+          "razorpay"
+        ],
+        "employees": null,
+        "inception": "2014-01-01",
+        "dissolved": null,
+        "label": "Razorpay",
+        "description": "Indian payment gateway company",
+        "enwiki": null
+      }
+    },
+    {
+      "name": "Zerodha",
+      "wiki": "Zerodha",
+      "sector": "fintech",
+      "site": "zerodha.com",
+      "qid": "Q8069628",
+      "wikiTitle": "Zerodha",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [
+          {
+            "qid": "Q70276727",
+            "name": "Nithin Kamath"
+          },
+          {
+            "qid": "Q98115159",
+            "name": "Nikhil Kamath"
+          }
+        ],
+        "industries": [
+          "financial services"
+        ],
+        "websites": [
+          "https://zerodha.com/"
+        ],
+        "hq": [
+          "Bengaluru"
+        ],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [
+          "zerodhaonline"
+        ],
+        "linkedin": [],
+        "employees": null,
+        "inception": "2010-01-01",
+        "dissolved": null,
+        "label": "Zerodha",
+        "description": "Indian financial services company",
+        "enwiki": "https://en.wikipedia.org/wiki/Zerodha"
+      }
+    },
+    {
+      "name": "CRED",
+      "wiki": "CRED (company)",
+      "sector": "fintech",
+      "site": "cred.club",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Groww",
+      "wiki": "Groww",
+      "sector": "fintech",
+      "site": "groww.in",
+      "qid": "Q85764693",
+      "wikiTitle": null,
+      "resolvedVia": "search+website",
+      "wikidata": {
+        "founders": [],
+        "industries": [
+          "financial services",
+          "fintech"
+        ],
+        "websites": [
+          "https://groww.in"
+        ],
+        "hq": [
+          "Bengaluru"
+        ],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [
+          "_groww"
+        ],
+        "linkedin": [
+          "groww.in"
+        ],
+        "employees": null,
+        "inception": "2016-01-01",
+        "dissolved": null,
+        "label": "Groww",
+        "description": "Indian fintech company",
+        "enwiki": null
+      }
+    },
+    {
+      "name": "PhonePe",
+      "wiki": "PhonePe",
+      "sector": "fintech",
+      "site": "phonepe.com",
+      "qid": "Q30324297",
+      "wikiTitle": "PhonePe",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [
+          "https://www.phonepe.com"
+        ],
+        "hq": [
+          "Bengaluru"
+        ],
+        "parents": [
+          "Flipkart"
+        ],
+        "listedOn": [],
+        "github": [],
+        "twitter": [
+          "phonepe_",
+          "phonepesupport"
+        ],
+        "linkedin": [],
+        "employees": null,
+        "inception": null,
+        "dissolved": null,
+        "label": "PhonePe",
+        "description": "Indian financial technology company",
+        "enwiki": "https://en.wikipedia.org/wiki/PhonePe"
+      }
+    },
+    {
+      "name": "Cashfree Payments",
+      "wiki": "Cashfree Payments",
+      "sector": "fintech",
+      "site": "cashfree.com",
+      "qid": "Q134715663",
+      "wikiTitle": null,
+      "resolvedVia": "search+website",
+      "wikidata": {
+        "founders": [],
+        "industries": [
+          "fintech"
+        ],
+        "websites": [
+          "https://www.cashfree.com/"
+        ],
+        "hq": [
+          "Bengaluru"
+        ],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [],
+        "linkedin": [
+          "cashfree"
+        ],
+        "employees": null,
+        "inception": "2015-01-01",
+        "dissolved": null,
+        "label": "Cashfree Payments",
+        "description": "Indian payment gateway company",
+        "enwiki": null
+      }
+    },
+    {
+      "name": "Juspay",
+      "wiki": "Juspay",
+      "sector": "fintech",
+      "site": "juspay.in",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Setu",
+      "wiki": null,
+      "sector": "fintech",
+      "site": "setu.co",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "smallcase",
+      "wiki": "Smallcase",
+      "sector": "fintech",
+      "site": "smallcase.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Jupiter",
+      "wiki": "Jupiter (neobank)",
+      "sector": "fintech",
+      "site": "jupiter.money",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Fi Money",
+      "wiki": "Fi (neobank)",
+      "sector": "fintech",
+      "site": "fi.money",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "slice",
+      "wiki": "Slice (company)",
+      "sector": "fintech",
+      "site": "sliceit.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Jar",
+      "wiki": "Jar (app)",
+      "sector": "fintech",
+      "site": "myjar.app",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Khatabook",
+      "wiki": "Khatabook",
+      "sector": "fintech",
+      "site": "khatabook.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "OkCredit",
+      "wiki": "OkCredit",
+      "sector": "fintech",
+      "site": "okcredit.in",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Upstox",
+      "wiki": "Upstox",
+      "sector": "fintech",
+      "site": "upstox.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "INDmoney",
+      "wiki": "INDmoney",
+      "sector": "fintech",
+      "site": "indmoney.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Navi",
+      "wiki": "Navi Technologies",
+      "sector": "fintech",
+      "site": "navi.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Open",
+      "wiki": "Open Financial Technologies",
+      "sector": "fintech",
+      "site": "open.money",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Zeta",
+      "wiki": "Zeta (company)",
+      "sector": "fintech",
+      "site": "zeta.tech",
+      "qid": "Q48732185",
+      "wikiTitle": "Zeta (company)",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [
+          "http://www.zeta.in/"
+        ],
+        "hq": [],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [],
+        "linkedin": [],
+        "employees": null,
+        "inception": null,
+        "dissolved": null,
+        "label": "Zeta India",
+        "description": "Indian fintech startup",
+        "enwiki": "https://en.wikipedia.org/wiki/Zeta_(company)"
+      }
+    },
+    {
+      "name": "Acko",
+      "wiki": "Acko General Insurance",
+      "sector": "fintech",
+      "site": "acko.com",
+      "qid": "Q60750850",
+      "wikiTitle": "Acko Insurance",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [
+          "general insurance"
+        ],
+        "websites": [
+          "https://www.acko.com/"
+        ],
+        "hq": [],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [
+          "ackoinsurance"
+        ],
+        "linkedin": [
+          "acko"
+        ],
+        "employees": null,
+        "inception": "2016-11-01",
+        "dissolved": null,
+        "label": "Acko General Insurance",
+        "description": "Acko General Insurance is a private sector general insurance company in India",
+        "enwiki": "https://en.wikipedia.org/wiki/Acko_Insurance"
+      }
+    },
+    {
+      "name": "Perfios",
+      "wiki": "Perfios",
+      "sector": "fintech",
+      "site": "perfios.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "M2P Fintech",
+      "wiki": "M2P Fintech",
+      "sector": "fintech",
+      "site": "m2pfintech.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "KreditBee",
+      "wiki": "KreditBee",
+      "sector": "fintech",
+      "site": "kreditbee.in",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "BharatPe",
+      "wiki": "BharatPe",
+      "sector": "fintech",
+      "site": "bharatpe.com",
+      "qid": "Q119616267",
+      "wikiTitle": "BharatPe",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [
+          "https://www.bharatpe.com/"
+        ],
+        "hq": [],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [],
+        "linkedin": [],
+        "employees": null,
+        "inception": "2018-04-01",
+        "dissolved": null,
+        "label": "BharatPe",
+        "description": "Mobile Payment Platform",
+        "enwiki": "https://en.wikipedia.org/wiki/BharatPe"
+      }
+    },
+    {
+      "name": "Pine Labs",
+      "wiki": "Pine Labs",
+      "sector": "fintech",
+      "site": "pinelabs.com",
+      "qid": "Q85793348",
+      "wikiTitle": "Pine Labs",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [
+          "fintech"
+        ],
+        "websites": [],
+        "hq": [],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [],
+        "linkedin": [],
+        "employees": null,
+        "inception": null,
+        "dissolved": null,
+        "label": "Pine Labs",
+        "description": "Indian merchant platform company",
+        "enwiki": "https://en.wikipedia.org/wiki/Pine_Labs"
+      }
+    },
+    {
+      "name": "Postman",
+      "wiki": "Postman (software)",
+      "sector": "devtools",
+      "site": "postman.com",
+      "qid": "Q105538901",
+      "wikiTitle": "Postman, Inc.",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [
+          "https://www.postman.com"
+        ],
+        "hq": [],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [],
+        "linkedin": [],
+        "employees": null,
+        "inception": "2013-01-01",
+        "dissolved": null,
+        "label": "Postman",
+        "description": "API development platform",
+        "enwiki": "https://en.wikipedia.org/wiki/Postman,_Inc."
+      }
+    },
+    {
+      "name": "BrowserStack",
+      "wiki": "BrowserStack",
+      "sector": "devtools",
+      "site": "browserstack.com",
+      "qid": "Q22906936",
+      "wikiTitle": "BrowserStack",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [
+          "https://www.browserstack.com"
+        ],
+        "hq": [],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [
+          "browserstack"
+        ],
+        "linkedin": [
+          "browserstack"
+        ],
+        "employees": null,
+        "inception": "2011-01-01",
+        "dissolved": null,
+        "label": "BrowserStack",
+        "description": "Software company based in India",
+        "enwiki": "https://en.wikipedia.org/wiki/BrowserStack"
+      }
+    },
+    {
+      "name": "Hasura",
+      "wiki": "Hasura",
+      "sector": "devtools",
+      "site": "hasura.io",
+      "qid": "Q56676515",
+      "wikiTitle": null,
+      "resolvedVia": "search+website",
+      "wikidata": {
+        "founders": [],
+        "industries": [
+          "software industry"
+        ],
+        "websites": [
+          "https://hasura.io/"
+        ],
+        "hq": [
+          "Bengaluru"
+        ],
+        "parents": [],
+        "listedOn": [],
+        "github": [
+          "hasura"
+        ],
+        "twitter": [
+          "HasuraHQ"
+        ],
+        "linkedin": [],
+        "employees": null,
+        "inception": "2015-01-01",
+        "dissolved": null,
+        "label": "Hasura",
+        "description": "cloud platform as a service, backend as a service",
+        "enwiki": null
+      }
+    },
+    {
+      "name": "Chargebee",
+      "wiki": "Chargebee",
+      "sector": "saas",
+      "site": "chargebee.com",
+      "qid": "Q141009096",
+      "wikiTitle": null,
+      "resolvedVia": "search+website",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [
+          "https://www.chargebee.com/"
+        ],
+        "hq": [
+          "North Bethesda"
+        ],
+        "parents": [],
+        "listedOn": [],
+        "github": [
+          "chargebee"
+        ],
+        "twitter": [
+          "chargebee"
+        ],
+        "linkedin": [
+          "chargebee"
+        ],
+        "employees": null,
+        "inception": "2011-06-15",
+        "dissolved": null,
+        "label": "Q141009096",
+        "description": "American subscription-billing and monetization software company",
+        "enwiki": null
+      }
+    },
+    {
+      "name": "Darwinbox",
+      "wiki": "Darwinbox",
+      "sector": "saas",
+      "site": "darwinbox.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "LeadSquared",
+      "wiki": "LeadSquared",
+      "sector": "saas",
+      "site": "leadsquared.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Whatfix",
+      "wiki": "Whatfix",
+      "sector": "saas",
+      "site": "whatfix.com",
+      "qid": "Q39061131",
+      "wikiTitle": "Whatfix",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [],
+        "hq": [],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [],
+        "linkedin": [],
+        "employees": null,
+        "inception": null,
+        "dissolved": null,
+        "label": "Whatfix",
+        "description": "digital adoption platform in India",
+        "enwiki": "https://en.wikipedia.org/wiki/Whatfix"
+      }
+    },
+    {
+      "name": "Mindtickle",
+      "wiki": "Mindtickle",
+      "sector": "saas",
+      "site": "mindtickle.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Hevo Data",
+      "wiki": "Hevo Data",
+      "sector": "devtools",
+      "site": "hevodata.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Atlan",
+      "wiki": "Atlan (company)",
+      "sector": "devtools",
+      "site": "atlan.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "CleverTap",
+      "wiki": "CleverTap",
+      "sector": "saas",
+      "site": "clevertap.com",
+      "qid": "Q48966378",
+      "wikiTitle": "CleverTap",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [
+          "mobile marketing",
+          "Customer lifecycle management"
+        ],
+        "websites": [
+          "http://clevertap.com/"
+        ],
+        "hq": [
+          "Mountain View"
+        ],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [
+          "clevertap"
+        ],
+        "linkedin": [
+          "clevertap"
+        ],
+        "employees": null,
+        "inception": "2013-05-01",
+        "dissolved": null,
+        "label": "CleverTap",
+        "description": "Saas based mobile marketing company",
+        "enwiki": "https://en.wikipedia.org/wiki/CleverTap"
+      }
+    },
+    {
+      "name": "MoEngage",
+      "wiki": "MoEngage",
+      "sector": "saas",
+      "site": "moengage.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Haptik",
+      "wiki": "Haptik",
+      "sector": "ai",
+      "site": "haptik.ai",
+      "qid": "Q48728350",
+      "wikiTitle": "Haptik",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [
+          "https://www.haptik.ai/"
+        ],
+        "hq": [],
+        "parents": [
+          "Jio Platforms"
+        ],
+        "listedOn": [],
+        "github": [],
+        "twitter": [],
+        "linkedin": [],
+        "employees": null,
+        "inception": "2013-08-01",
+        "dissolved": null,
+        "label": "Haptik",
+        "description": "Indian enterprise conversational AI platform",
+        "enwiki": "https://en.wikipedia.org/wiki/Haptik"
+      }
+    },
+    {
+      "name": "Gupshup",
+      "wiki": "Gupshup",
+      "sector": "saas",
+      "site": "gupshup.io",
+      "qid": "Q55639833",
+      "wikiTitle": "Gupshup",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [
+          "Conversational commerce"
+        ],
+        "websites": [
+          "http://www.gupshup.io/"
+        ],
+        "hq": [
+          "San Francisco"
+        ],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [
+          "gupshup"
+        ],
+        "linkedin": [],
+        "employees": null,
+        "inception": "2004-01-01",
+        "dissolved": null,
+        "label": "Gupshup",
+        "description": "Gupshup is a conversational messaging platform for businesses.",
+        "enwiki": "https://en.wikipedia.org/wiki/Gupshup"
+      }
+    },
+    {
+      "name": "Exotel",
+      "wiki": "Exotel",
+      "sector": "saas",
+      "site": "exotel.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Yellow.ai",
+      "wiki": "Yellow.ai",
+      "sector": "ai",
+      "site": "yellow.ai",
+      "qid": "Q115821945",
+      "wikiTitle": "Yellow.ai",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [
+          "https://yellow.ai/"
+        ],
+        "hq": [
+          "San Mateo"
+        ],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [],
+        "linkedin": [],
+        "employees": null,
+        "inception": null,
+        "dissolved": null,
+        "label": "Yellow.ai",
+        "description": "multinational company",
+        "enwiki": "https://en.wikipedia.org/wiki/Yellow.ai"
+      }
+    },
+    {
+      "name": "Rocketlane",
+      "wiki": null,
+      "sector": "saas",
+      "site": "rocketlane.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "SpotDraft",
+      "wiki": null,
+      "sector": "saas",
+      "site": "spotdraft.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Zluri",
+      "wiki": null,
+      "sector": "saas",
+      "site": "zluri.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "DevRev",
+      "wiki": "DevRev",
+      "sector": "devtools",
+      "site": "devrev.ai",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Appsmith",
+      "wiki": "Appsmith",
+      "sector": "devtools",
+      "site": "appsmith.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "ToolJet",
+      "wiki": "ToolJet",
+      "sector": "devtools",
+      "site": "tooljet.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "SigNoz",
+      "wiki": "SigNoz",
+      "sector": "devtools",
+      "site": "signoz.io",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Hoppscotch",
+      "wiki": "Hoppscotch",
+      "sector": "devtools",
+      "site": "hoppscotch.io",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Plane",
+      "wiki": null,
+      "sector": "devtools",
+      "site": "plane.so",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Frappe",
+      "wiki": "Frappe Technologies",
+      "sector": "devtools",
+      "site": "frappe.io",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Dyte",
+      "wiki": null,
+      "sector": "devtools",
+      "site": "dyte.io",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "100ms",
+      "wiki": null,
+      "sector": "devtools",
+      "site": "100ms.live",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Druva",
+      "wiki": "Druva",
+      "sector": "saas",
+      "site": "druva.com",
+      "qid": "Q96376660",
+      "wikiTitle": "Druva",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [
+          "http://www.druva.com/"
+        ],
+        "hq": [
+          "Sunnyvale"
+        ],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [
+          "druvainc"
+        ],
+        "linkedin": [],
+        "employees": null,
+        "inception": "2008-01-01",
+        "dissolved": null,
+        "label": "Druva",
+        "description": "software company",
+        "enwiki": "https://en.wikipedia.org/wiki/Druva"
+      }
+    },
+    {
+      "name": "Icertis",
+      "wiki": "Icertis",
+      "sector": "saas",
+      "site": "icertis.com",
+      "qid": "Q28406980",
+      "wikiTitle": "Icertis",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [
+          "https://www.icertis.com/"
+        ],
+        "hq": [
+          "Bellevue"
+        ],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [
+          "icertis"
+        ],
+        "linkedin": [],
+        "employees": null,
+        "inception": "2009-01-01",
+        "dissolved": null,
+        "label": "Icertis",
+        "description": "software company",
+        "enwiki": "https://en.wikipedia.org/wiki/Icertis"
+      }
+    },
+    {
+      "name": "Innovaccer",
+      "wiki": "Innovaccer",
+      "sector": "health",
+      "site": "innovaccer.com",
+      "qid": "Q30687515",
+      "wikiTitle": "Innovaccer",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [
+          "health care industry"
+        ],
+        "websites": [
+          "http://www.innovaccer.com/"
+        ],
+        "hq": [
+          "San Francisco"
+        ],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [
+          "innovaccer"
+        ],
+        "linkedin": [],
+        "employees": null,
+        "inception": "2012-01-01",
+        "dissolved": null,
+        "label": "Innovaccer",
+        "description": "Indian digital healthcare company",
+        "enwiki": "https://en.wikipedia.org/wiki/Innovaccer"
+      }
+    },
+    {
+      "name": "Uniphore",
+      "wiki": "Uniphore",
+      "sector": "ai",
+      "site": "uniphore.com",
+      "qid": "Q28169245",
+      "wikiTitle": "Uniphore",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [
+          "software industry"
+        ],
+        "websites": [
+          "http://www.uniphore.com/"
+        ],
+        "hq": [
+          "Tharamani"
+        ],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [
+          "uniphore"
+        ],
+        "linkedin": [],
+        "employees": null,
+        "inception": "2008-01-01",
+        "dissolved": null,
+        "label": "Uniphore",
+        "description": "Indian / American software company",
+        "enwiki": "https://en.wikipedia.org/wiki/Uniphore"
+      }
+    },
+    {
+      "name": "Observe.AI",
+      "wiki": "Observe.AI",
+      "sector": "ai",
+      "site": "observe.ai",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Zetwerk",
+      "wiki": "Zetwerk",
+      "sector": "b2b",
+      "site": "zetwerk.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Infra.Market",
+      "wiki": "Infra.Market",
+      "sector": "b2b",
+      "site": "infra.market",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "OfBusiness",
+      "wiki": "OfBusiness",
+      "sector": "b2b",
+      "site": "ofbusiness.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Moglix",
+      "wiki": "Moglix",
+      "sector": "b2b",
+      "site": "moglix.com",
+      "qid": "Q116046149",
+      "wikiTitle": "Moglix",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [
+          "https://www.moglix.com/"
+        ],
+        "hq": [],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [],
+        "linkedin": [],
+        "employees": null,
+        "inception": "2015-01-01",
+        "dissolved": null,
+        "label": "Moglix",
+        "description": "Indian e-commerce company",
+        "enwiki": "https://en.wikipedia.org/wiki/Moglix"
+      }
+    },
+    {
+      "name": "Shiprocket",
+      "wiki": "Shiprocket",
+      "sector": "logistics",
+      "site": "shiprocket.in",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Porter",
+      "wiki": "Porter (company)",
+      "sector": "logistics",
+      "site": "porter.in",
+      "qid": "Q139760988",
+      "wikiTitle": "Porter (company)",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [],
+        "hq": [],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [],
+        "linkedin": [],
+        "employees": null,
+        "inception": null,
+        "dissolved": null,
+        "label": "Porter",
+        "description": "Indian logistics company",
+        "enwiki": "https://en.wikipedia.org/wiki/Porter_(company)"
+      }
+    },
+    {
+      "name": "Shadowfax",
+      "wiki": "Shadowfax Technologies",
+      "sector": "logistics",
+      "site": "shadowfax.in",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Sarvam AI",
+      "wiki": "Sarvam AI",
+      "sector": "ai",
+      "site": "sarvam.ai",
+      "qid": "Q134437782",
+      "wikiTitle": "Sarvam AI",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [
+          "artificial intelligence"
+        ],
+        "websites": [
+          "https://www.sarvam.ai/"
+        ],
+        "hq": [
+          "Bengaluru"
+        ],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [],
+        "linkedin": [],
+        "employees": null,
+        "inception": null,
+        "dissolved": null,
+        "label": "Sarvam AI",
+        "description": "Indian artificial intelligence company",
+        "enwiki": "https://en.wikipedia.org/wiki/Sarvam_AI"
+      }
+    },
+    {
+      "name": "Krutrim",
+      "wiki": "Krutrim",
+      "sector": "ai",
+      "site": "olakrutrim.com",
+      "qid": "Q141753839",
+      "wikiTitle": null,
+      "resolvedVia": "search+website",
+      "wikidata": {
+        "founders": [
+          {
+            "qid": "Q22575791",
+            "name": "Bhavish Aggarwal"
+          }
+        ],
+        "industries": [
+          "artificial intelligence"
+        ],
+        "websites": [
+          "https://www.olakrutrim.com/"
+        ],
+        "hq": [],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [],
+        "linkedin": [],
+        "employees": null,
+        "inception": "2023-01-01",
+        "dissolved": null,
+        "label": "Krutrim",
+        "description": "Indian artificial intelligence company founded by Bhavish Aggarwal",
+        "enwiki": null
+      }
+    },
+    {
+      "name": "Gnani.ai",
+      "wiki": "Gnani.ai",
+      "sector": "ai",
+      "site": "gnani.ai",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Qure.ai",
+      "wiki": "Qure.ai",
+      "sector": "health",
+      "site": "qure.ai",
+      "qid": "Q140045566",
+      "wikiTitle": null,
+      "resolvedVia": "search+website",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [
+          "https://www.qure.ai"
+        ],
+        "hq": [],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [],
+        "linkedin": [],
+        "employees": null,
+        "inception": null,
+        "dissolved": null,
+        "label": "Qure.ai Technologies Private Limited (India)",
+        "description": "company in Mumbai, India",
+        "enwiki": null
+      }
+    },
+    {
+      "name": "Niramai",
+      "wiki": "Niramai",
+      "sector": "health",
+      "site": "niramai.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "SigTuple",
+      "wiki": "SigTuple",
+      "sector": "health",
+      "site": "sigtuple.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Mad Street Den",
+      "wiki": "Mad Street Den",
+      "sector": "ai",
+      "site": "madstreetden.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Wysa",
+      "wiki": "Wysa",
+      "sector": "health",
+      "site": "wysa.com",
+      "qid": "Q140045530",
+      "wikiTitle": null,
+      "resolvedVia": "search+website",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [
+          "https://www.wysa.com"
+        ],
+        "hq": [],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [],
+        "linkedin": [],
+        "employees": null,
+        "inception": null,
+        "dissolved": null,
+        "label": "Wysa Ltd. (United Kingdom)",
+        "description": "company in Reading, United Kingdom",
+        "enwiki": null
+      }
+    },
+    {
+      "name": "Composio",
+      "wiki": null,
+      "sector": "ai",
+      "site": "composio.dev",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Bolna",
+      "wiki": null,
+      "sector": "ai",
+      "site": "bolna.ai",
+      "qid": "Q141875387",
+      "wikiTitle": null,
+      "resolvedVia": "search+website",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [
+          "https://www.bolna.ai"
+        ],
+        "hq": [
+          "Bengaluru"
+        ],
+        "parents": [],
+        "listedOn": [],
+        "github": [
+          "bolna-ai"
+        ],
+        "twitter": [
+          "bolna_dev"
+        ],
+        "linkedin": [
+          "bolna-ai"
+        ],
+        "employees": null,
+        "inception": null,
+        "dissolved": null,
+        "label": "Bolna AI",
+        "description": "Indian voice AI company",
+        "enwiki": null
+      }
+    },
+    {
+      "name": "Atomicwork",
+      "wiki": null,
+      "sector": "ai",
+      "site": "atomicwork.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Pixis",
+      "wiki": null,
+      "sector": "ai",
+      "site": "pixis.ai",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "CoRover",
+      "wiki": "CoRover",
+      "sector": "ai",
+      "site": "corover.ai",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Neysa",
+      "wiki": null,
+      "sector": "ai",
+      "site": "neysa.ai",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Smallest.ai",
+      "wiki": null,
+      "sector": "ai",
+      "site": "smallest.ai",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Zepto",
+      "wiki": "Zepto (company)",
+      "sector": "consumer",
+      "site": "zeptonow.com",
+      "qid": "Q130301706",
+      "wikiTitle": "Zepto (company)",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [],
+        "hq": [
+          "Bengaluru"
+        ],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [],
+        "linkedin": [],
+        "employees": null,
+        "inception": null,
+        "dissolved": null,
+        "label": "Zepto",
+        "description": "Indian Q-commerce company",
+        "enwiki": "https://en.wikipedia.org/wiki/Zepto_(company)"
+      }
+    },
+    {
+      "name": "Meesho",
+      "wiki": "Meesho",
+      "sector": "consumer",
+      "site": "meesho.com",
+      "qid": "Q55622683",
+      "wikiTitle": "Meesho",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [
+          "information technology",
+          "social commerce"
+        ],
+        "websites": [
+          "https://meesho.com"
+        ],
+        "hq": [
+          "Karnataka",
+          "Bengaluru"
+        ],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [
+          "meeshoapp"
+        ],
+        "linkedin": [],
+        "employees": null,
+        "inception": null,
+        "dissolved": null,
+        "label": "Meesho",
+        "description": "Indian Origin social commerce platform",
+        "enwiki": "https://en.wikipedia.org/wiki/Meesho"
+      }
+    },
+    {
+      "name": "Lenskart",
+      "wiki": "Lenskart",
+      "sector": "consumer",
+      "site": "lenskart.com",
+      "qid": "Q17068753",
+      "wikiTitle": "Lenskart",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [
+          {
+            "qid": "Q22958497",
+            "name": "Peyush Bansal"
+          }
+        ],
+        "industries": [],
+        "websites": [
+          "https://www.lenskart.com/"
+        ],
+        "hq": [
+          "New Delhi"
+        ],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [
+          "Lenskart_com"
+        ],
+        "linkedin": [],
+        "employees": null,
+        "inception": "2008-01-01",
+        "dissolved": null,
+        "label": "Lenskart",
+        "description": "Indian eyewear e-commerce company",
+        "enwiki": "https://en.wikipedia.org/wiki/Lenskart"
+      }
+    },
+    {
+      "name": "Urban Company",
+      "wiki": "Urban Company",
+      "sector": "consumer",
+      "site": "urbancompany.com",
+      "qid": "Q130382151",
+      "wikiTitle": "Urban Company",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [],
+        "hq": [],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [],
+        "linkedin": [],
+        "employees": null,
+        "inception": null,
+        "dissolved": null,
+        "label": "Urban Company",
+        "description": "Indian home service company",
+        "enwiki": "https://en.wikipedia.org/wiki/Urban_Company"
+      }
+    },
+    {
+      "name": "Rapido",
+      "wiki": "Rapido (company)",
+      "sector": "consumer",
+      "site": "rapido.bike",
+      "qid": "Q83827956",
+      "wikiTitle": "Rapido (company)",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [
+          {
+            "qid": "Q135273993",
+            "name": "Pavan Guntupalli"
+          }
+        ],
+        "industries": [
+          "transport industry",
+          "peer-to-peer ridesharing"
+        ],
+        "websites": [],
+        "hq": [],
+        "parents": [
+          "Pavan Guntupalli"
+        ],
+        "listedOn": [],
+        "github": [],
+        "twitter": [],
+        "linkedin": [],
+        "employees": null,
+        "inception": null,
+        "dissolved": null,
+        "label": "Rapido",
+        "description": "Indian online bike taxi aggregator",
+        "enwiki": "https://en.wikipedia.org/wiki/Rapido_(company)"
+      }
+    },
+    {
+      "name": "ShareChat",
+      "wiki": "ShareChat",
+      "sector": "consumer",
+      "site": "sharechat.com",
+      "qid": "Q66769115",
+      "wikiTitle": "ShareChat",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [
+          "Internet"
+        ],
+        "websites": [],
+        "hq": [],
+        "parents": [
+          "Mohalla Tech"
+        ],
+        "listedOn": [],
+        "github": [],
+        "twitter": [
+          "sharechatapp"
+        ],
+        "linkedin": [
+          "sharechat"
+        ],
+        "employees": null,
+        "inception": null,
+        "dissolved": null,
+        "label": "ShareChat",
+        "description": "Indian social networking service",
+        "enwiki": "https://en.wikipedia.org/wiki/ShareChat"
+      }
+    },
+    {
+      "name": "Dream11",
+      "wiki": "Dream11",
+      "sector": "consumer",
+      "site": "dream11.com",
+      "qid": "Q53080990",
+      "wikiTitle": "Dream11",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [
+          "https://www.dream11.com/"
+        ],
+        "hq": [
+          "Mumbai"
+        ],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [
+          "Dream11"
+        ],
+        "linkedin": [
+          "dream11-gaming-pvt--ltd-"
+        ],
+        "employees": null,
+        "inception": "2020-01-01",
+        "dissolved": null,
+        "label": "Dream11",
+        "description": "Dream11 is a fantasy sports platform based in India that allows users to play fantasy cricket, football, kabaddi and basketball games.",
+        "enwiki": "https://en.wikipedia.org/wiki/Dream11"
+      }
+    },
+    {
+      "name": "Mobile Premier League",
+      "wiki": "Mobile Premier League",
+      "sector": "consumer",
+      "site": "mpl.live",
+      "qid": "Q113040145",
+      "wikiTitle": "Mobile Premier League",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [],
+        "hq": [],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [],
+        "linkedin": [],
+        "employees": null,
+        "inception": null,
+        "dissolved": null,
+        "label": "Mobile Premier League",
+        "description": "online gaming platform",
+        "enwiki": "https://en.wikipedia.org/wiki/Mobile_Premier_League"
+      }
+    },
+    {
+      "name": "Games24x7",
+      "wiki": "Games24x7",
+      "sector": "consumer",
+      "site": "games24x7.com",
+      "qid": "Q124323170",
+      "wikiTitle": "Games24x7",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [],
+        "hq": [],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [],
+        "linkedin": [],
+        "employees": null,
+        "inception": null,
+        "dissolved": null,
+        "label": "Games24x7",
+        "description": "Indian online gaming company",
+        "enwiki": "https://en.wikipedia.org/wiki/Games24x7"
+      }
+    },
+    {
+      "name": "Pocket FM",
+      "wiki": "Pocket FM",
+      "sector": "consumer",
+      "site": "pocketfm.com",
+      "qid": "Q22907824",
+      "wikiTitle": "Pocket FM",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [
+          "http://www.pocket-fm.com/"
+        ],
+        "hq": [],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [],
+        "linkedin": [],
+        "employees": null,
+        "inception": null,
+        "dissolved": null,
+        "label": "Pocket FM",
+        "description": "Portable, low-powered radio transmitter",
+        "enwiki": "https://en.wikipedia.org/wiki/Pocket_FM"
+      }
+    },
+    {
+      "name": "Kuku FM",
+      "wiki": "Kuku FM",
+      "sector": "consumer",
+      "site": "kukufm.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "STAGE",
+      "wiki": "Stage (streaming service)",
+      "sector": "consumer",
+      "site": "stage.in",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Cars24",
+      "wiki": "Cars24",
+      "sector": "consumer",
+      "site": "cars24.com",
+      "qid": "Q104844987",
+      "wikiTitle": "Cars24",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [
+          {
+            "qid": "Q113170206",
+            "name": "Q113170206"
+          }
+        ],
+        "industries": [
+          "automotive industry",
+          "e-commerce",
+          "Electrical distribution industry"
+        ],
+        "websites": [
+          "https://www.cars24.com/"
+        ],
+        "hq": [
+          "Gurgaon"
+        ],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [
+          "cars24india"
+        ],
+        "linkedin": [
+          "cars24"
+        ],
+        "employees": null,
+        "inception": "2015-01-01",
+        "dissolved": null,
+        "label": "CARS24",
+        "description": "Used car company",
+        "enwiki": "https://en.wikipedia.org/wiki/Cars24"
+      }
+    },
+    {
+      "name": "Spinny",
+      "wiki": "Spinny",
+      "sector": "consumer",
+      "site": "spinny.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "CarDekho",
+      "wiki": "CarDekho",
+      "sector": "consumer",
+      "site": "cardekho.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Licious",
+      "wiki": "Licious",
+      "sector": "consumer",
+      "site": "licious.in",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "boAt",
+      "wiki": "Boat (company)",
+      "sector": "consumer",
+      "site": "boat-lifestyle.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Rebel Foods",
+      "wiki": "Rebel Foods",
+      "sector": "consumer",
+      "site": "rebelfoods.com",
+      "qid": "Q104844971",
+      "wikiTitle": "Rebel Foods",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [
+          "https://www.rebelfoods.com/"
+        ],
+        "hq": [],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [],
+        "linkedin": [],
+        "employees": null,
+        "inception": "2011-01-01",
+        "dissolved": null,
+        "label": "Rebel Foods",
+        "description": "Indian online restaurant company",
+        "enwiki": "https://en.wikipedia.org/wiki/Rebel_Foods"
+      }
+    },
+    {
+      "name": "Cult.fit",
+      "wiki": "Cult.fit",
+      "sector": "health",
+      "site": "cult.fit",
+      "qid": "Q141801332",
+      "wikiTitle": "Cult.fit",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [],
+        "hq": [],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [],
+        "linkedin": [],
+        "employees": null,
+        "inception": null,
+        "dissolved": null,
+        "label": "Cult.fit Limited",
+        "description": "Indian fitness company",
+        "enwiki": "https://en.wikipedia.org/wiki/Cult.fit"
+      }
+    },
+    {
+      "name": "HealthifyMe",
+      "wiki": "HealthifyMe",
+      "sector": "health",
+      "site": "healthifyme.com",
+      "qid": "Q28402748",
+      "wikiTitle": "HealthifyMe",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [
+          "https://www.healthifyme.com"
+        ],
+        "hq": [
+          "Bengaluru"
+        ],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [],
+        "linkedin": [],
+        "employees": null,
+        "inception": "2012-01-01",
+        "dissolved": null,
+        "label": "HealthifyMe",
+        "description": "Indian digital health and wellness company",
+        "enwiki": "https://en.wikipedia.org/wiki/HealthifyMe"
+      }
+    },
+    {
+      "name": "Practo",
+      "wiki": "Practo",
+      "sector": "health",
+      "site": "practo.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Ultrahuman",
+      "wiki": "Ultrahuman",
+      "sector": "health",
+      "site": "ultrahuman.com",
+      "qid": "Q117086094",
+      "wikiTitle": "Ultrahuman",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [],
+        "hq": [],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [],
+        "linkedin": [],
+        "employees": null,
+        "inception": null,
+        "dissolved": null,
+        "label": "Ultrahuman",
+        "description": "health-tech company in India",
+        "enwiki": "https://en.wikipedia.org/wiki/Ultrahuman"
+      }
+    },
+    {
+      "name": "Apna",
+      "wiki": "Apna (app)",
+      "sector": "consumer",
+      "site": "apna.co",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "InMobi",
+      "wiki": "InMobi",
+      "sector": "consumer",
+      "site": "inmobi.com",
+      "qid": "Q6008783",
+      "wikiTitle": "InMobi",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [
+          {
+            "qid": "Q17078411",
+            "name": "Naveen Tewari"
+          }
+        ],
+        "industries": [
+          "advertising industry"
+        ],
+        "websites": [
+          "https://japan.inmobi.com",
+          "https://www.inmobi.com"
+        ],
+        "hq": [
+          "San Francisco",
+          "Bengaluru"
+        ],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [
+          "inmobi",
+          "InMobi"
+        ],
+        "linkedin": [],
+        "employees": null,
+        "inception": "2007-01-01",
+        "dissolved": null,
+        "label": "InMobi",
+        "description": "Indian technology company",
+        "enwiki": "https://en.wikipedia.org/wiki/InMobi"
+      }
+    },
+    {
+      "name": "Glance",
+      "wiki": "Glance (company)",
+      "sector": "consumer",
+      "site": "glance.com",
+      "qid": "Q105334142",
+      "wikiTitle": "Glance (company)",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [
+          "http://www.glance.com"
+        ],
+        "hq": [],
+        "parents": [
+          "InMobi"
+        ],
+        "listedOn": [],
+        "github": [],
+        "twitter": [],
+        "linkedin": [],
+        "employees": null,
+        "inception": null,
+        "dissolved": null,
+        "label": "Glance",
+        "description": "Indian multinational technology company headquartered in Bangalore",
+        "enwiki": "https://en.wikipedia.org/wiki/Glance_(company)"
+      }
+    },
+    {
+      "name": "Dailyhunt",
+      "wiki": "Dailyhunt",
+      "sector": "consumer",
+      "site": "dailyhunt.in",
+      "qid": "Q30686569",
+      "wikiTitle": "Dailyhunt",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [
+          "https://m.dailyhunt.in/",
+          "https://www.dailyhunt.com/"
+        ],
+        "hq": [
+          "Bengaluru"
+        ],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [
+          "Dailyhunt_India",
+          "DailyhuntApp"
+        ],
+        "linkedin": [],
+        "employees": null,
+        "inception": "2009-01-01",
+        "dissolved": null,
+        "label": "Dailyhunt",
+        "description": "Indian content and news aggregator application",
+        "enwiki": "https://en.wikipedia.org/wiki/Dailyhunt"
+      }
+    },
+    {
+      "name": "Udaan",
+      "wiki": "Udaan (company)",
+      "sector": "b2b",
+      "site": "udaan.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "The Souled Store",
+      "wiki": "The Souled Store",
+      "sector": "consumer",
+      "site": "thesouledstore.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Country Delight",
+      "wiki": "Country Delight",
+      "sector": "consumer",
+      "site": "countrydelight.in",
+      "qid": "Q122909181",
+      "wikiTitle": "Country Delight",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [],
+        "hq": [],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [],
+        "linkedin": [],
+        "employees": null,
+        "inception": null,
+        "dissolved": null,
+        "label": "Country Delight",
+        "description": "Indian milk and grocery delivery company",
+        "enwiki": "https://en.wikipedia.org/wiki/Country_Delight"
+      }
+    },
+    {
+      "name": "Bobble AI",
+      "wiki": "Bobble AI",
+      "sector": "ai",
+      "site": "bobble.ai",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Physics Wallah",
+      "wiki": "Physics Wallah",
+      "sector": "edtech",
+      "site": "pw.live",
+      "qid": "Q111487437",
+      "wikiTitle": "Physics Wallah",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [
+          {
+            "qid": "Q117793044",
+            "name": "Alakh Pandey"
+          }
+        ],
+        "industries": [
+          "educational technology"
+        ],
+        "websites": [
+          "https://www.pw.live"
+        ],
+        "hq": [
+          "Noida"
+        ],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [],
+        "linkedin": [],
+        "employees": null,
+        "inception": "2014-01-01",
+        "dissolved": null,
+        "label": "Physics Wallah",
+        "description": "Indian education company",
+        "enwiki": "https://en.wikipedia.org/wiki/Physics_Wallah"
+      }
+    },
+    {
+      "name": "Unacademy",
+      "wiki": "Unacademy",
+      "sector": "edtech",
+      "site": "unacademy.com",
+      "qid": "Q42417624",
+      "wikiTitle": "Unacademy",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [
+          "http://www.unacademy.com/"
+        ],
+        "hq": [],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [],
+        "linkedin": [],
+        "employees": null,
+        "inception": "2015-01-01",
+        "dissolved": null,
+        "label": "Unacademy",
+        "description": "Ed-tech Company",
+        "enwiki": "https://en.wikipedia.org/wiki/Unacademy"
+      }
+    },
+    {
+      "name": "upGrad",
+      "wiki": "UpGrad",
+      "sector": "edtech",
+      "site": "upgrad.com",
+      "qid": "Q123512446",
+      "wikiTitle": null,
+      "resolvedVia": "search+website",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [
+          "https://www.upgrad.com"
+        ],
+        "hq": [],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [],
+        "linkedin": [],
+        "employees": null,
+        "inception": null,
+        "dissolved": null,
+        "label": "Upgrad (India)",
+        "description": "education organization in Mumbai, India",
+        "enwiki": null
+      }
+    },
+    {
+      "name": "Scaler",
+      "wiki": "Scaler (company)",
+      "sector": "edtech",
+      "site": "scaler.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Newton School",
+      "wiki": "Newton School",
+      "sector": "edtech",
+      "site": "newtonschool.co",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Masai School",
+      "wiki": "Masai School",
+      "sector": "edtech",
+      "site": "masaischool.com",
+      "qid": "Q142139301",
+      "wikiTitle": null,
+      "resolvedVia": "search+website",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [
+          "https://masaischool.com"
+        ],
+        "hq": [
+          "Bengaluru"
+        ],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [
+          "masaischool"
+        ],
+        "linkedin": [
+          "masai-school"
+        ],
+        "employees": null,
+        "inception": "2019-01-01",
+        "dissolved": null,
+        "label": "Masai School",
+        "description": "Indian career-education company founded in 2019",
+        "enwiki": null
+      }
+    },
+    {
+      "name": "Classplus",
+      "wiki": "Classplus",
+      "sector": "edtech",
+      "site": "classplus.co",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Teachmint",
+      "wiki": "Teachmint",
+      "sector": "edtech",
+      "site": "teachmint.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Vedantu",
+      "wiki": "Vedantu",
+      "sector": "edtech",
+      "site": "vedantu.com",
+      "qid": "Q22909616",
+      "wikiTitle": "Vedantu",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [
+          "educational technology"
+        ],
+        "websites": [
+          "http://www.vedantu.com"
+        ],
+        "hq": [
+          "Bengaluru"
+        ],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [
+          "vedantu_learn"
+        ],
+        "linkedin": [],
+        "employees": null,
+        "inception": "2014-04-13",
+        "dissolved": null,
+        "label": "Vedantu",
+        "description": "Indian online tutoring platform",
+        "enwiki": "https://en.wikipedia.org/wiki/Vedantu"
+      }
+    },
+    {
+      "name": "Cuemath",
+      "wiki": "Cuemath",
+      "sector": "edtech",
+      "site": "cuemath.com",
+      "qid": "Q86757635",
+      "wikiTitle": null,
+      "resolvedVia": "search+website",
+      "wikidata": {
+        "founders": [],
+        "industries": [
+          "educational technology"
+        ],
+        "websites": [
+          "https://www.cuemath.com"
+        ],
+        "hq": [
+          "Bengaluru"
+        ],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [],
+        "linkedin": [],
+        "employees": null,
+        "inception": null,
+        "dissolved": null,
+        "label": "Cuemath",
+        "description": "educational company based in India",
+        "enwiki": null
+      }
+    },
+    {
+      "name": "Leap Scholar",
+      "wiki": null,
+      "sector": "edtech",
+      "site": "leapscholar.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Seekho",
+      "wiki": null,
+      "sector": "edtech",
+      "site": "seekho.ai",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Testbook",
+      "wiki": "Testbook",
+      "sector": "edtech",
+      "site": "testbook.com",
+      "qid": "Q121027456",
+      "wikiTitle": "Testbook",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [
+          "educational technology"
+        ],
+        "websites": [],
+        "hq": [],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [],
+        "linkedin": [],
+        "employees": null,
+        "inception": null,
+        "dissolved": null,
+        "label": "Testbook",
+        "description": "Indian educational technology company",
+        "enwiki": "https://en.wikipedia.org/wiki/Testbook"
+      }
+    },
+    {
+      "name": "Skyroot Aerospace",
+      "wiki": "Skyroot Aerospace",
+      "sector": "deeptech",
+      "site": "skyroot.in",
+      "qid": "Q98525422",
+      "wikiTitle": "Skyroot Aerospace",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [
+          "space industry"
+        ],
+        "websites": [
+          "https://skyroot.in/"
+        ],
+        "hq": [
+          "Hyderabad"
+        ],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [
+          "SkyrootA"
+        ],
+        "linkedin": [
+          "skyroot-aerospace"
+        ],
+        "employees": null,
+        "inception": "2018-06-12",
+        "dissolved": null,
+        "label": "Skyroot Aerospace",
+        "description": "Indian spaceflight company",
+        "enwiki": "https://en.wikipedia.org/wiki/Skyroot_Aerospace"
+      }
+    },
+    {
+      "name": "Agnikul Cosmos",
+      "wiki": "Agnikul Cosmos",
+      "sector": "deeptech",
+      "site": "agnikul.in",
+      "qid": "Q104879236",
+      "wikiTitle": "AgniKul Cosmos",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [
+          "space industry"
+        ],
+        "websites": [
+          "https://agnikul.in/"
+        ],
+        "hq": [
+          "Chennai"
+        ],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [
+          "agnikulcosmos"
+        ],
+        "linkedin": [
+          "agnikul-cosmos"
+        ],
+        "employees": null,
+        "inception": "2016-01-01",
+        "dissolved": null,
+        "label": "AgniKul Cosmos",
+        "description": "Indian spaceflight company",
+        "enwiki": "https://en.wikipedia.org/wiki/AgniKul_Cosmos"
+      }
+    },
+    {
+      "name": "Pixxel",
+      "wiki": "Pixxel",
+      "sector": "deeptech",
+      "site": "pixxel.space",
+      "qid": "Q104846573",
+      "wikiTitle": "Pixxel",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [
+          "aerospace industry"
+        ],
+        "websites": [
+          "http://pixxel.space/"
+        ],
+        "hq": [
+          "Bengaluru"
+        ],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [
+          "PixxelSpace"
+        ],
+        "linkedin": [
+          "pixxelspace"
+        ],
+        "employees": null,
+        "inception": null,
+        "dissolved": null,
+        "label": "Pixxel",
+        "description": "Indian space technology company",
+        "enwiki": "https://en.wikipedia.org/wiki/Pixxel"
+      }
+    },
+    {
+      "name": "Digantara",
+      "wiki": "Digantara",
+      "sector": "deeptech",
+      "site": "digantara.co.in",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Dhruva Space",
+      "wiki": "Dhruva Space",
+      "sector": "deeptech",
+      "site": "dhruvaspace.com",
+      "qid": "Q22084825",
+      "wikiTitle": "Dhruva Space",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [
+          "space industry",
+          "aerospace industry"
+        ],
+        "websites": [
+          "http://www.dhruvaspace.com/"
+        ],
+        "hq": [
+          "Hyderabad"
+        ],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [
+          "dhruvaspace"
+        ],
+        "linkedin": [
+          "dhruvaspace"
+        ],
+        "employees": null,
+        "inception": "2012-11-01",
+        "dissolved": null,
+        "label": "Dhruva Space",
+        "description": "Indian aerospace company",
+        "enwiki": "https://en.wikipedia.org/wiki/Dhruva_Space"
+      }
+    },
+    {
+      "name": "Bellatrix Aerospace",
+      "wiki": "Bellatrix Aerospace",
+      "sector": "deeptech",
+      "site": "bellatrix.aero",
+      "qid": "Q85746469",
+      "wikiTitle": "Bellatrix Aerospace",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [
+          "space industry",
+          "aerospace industry"
+        ],
+        "websites": [
+          "https://www.bellatrix.aero/"
+        ],
+        "hq": [
+          "Bengaluru"
+        ],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [
+          "BellatrixAero"
+        ],
+        "linkedin": [
+          "bellatrix-aerospace"
+        ],
+        "employees": null,
+        "inception": "2015-01-01",
+        "dissolved": null,
+        "label": "Bellatrix Aerospace",
+        "description": "Indian aerospace company",
+        "enwiki": "https://en.wikipedia.org/wiki/Bellatrix_Aerospace"
+      }
+    },
+    {
+      "name": "Yulu",
+      "wiki": "Yulu (company)",
+      "sector": "climate",
+      "site": "yulu.bike",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Euler Motors",
+      "wiki": "Euler Motors",
+      "sector": "climate",
+      "site": "eulermotors.com",
+      "qid": "Q114152829",
+      "wikiTitle": "Euler Motors",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [],
+        "hq": [],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [],
+        "linkedin": [],
+        "employees": null,
+        "inception": null,
+        "dissolved": null,
+        "label": "Euler motors",
+        "description": "Indian electric vehicle company",
+        "enwiki": "https://en.wikipedia.org/wiki/Euler_Motors"
+      }
+    },
+    {
+      "name": "Log9 Materials",
+      "wiki": "Log9 Materials",
+      "sector": "climate",
+      "site": "log9materials.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "River",
+      "wiki": "River (electric vehicle company)",
+      "sector": "climate",
+      "site": "rideriver.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Ultraviolette",
+      "wiki": "Ultraviolette Automotive",
+      "sector": "climate",
+      "site": "ultraviolette.com",
+      "qid": "Q114832528",
+      "wikiTitle": "Ultraviolette Automotive",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [
+          "https://www.ultraviolette.com"
+        ],
+        "hq": [
+          "Bengaluru"
+        ],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [
+          "UltravioletteEV"
+        ],
+        "linkedin": [
+          "ultraviolette-automotive"
+        ],
+        "employees": null,
+        "inception": "2016-01-01",
+        "dissolved": null,
+        "label": "Ultraviolette Automotive",
+        "description": "Indian electric vehicle manufacturer company",
+        "enwiki": "https://en.wikipedia.org/wiki/Ultraviolette_Automotive"
+      }
+    },
+    {
+      "name": "Exponent Energy",
+      "wiki": null,
+      "sector": "climate",
+      "site": "exponent.energy",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Simple Energy",
+      "wiki": "Simple Energy",
+      "sector": "climate",
+      "site": "simpleenergy.in",
+      "qid": "Q131324473",
+      "wikiTitle": "Simple Energy",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [],
+        "hq": [],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [],
+        "linkedin": [],
+        "employees": null,
+        "inception": null,
+        "dissolved": null,
+        "label": "Simple Energy",
+        "description": "Wikimedia disambiguation page",
+        "enwiki": "https://en.wikipedia.org/wiki/Simple_Energy"
+      }
+    },
+    {
+      "name": "Tonbo Imaging",
+      "wiki": "Tonbo Imaging",
+      "sector": "deeptech",
+      "site": "tonboimaging.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "CynLr",
+      "wiki": null,
+      "sector": "deeptech",
+      "site": "cynlr.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Garuda Aerospace",
+      "wiki": "Garuda Aerospace",
+      "sector": "deeptech",
+      "site": "garudaaerospace.com",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    },
+    {
+      "name": "Pristyn Care",
+      "wiki": "Pristyn Care",
+      "sector": "health",
+      "site": "pristyncare.com",
+      "qid": "Q106448454",
+      "wikiTitle": "Pristyn Care",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [
+          "medical technology"
+        ],
+        "websites": [],
+        "hq": [
+          "Gurgaon"
+        ],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [],
+        "linkedin": [],
+        "employees": null,
+        "inception": null,
+        "dissolved": null,
+        "label": "Pristyn Care",
+        "description": "Indian health-tech company",
+        "enwiki": "https://en.wikipedia.org/wiki/Pristyn_Care"
+      }
+    },
+    {
+      "name": "PharmEasy",
+      "wiki": "PharmEasy",
+      "sector": "health",
+      "site": "pharmeasy.in",
+      "qid": "Q112892594",
+      "wikiTitle": "PharmEasy",
+      "resolvedVia": "wikipedia",
+      "wikidata": {
+        "founders": [],
+        "industries": [],
+        "websites": [],
+        "hq": [],
+        "parents": [],
+        "listedOn": [],
+        "github": [],
+        "twitter": [],
+        "linkedin": [],
+        "employees": null,
+        "inception": null,
+        "dissolved": null,
+        "label": "PharmEasy",
+        "description": "Indian online healthcare company",
+        "enwiki": "https://en.wikipedia.org/wiki/PharmEasy"
+      }
+    },
+    {
+      "name": "Eka Care",
+      "wiki": null,
+      "sector": "health",
+      "site": "eka.care",
+      "qid": null,
+      "wikiTitle": null,
+      "resolvedVia": null,
+      "wikidata": null
+    }
+  ],
+  "people": {
+    "Q70276727": {
+      "qid": "Q70276727",
+      "name": "Nithin Kamath",
+      "description": "Indian entrepreneur and stockbroker",
+      "enwiki": "https://en.wikipedia.org/wiki/Nithin_Kamath",
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Nithin%20Kamath%20%28Zerodha%20Broking%20Limited%29.jpg",
+      "education": [],
+      "employers": [],
+      "occupations": [
+        "founder"
+      ],
+      "birthplace": null,
+      "homeState": null,
+      "twitter": null,
+      "linkedin": null,
+      "website": null
+    },
+    "Q98115159": {
+      "qid": "Q98115159",
+      "name": "Nikhil Kamath",
+      "description": "Entrepreneur",
+      "enwiki": "https://en.wikipedia.org/wiki/Nikhil_Kamath",
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Picture%20of%20Nikhil%20Kamath.jpg",
+      "education": [],
+      "employers": [],
+      "occupations": [
+        "founder"
+      ],
+      "birthplace": "Shimoga",
+      "homeState": "Karnataka",
+      "twitter": "nikhilkamathcio",
+      "linkedin": "nikhilkamathcio",
+      "website": null
+    },
+    "Q22575791": {
+      "qid": "Q22575791",
+      "name": "Bhavish Aggarwal",
+      "description": "Indian chief executive officer",
+      "enwiki": "https://en.wikipedia.org/wiki/Bhavish_Aggarwal",
+      "image": null,
+      "education": [
+        {
+          "qid": "Q1661242",
+          "school": "Indian Institute of Technology Bombay",
+          "degree": null,
+          "field": null,
+          "start": null,
+          "end": null
+        }
+      ],
+      "employers": [],
+      "occupations": [
+        "chief executive officer"
+      ],
+      "birthplace": "Ludhiana",
+      "homeState": "Punjab",
+      "twitter": "bhash",
+      "linkedin": "bhavishaggarwal",
+      "website": null
+    },
+    "Q22958497": {
+      "qid": "Q22958497",
+      "name": "Peyush Bansal",
+      "description": "Founder & CEO of Lenskart",
+      "enwiki": "https://en.wikipedia.org/wiki/Peyush_Bansal",
+      "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Peyush%20Bansal.jpg",
+      "education": [
+        {
+          "qid": "Q46021",
+          "school": "Indian Institute of Management, Bengaluru",
+          "degree": null,
+          "field": null,
+          "start": null,
+          "end": null
+        }
+      ],
+      "employers": [],
+      "occupations": [],
+      "birthplace": null,
+      "homeState": null,
+      "twitter": null,
+      "linkedin": null,
+      "website": null
+    },
+    "Q135273993": {
+      "qid": "Q135273993",
+      "name": "Pavan Guntupalli",
+      "description": "Indian Entrepreneur",
+      "enwiki": null,
+      "image": null,
+      "education": [
+        {
+          "qid": "Q1661243",
+          "school": "Indian Institute of Technology Kharagpur",
+          "degree": null,
+          "field": null,
+          "start": null,
+          "end": null
+        }
+      ],
+      "employers": [],
+      "occupations": [],
+      "birthplace": "Telangana",
+      "homeState": "Telangana",
+      "twitter": null,
+      "linkedin": "1ab52929",
+      "website": null
+    },
+    "Q113170206": {
+      "qid": "Q113170206",
+      "name": "Q113170206",
+      "description": "CEO of CARS24",
+      "enwiki": null,
+      "image": null,
+      "education": [
+        {
+          "qid": "Q1329269",
+          "school": "The Wharton School",
+          "degree": null,
+          "field": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "qid": "Q1661242",
+          "school": "Indian Institute of Technology Bombay",
+          "degree": null,
+          "field": null,
+          "start": null,
+          "end": null
+        }
+      ],
+      "employers": [
+        {
+          "qid": "Q104844987",
+          "company": "CARS24",
+          "role": "chief executive officer",
+          "start": "2015",
+          "end": null
+        }
+      ],
+      "occupations": [
+        "entrepreneur"
+      ],
+      "birthplace": null,
+      "homeState": null,
+      "twitter": "vikramchopra",
+      "linkedin": "vikram6",
+      "website": null
+    },
+    "Q17078411": {
+      "qid": "Q17078411",
+      "name": "Naveen Tewari",
+      "description": "Indian entrepreneur",
+      "enwiki": null,
+      "image": null,
+      "education": [
+        {
+          "qid": "Q782682",
+          "school": "Indian Institute of Technology Kanpur",
+          "degree": null,
+          "field": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "qid": "Q1156653",
+          "school": "Kendriya Vidyalaya Sangathan",
+          "degree": null,
+          "field": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "qid": "Q49126",
+          "school": "Harvard Business School",
+          "degree": null,
+          "field": null,
+          "start": null,
+          "end": null
+        }
+      ],
+      "employers": [],
+      "occupations": [
+        "businessperson"
+      ],
+      "birthplace": "Kanpur",
+      "homeState": "Uttar Pradesh",
+      "twitter": null,
+      "linkedin": "naveentewari",
+      "website": null
+    },
+    "Q117793044": {
+      "qid": "Q117793044",
+      "name": "Alakh Pandey",
+      "description": "Indian YouTuber, entrepreneur, and teacher",
+      "enwiki": "https://en.wikipedia.org/wiki/Alakh_Pandey",
+      "image": null,
+      "education": [],
+      "employers": [],
+      "occupations": [
+        "businessperson"
+      ],
+      "birthplace": null,
+      "homeState": null,
+      "twitter": null,
+      "linkedin": null,
+      "website": null
+    }
+  }
+}

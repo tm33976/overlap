@@ -1,0 +1,697 @@
+{
+  "batch": "devtools-saas",
+  "researchedAt": "2026-12-06",
+  "companies": [
+    {
+      "name": "Postman",
+      "website": "https://www.postman.com",
+      "emailDomain": "postman.com",
+      "oneLiner": "API platform for designing, testing, documenting and governing APIs, used by millions of developers and enterprises.",
+      "hq": "Bengaluru",
+      "globalHq": "San Francisco",
+      "founded": 2014,
+      "status": "private",
+      "stage": "Series D (2021)",
+      "headcount": null,
+      "notes": "Began in 2012 as Abhinav Asthana's side project at Yahoo Bangalore; Postman, Inc. launched in 2014 and moved its corporate HQ to San Francisco in 2017, keeping its Bengaluru office. Still private as of Dec 2026: last priced round is the $225M Series D at a $5.6B valuation (Aug 2021); no IPO filing announced. Recent acquisitions: liblab (Nov 2025) and Fern (Jan 2026). All three co-founders remain; Ankit Sobti now carries the Field CTO title and Abhijit Kane is Head of Product. info@postman.com on the about page confirms the email domain.",
+      "sources": [
+        { "url": "https://www.postman.com/company/press-media/", "title": "Press and Media | Postman", "supports": "founder bios (titles, education, prior employers), 2014 launch, SF HQ and Bangalore founding, press releases incl. Series D (2021), liblab (2025), Fern (2026), BITS Pilani API Lab (2022)" },
+        { "url": "https://www.postman.com/company/about-postman/", "title": "About Postman", "supports": "founders still lead the company, offices (SF HQ, Bangalore, Tokyo), Series D, info@postman.com" },
+        { "url": "https://en.wikipedia.org/wiki/Postman,_Inc.", "title": "Postman, Inc. - Wikipedia", "supports": "2012 side project at Yahoo Bangalore, HQ moved to San Francisco in 2017, privately held, $5.6B valuation" },
+        { "url": "https://www.postman.com/postman-best-practices/", "title": "Postman Best Practices | Postman", "supports": "current titles: Abhinav Asthana CEO, Ankit Sobti Field CTO" },
+        { "url": "https://blog.postman.com/author/abhijitkane/", "title": "Abhijit Kane, Author at Postman Blog", "supports": "Abhijit Kane is co-founder and head of product" }
+      ],
+      "founders": [
+        {
+          "name": "Abhinav Asthana",
+          "role": "Co-founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [
+            { "school": "Birla Institute of Technology and Science, Pilani (BITS Pilani)", "degree": "B.E. (Hons.)", "field": null, "endYear": null, "source": "https://www.postman.com/company/press-media/" }
+          ],
+          "experience": [
+            { "company": "Yahoo", "role": null, "source": "https://www.postman.com/company/press-media/" },
+            { "company": "TeliportMe", "role": "Co-founder & CTO", "source": "https://thenewstack.io/author/abhinav-asthana/" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Built Postman in 2012 as a side project while working at Yahoo in Bangalore to simplify API testing; it reached 500,000 users with no marketing.", "source": "https://en.wikipedia.org/wiki/Postman,_Inc." },
+            { "text": "In college (2006-2010) he built BITS360, a campus community and panoramic virtual tour that grew into his first startup, TeliportMe.", "source": "https://review.firstround.com/podcast/from-chrome-extension-to-5b-platform-postmans-journey-abhinav-asthana-co-founder-ceo/" },
+            { "text": "Postman opened an API Lab at his alma mater BITS Pilani in 2022 to promote API literacy.", "source": "https://www.postman.com/company/press-media/" }
+          ],
+          "links": { "website": null, "x": "https://x.com/a85", "github": null }
+        },
+        {
+          "name": "Ankit Sobti",
+          "role": "Co-founder & Field CTO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [
+            { "school": "Netaji Subhas University of Technology (NSUT, formerly NSIT), Delhi", "degree": "B.E.", "field": null, "endYear": null, "source": "https://www.postman.com/company/press-media/" },
+            { "school": "Indian School of Business (ISB)", "degree": "MBA", "field": null, "endYear": null, "source": "https://www.postman.com/company/press-media/" }
+          ],
+          "experience": [
+            { "company": "Adobe", "role": "Engineering", "source": "https://www.postman.com/company/press-media/" },
+            { "company": "Yahoo", "role": "Engineering", "source": "https://www.postman.com/company/press-media/" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Met future co-founder Abhinav Asthana at Yahoo, where together they saw the problems caused by a lack of good API tooling.", "source": "https://www.postman.com/company/press-media/" },
+            { "text": "As Field CTO he focuses on enterprise APIs and AI agents; spoke at POST/CON 25 on 'The Messy Middle of AI: Building with Agents, APIs, and MCP'.", "source": "https://postcon.postman.com/2025/speaker/1712467/ankit-sobti" },
+            { "text": "Co-wrote Postman Best Practices with CEO Abhinav Asthana.", "source": "https://www.postman.com/postman-best-practices/" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Abhijit Kane",
+          "role": "Co-founder & Head of Product",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [
+            { "school": "Birla Institute of Technology and Science, Pilani (BITS Pilani)", "degree": "B.E. (Hons.)", "field": null, "endYear": null, "source": "https://www.postman.com/company/press-media/" }
+          ],
+          "experience": [
+            { "company": "Adobe", "role": "Software Engineer", "source": "https://www.postman.com/company/press-media/" },
+            { "company": "Walmart", "role": "Software Engineer", "source": "https://www.postman.com/company/press-media/" },
+            { "company": "TeliportMe", "role": "Software Engineer", "source": "https://www.postman.com/company/press-media/" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Worked at TeliportMe, Abhinav Asthana's first startup, where building a complex API exposed the collaboration gap Postman later filled.", "source": "https://www.postman.com/company/press-media/" },
+            { "text": "Writes on the Postman blog, including lessons from building Postman's AI agent (Agent Mode) for 40 million developers.", "source": "https://blog.postman.com/author/abhijitkane/" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    },
+    {
+      "name": "BrowserStack",
+      "website": "https://www.browserstack.com",
+      "emailDomain": "browserstack.com",
+      "oneLiner": "Cloud testing platform giving teams real browsers and devices for manual, automated, visual and accessibility testing.",
+      "hq": "Mumbai",
+      "globalHq": "Dublin",
+      "founded": 2011,
+      "status": "private",
+      "stage": "Series B (2021)",
+      "headcount": "~1,200 (Mar 2025)",
+      "notes": "Bootstrapped and profitable for years before taking VC (Accel Series A 2018; $200M BOND-led Series B at a $4B valuation in 2021). Most engineering is in Mumbai, its India HQ; Forbes India reports the corporate HQ is in Ireland, and the privacy policy lists BrowserStack, Inc. (US) with affiliates BrowserStack Limited (Ireland) and BrowserStack Software Pvt. Ltd. (India). Announced a $125M ESOP and share buyback in Jan 2026 (its third; >$275M cumulative). Acquired Bird Eats Bug (2024) and Requestly (2025). Both co-founders still lead the company; press@browserstack.com confirms the email domain.",
+      "sources": [
+        { "url": "https://www.browserstack.com/company", "title": "About Us | BrowserStack", "supports": "2011 founding story, co-founder titles, funding and acquisition milestones, IIT Bombay pledge, 2026 buyback" },
+        { "url": "https://www.browserstack.com/press/browserstack-announces-125-million-esop-and-share-buyback-program-creating-wealth-for-over-500-employees", "title": "BrowserStack Announces $125 Million ESOP and Share Buyback Program (Jan 2026)", "supports": "privately held, backers, buyback, press@browserstack.com" },
+        { "url": "https://www.forbesindia.com/article/leadership/forbes-india-outstanding-startup-browserstack-is-building-a-global-software-leader-from-india/95499/1", "title": "Forbes India Outstanding Startup BrowserStack (Mar 2025)", "supports": "corporate HQ in Ireland, Mumbai India HQ where the founders live, ~1,200 employees, ~$225M revenue" },
+        { "url": "https://en.wikipedia.org/wiki/BrowserStack", "title": "BrowserStack - Wikipedia", "supports": "founders, Mumbai HQ, bootstrapped origins, funding history" },
+        { "url": "https://www.browserstack.com/privacy", "title": "Privacy Policy | BrowserStack", "supports": "corporate entities in the US, Ireland and India" }
+      ],
+      "founders": [
+        {
+          "name": "Ritesh Arora",
+          "role": "Co-founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": "Mumbai",
+          "education": [
+            { "school": "Indian Institute of Technology Bombay (IIT Bombay)", "degree": "B.Tech", "field": "Computer Science and Engineering", "endYear": 2006, "source": "https://acr.iitbombay.org/awards/mr-ritesh-arora/" }
+          ],
+          "experience": [
+            { "company": "Lime Labs LLC", "role": "Software Developer", "source": "https://acr.iitbombay.org/donor-wall/" },
+            { "company": "Downcase (tech consulting startup)", "role": "Co-founder", "source": "https://www.forbesindia.com/article/leaderboard/meet-the-duo-thats-making-software-testing-a-childs-play/49795/1" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Started a sentiment-analysis startup with IIT Bombay roommate Nakul Aggarwal in 2005, during their final year of college.", "source": "https://yourstory.com/2019/05/accel-insights-podcast-browserstack-ritesh-arora" },
+            { "text": "BrowserStack's beta drew 10,000 users in three weeks and reached $1M ARR in year one while the two founders worked out of a Mumbai coffee shop.", "source": "https://yourstory.com/2019/05/accel-insights-podcast-browserstack-ritesh-arora" },
+            { "text": "With Nakul Aggarwal, pledged Rs 100 crore to IIT Bombay in 2025 to rebuild Hostel 6, where both lived as students.", "source": "https://acr.iitbombay.org/browserstack-co-founders-pledge-rs-100-crore-to-transform-student-living-at-iit-bombay/" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Nakul Aggarwal",
+          "role": "Co-founder & CTO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": "Mumbai",
+          "education": [
+            { "school": "Indian Institute of Technology Bombay (IIT Bombay)", "degree": "B.Tech", "field": "Computer Science and Engineering", "endYear": 2006, "source": "https://acr.iitbombay.org/awards/mr-nakul-aggarwal/" }
+          ],
+          "experience": [
+            { "company": "Downcase (tech consulting startup)", "role": "Co-founder", "source": "https://www.forbesindia.com/article/leaderboard/meet-the-duo-thats-making-software-testing-a-childs-play/49795/1" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Built the website for the founders' consulting business in two days in 2011; testing it across browsers sparked the idea for BrowserStack.", "source": "https://www.browserstack.com/company" },
+            { "text": "Two earlier startups (AI/sentiment analysis and a large database of website information) failed before BrowserStack took off.", "source": "https://acr.iitbombay.org/awards/mr-nakul-aggarwal/" },
+            { "text": "Named to the Economic Times 40 Under Forty list in 2023.", "source": "https://en.wikipedia.org/wiki/BrowserStack" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    },
+    {
+      "name": "Hasura",
+      "website": "https://hasura.io",
+      "emailDomain": "hasura.io",
+      "oneLiner": "Data-access infrastructure (GraphQL Engine, DDN) now rebranded as PromptQL, an AI workspace built on shared company context.",
+      "hq": "Bengaluru",
+      "globalHq": "San Francisco",
+      "founded": 2017,
+      "status": "private",
+      "stage": "Series C (2022)",
+      "headcount": null,
+      "notes": "Same company, rebranded around its PromptQL product in 2025 (hasura.io/about now shows the PromptQL story); Hasura GraphQL Engine and DDN are still maintained. In 2026 PromptQL was repositioned as an AI-native, Slack-like team workspace. Last priced round: $100M Series C at a $1B valuation (Feb 2022, Greenoaks-led), ~$136.5M raised in total; no newer round found. Grew out of 34 Cross, the Chennai consulting firm the founders ran from 2013 until it shut in 2017. Legal entity is Hasura, Inc. (San Francisco); privacy and support contacts (updated May 2026) still use @hasura.io, though founders may also use promptql.io (not verified).",
+      "sources": [
+        { "url": "https://hasura.io/about", "title": "About - PromptQL (served at hasura.io/about)", "supports": "PromptQL is built by the Hasura team; raised over $135M" },
+        { "url": "https://hasura.io/blog/from-graphql-to-promptql-a-new-chapter-begins", "title": "From GraphQL to PromptQL: A New Chapter Begins (Jun 2025)", "supports": "PromptQL launch; HGE and DDN continue" },
+        { "url": "https://medium.com/vvus/how-to-pivot-your-product-for-the-ai-era-according-to-the-ceo-of-promptql-and-the-head-of-82a8966794b7", "title": "How to pivot your product for the AI era - Vertex Ventures US, Hasura investor (Nov 2025)", "supports": "Hasura co-founded in 2017 by Tanmai Gopal and Rajoshi Ghosh; company rebranded around PromptQL in 2025" },
+        { "url": "https://venturebeat.com/data/imagine-if-your-teams-or-slack-messages-automatically-turned-into-secure", "title": "PromptQL built it - VentureBeat (Mar 2026)", "supports": "2026 pivot to an AI workspace; Tanmai Gopal is CEO" },
+        { "url": "https://venturebeat.com/business/hasura-raises-100m-to-create-graphql-apis-for-databases", "title": "Hasura raises $100M to create GraphQL APIs for databases - VentureBeat (Feb 2022)", "supports": "founded 2017 by Rajoshi Ghosh and Tanmai Gopal; HQ San Francisco and Bangalore" },
+        { "url": "https://entrackr.com/2022/02/hasura-raises-100-mn-in-series-c-to-enter-unicorn-club/", "title": "Hasura raises $100 Mn in Series C to enter unicorn club - Entrackr", "supports": "Series C, $1B valuation, $136.5M total, Bengaluru and SF" },
+        { "url": "https://www.forbesindia.com/article/take-one-big-story-of-the-day/daemon-demon-daredevilry-how-hasura-became-indias-first-opensource-unicorn/74257/1", "title": "How Hasura became India's first open-source unicorn - Forbes India (Mar 2022)", "supports": "founders' education and backgrounds, 34 Cross, mid-2017 founding" },
+        { "url": "https://hasura.io/legal/hasura-privacy-policy", "title": "Hasura, Inc.: Privacy Policy (May 2026)", "supports": "@hasura.io contacts, Hasura, Inc. San Francisco address, policy covers promptql.io" },
+        { "url": "https://github.com/coco98", "title": "Tanmai Gopal (coco98) - GitHub", "supports": "Tanmai Gopal's GitHub, X link and San Francisco location" }
+      ],
+      "founders": [
+        {
+          "name": "Tanmai Gopal",
+          "role": "Co-founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": "San Francisco",
+          "education": [
+            { "school": "Indian Institute of Technology Madras (IIT Madras)", "degree": "Dual Degree (B.Tech + M.Tech)", "field": "Computer Science and Engineering", "endYear": 2012, "source": "https://acr.iitm.ac.in/shri-tanmai-gopal-dd-cs-12-head-engineering-co-founder-hasura-core-tech-startup/" }
+          ],
+          "experience": [
+            { "company": "34 Cross (product development and consulting firm)", "role": "Co-founder", "source": "https://www.forbesindia.com/article/take-one-big-story-of-the-day/daemon-demon-daredevilry-how-hasura-became-indias-first-opensource-unicorn/74257/1" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Instructor of imad.tech, described as India's largest MOOC, with more than 250,000 students.", "source": "https://graphql.org/conf/2023/speakers/tanmaig/" },
+            { "text": "Stayed away from IIT Madras campus placements because he wanted to build a high-impact venture.", "source": "https://www.forbesindia.com/article/take-one-big-story-of-the-day/daemon-demon-daredevilry-how-hasura-became-indias-first-opensource-unicorn/74257/1" },
+            { "text": "Led the creation of the open-source Hasura GraphQL Engine before driving the shift to DDN and PromptQL.", "source": "https://hasura.io/events/ai-disrupt-promptql" }
+          ],
+          "links": { "website": null, "x": "https://twitter.com/tanmaigo", "github": "https://github.com/coco98" }
+        },
+        {
+          "name": "Rajoshi Ghosh",
+          "role": "Co-founder",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": null,
+          "education": [
+            { "school": "National University of Singapore (NUS)", "degree": null, "field": "Computational Biology", "endYear": null, "source": "https://www.forbesindia.com/article/take-one-big-story-of-the-day/daemon-demon-daredevilry-how-hasura-became-indias-first-opensource-unicorn/74257/1" }
+          ],
+          "experience": [
+            { "company": "34 Cross (product development and consulting firm)", "role": "Co-founder", "source": "https://www.forbesindia.com/article/take-one-big-story-of-the-day/daemon-demon-daredevilry-how-hasura-became-indias-first-opensource-unicorn/74257/1" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Began her career in research making biodiesel from green algae, then spent a year teaching programming to entrepreneurs and students in Ghana.", "source": "https://www.forbesindia.com/article/take-one-big-story-of-the-day/daemon-demon-daredevilry-how-hasura-became-indias-first-opensource-unicorn/74257/1" },
+            { "text": "Called the 2017 emergency meeting to stop 34 Cross's consulting work and raise VC, which led to Hasura.", "source": "https://www.forbesindia.com/article/take-one-big-story-of-the-day/daemon-demon-daredevilry-how-hasura-became-indias-first-opensource-unicorn/74257/1" },
+            { "text": "Co-presented the opening keynote at Hasura's AI DISRUPT conference in San Francisco (April 2025).", "source": "https://hasura.io/events/ai-disrupt-promptql" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    },
+    {
+      "name": "Appsmith",
+      "website": "https://www.appsmith.com",
+      "emailDomain": "appsmith.com",
+      "oneLiner": "Open-source low-code platform for building internal tools; its founding team now also builds Kite, an AI marketer.",
+      "hq": "Bengaluru",
+      "globalHq": "San Francisco",
+      "founded": 2019,
+      "status": "private",
+      "stage": "Series B (2022)",
+      "headcount": "80+ (company team page, Dec 2026)",
+      "notes": "Still private and shipping monthly releases (Appsmith 2.0 in May 2026). In 2026 the founding team launched Kite (kite.ai), first as an AI website builder (Jan 2026) and then as an 'AI marketer' (Aug 2026); a Kite press release calls Abhishek Nayak co-founder and CEO of Kite. Appsmith's own 'Appsmith AI' feature was shut down (Sep 2026 release post). Laid off ~25% of staff (35 people) in Sep 2023. Last round: $41M Series B led by Insight Partners (Jun 2022), $51.5M total. Offices in San Francisco and Bengaluru. Kite's press contact uses @kite.ai, so founders may also use kite.ai addresses.",
+      "sources": [
+        { "url": "https://www.appsmith.com/about", "title": "About Us - Appsmith", "supports": "co-founders Abhishek, Arpit and Nikhil; sales@appsmith.com" },
+        { "url": "https://www.businesswire.com/news/home/20220622005219/en/Appsmith-Raises-%2441-Million-to-Scale-Open-Source-Platform-that-Speeds-Critical-Internal-App-Development", "title": "Appsmith Raises $41 Million (Business Wire, Jun 2022)", "supports": "Series B, $51.5M total, founded 2019, offices in San Francisco and Bengaluru" },
+        { "url": "https://www.accel.com/news/supporting-engineers-app-development-our-investment-in-appsmith", "title": "Our Investment in Appsmith - Accel", "supports": "three co-founders, 2019 founding, Gharpay background, Appsmith started while Nayak was an EIR at Accel" },
+        { "url": "https://www.appsmith.com/event/ai-agents-at-work-launch", "title": "AI Agents at Work | Appsmith", "supports": "Abhishek Nayak Co-founder & CEO; Nikhil Nandagopal Co-founder & CPO" },
+        { "url": "https://www.appsmith.com/team", "title": "Appsmith Team", "supports": "leadership incl. all three co-founders; 80+ employees" },
+        { "url": "https://www.prweb.com/releases/ai-website-builder-kite-handles-seo-bug-fixes-and-maintenance-for-freelancers-and-small-businesses-302733539.html", "title": "AI Website Builder Kite ... (PRWeb, Apr 2026)", "supports": "Kite is a new product from Appsmith; Nayak is co-founder and CEO of Kite; $52M raised" },
+        { "url": "https://kite.ai/newsroom", "title": "Newsroom | Kite", "supports": "Kite is now an AI marketer built by the founding team behind Appsmith" },
+        { "url": "https://www.appsmith.com/blog", "title": "Appsmith Blog", "supports": "monthly 2026 releases, Appsmith 2.0, Sep 2026 Appsmith AI shutdown post" },
+        { "url": "https://inc42.com/buzz/exclusive-insight-partners-backed-appsmith-lays-off-25-of-its-workforce/", "title": "Appsmith Lays Off 25% Of Its Workforce - Inc42 (Sep 2023)", "supports": "2023 layoffs; founders" }
+      ],
+      "founders": [
+        {
+          "name": "Abhishek Nayak",
+          "role": "Co-founder & CEO (also CEO of Kite)",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": null,
+          "education": [
+            { "school": "Birla Institute of Technology and Science, Pilani (BITS Pilani)", "degree": null, "field": "Biological Sciences", "endYear": 2010, "source": "https://www.livemint.com/Companies/XOwvF2JNZOJCyMoJndReBO/Gharpay-New-offline-payment-service-for-online-purchases.html" }
+          ],
+          "experience": [
+            { "company": "Gharpay", "role": "Co-founder & CEO", "source": "https://www.livemint.com/Companies/XOwvF2JNZOJCyMoJndReBO/Gharpay-New-offline-payment-service-for-online-purchases.html" },
+            { "company": "Accel", "role": "Entrepreneur in Residence", "source": "https://www.accel.com/news/supporting-engineers-app-development-our-investment-in-appsmith" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Skipped BITS Pilani campus placements and co-founded Gharpay, a cash-on-delivery payments service, a month after graduating; it was sold to Delhivery in 2013.", "source": "https://www.livemint.com/Companies/XOwvF2JNZOJCyMoJndReBO/Gharpay-New-offline-payment-service-for-online-purchases.html" },
+            { "text": "Built the mobile game Mob Show, which jumped from 5,000 to 120,000 daily players in a week; scrambling to build internal tools then helped inspire Appsmith.", "source": "https://www.appsmith.com/blog/10-5mn-funding-raised-how-we-got-here-and-where-we-want-to-go" },
+            { "text": "Is co-founder and CEO of Kite (kite.ai), a new product launched in 2026 by Appsmith's founding team.", "source": "https://www.prweb.com/releases/ai-website-builder-kite-handles-seo-bug-fixes-and-maintenance-for-freelancers-and-small-businesses-302733539.html" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Arpit Mohan",
+          "role": "Co-founder & CTO (also CTO of Kite)",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": "Bengaluru",
+          "education": [
+            { "school": "Birla Institute of Technology and Science, Pilani (BITS Pilani)", "degree": null, "field": "Electronics", "endYear": null, "source": "https://www.livemint.com/Companies/XOwvF2JNZOJCyMoJndReBO/Gharpay-New-offline-payment-service-for-online-purchases.html" }
+          ],
+          "experience": [
+            { "company": "Gharpay", "role": "Co-founder & CTO", "source": "https://www.livemint.com/Companies/XOwvF2JNZOJCyMoJndReBO/Gharpay-New-offline-payment-service-for-online-purchases.html" },
+            { "company": "Bicycle AI (YC W17)", "role": "Co-founder", "source": "https://www.ycombinator.com/companies/bicycle-ai" },
+            { "company": "Exotel", "role": null, "source": "https://medium.com/appsmith/is-it-worth-joining-an-early-stage-startup-edff89c4ef6c" },
+            { "company": "Cure.fit", "role": null, "source": "https://medium.com/appsmith/is-it-worth-joining-an-early-stage-startup-edff89c4ef6c" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "As Gharpay's CTO he built and maintained its many internal tools, the pain point Appsmith was created to solve.", "source": "https://www.appsmith.com/blog/10-5mn-funding-raised-how-we-got-here-and-where-we-want-to-go" },
+            { "text": "Says he built Appsmith because building internal apps for his own startup was frustratingly hard.", "source": "https://arpitmohan.com/" },
+            { "text": "Wrote an e-book, 'An engineer's guide to getting ahead at work'.", "source": "https://arpitmohan.com/" }
+          ],
+          "links": { "website": "https://arpitmohan.com", "x": null, "github": "https://github.com/mohanarpit" }
+        },
+        {
+          "name": "Nikhil Nandagopal",
+          "role": "Co-founder & CPO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [],
+          "experience": [
+            { "company": "Cure.fit (Eat.fit)", "role": "Head of Product, Eat.fit", "source": "https://www.appsmith.com/blog/10-5mn-funding-raised-how-we-got-here-and-where-we-want-to-go" },
+            { "company": "Flipkart", "role": "Software Engineer", "source": "https://www.flagsmith.com/podcast/appsmith" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "As head of product at Eat.fit he saw orders scale from 50 to 50,000 a day.", "source": "https://www.appsmith.com/blog/10-5mn-funding-raised-how-we-got-here-and-where-we-want-to-go" },
+            { "text": "First met the internal-tools problem at Flipkart, building a logistics app for delivery executives.", "source": "https://www.flagsmith.com/podcast/appsmith" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    },
+    {
+      "name": "ToolJet",
+      "website": "https://www.tooljet.com",
+      "emailDomain": "tooljet.com",
+      "oneLiner": "Open-source platform for building governed internal business apps via visual builder, React, AI or coding agents.",
+      "hq": "Bengaluru",
+      "globalHq": "San Francisco",
+      "founded": 2021,
+      "status": "private",
+      "stage": "Pre-Series A (2023); strategic investment from M12 GitHub Fund (Jul 2023)",
+      "headcount": null,
+      "notes": "Started in April 2021 as a solo project by Navaneeth Padanna Kalathil (also written Navaneeth PK); ToolJet's blog now titles Shubham Gupta 'Co-Founder & CTO', but he was not part of the 2021 founding. US-incorporated (ToolJet Solutions Inc, San Francisco) with its primary development centre in Bengaluru. Funding: ~$1.55M seed (2021, Nexus-led), $4.6M pre-Series A (Feb 2023, Nexus-led), undisclosed strategic investment from Microsoft's M12 and GitHub (Jul 2023). Relaunched in Sep 2026 so coding agents can build governed ToolJet apps via MCP. No education or prior-employer data for either founder was found outside LinkedIn, so none is recorded. hello@tooljet.com confirms the email domain.",
+      "sources": [
+        { "url": "https://www.tooljet.com/about", "title": "About ToolJet", "supports": "San Francisco office address, hello@tooljet.com" },
+        { "url": "https://entrackr.com/2022/01/tooljet-raises-1-5-mn-in-seed-round-led-by-nexus/", "title": "ToolJet raises $1.5 Mn in seed round led by Nexus - Entrackr", "supports": "founded April 2021 by Navaneeth PK; Bengaluru-based; seed" },
+        { "url": "https://techcrunch.com/2023/02/02/tooljet-an-open-source-low-code-app-builder-wants-to-help-companies-do-more-with-less/", "title": "ToolJet ... wants to help companies do more with less - TechCrunch (Feb 2023)", "supports": "$4.6M pre-Series A; US-incorporated with team based in India; founder & CEO" },
+        { "url": "https://www.businesswire.com/news/home/20230717533783/en/Microsofts-M12-Fund-and-GitHub-Invest-in-Open-source-Low-Code-Platform-ToolJet", "title": "Microsoft's M12 Fund and GitHub Invest in ToolJet (Business Wire, Jul 2023)", "supports": "M12 GitHub Fund investment" },
+        { "url": "https://english.mathrubhumi.com/news/money/mayalali-entrepreneur-s-tech-firm-tooljet-gets-investment-from-microsoft-github-3d59e520", "title": "ToolJet gets investment from Microsoft, GitHub - Mathrubhumi (Jul 2023)", "supports": "US-headquartered with primary development centre in Bengaluru" },
+        { "url": "https://blog.tooljet.com/complete-guide-to-mcp-server/", "title": "A Complete Guide to MCP Server - ToolJet Blog", "supports": "Shubham Gupta titled Co-Founder & CTO" },
+        { "url": "https://blog.tooljet.com/meet-the-new-tooljet-build-governed-internal-tools-from-your-own-coding-agents/", "title": "Meet the new ToolJet (Sep 2026)", "supports": "2026 relaunch for coding agents; Navaneeth still leading" }
+      ],
+      "founders": [
+        {
+          "name": "Navaneeth Padanna Kalathil",
+          "role": "Founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [],
+          "experience": [
+            { "company": "WanderWhale", "role": "Founder (side project, sold to Saeloun Inc. in 2021)", "source": "https://blog.tooljet.com/building-and-launching-tooljet/" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Sold his side project WanderWhale to Saeloun Inc. in March 2021, which gave him the runway to build ToolJet full-time.", "source": "https://blog.tooljet.com/building-and-launching-tooljet/" },
+            { "text": "ToolJet's GitHub repo passed 1,000 stars within 8 hours of its Hacker News launch in June 2021.", "source": "https://blog.tooljet.com/building-and-launching-tooljet/" },
+            { "text": "Closed a $1.55M seed within two weeks of launch while he was ToolJet's only full-time team member.", "source": "https://blog.tooljet.com/raising-vc-funding-for-open-source-project/" }
+          ],
+          "links": { "website": "https://nvnt.substack.com", "x": null, "github": null }
+        },
+        {
+          "name": "Shubham Gupta",
+          "role": "Co-founder & CTO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [],
+          "experience": [],
+          "hometown": null,
+          "facts": [
+            { "text": "Announced the ToolJet MCP Server, which lets AI assistants administer ToolJet instances, in April 2025.", "source": "https://blog.tooljet.com/introduction-to-tooljet-mcp-server/" },
+            { "text": "Launched ToolJet Workflows (beta) for business-process automation in August 2023.", "source": "https://blog.tooljet.com/launching-workflows-for-better-business-outcomes/" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    },
+    {
+      "name": "SigNoz",
+      "website": "https://signoz.io",
+      "emailDomain": "signoz.io",
+      "oneLiner": "Open-source, OpenTelemetry-native observability platform unifying logs, metrics and traces; a Datadog alternative.",
+      "hq": "Bengaluru",
+      "globalHq": "San Francisco",
+      "founded": 2021,
+      "status": "private",
+      "stage": "Seed (2023)",
+      "headcount": "38 (YC profile, Dec 2026)",
+      "notes": "Work on the project began in Oct 2020 and the company was founded in Jan 2021; Y Combinator W21. Last disclosed funding is a $6.5M seed (Sep 2023), comprising a $5.4M SignalFire-led round plus an earlier $1.1M round from YC and angels; no later round found. The founders work from Bengaluru while YC lists the company in San Francisco. The company's about page lists founder addresses on signoz.io.",
+      "sources": [
+        { "url": "https://www.ycombinator.com/companies/signoz", "title": "SigNoz | Y Combinator", "supports": "YC W21, active, founders' bios (IIT Madras, ex-Microsoft; IIT Delhi, ex-Citi), San Francisco location, team size 38" },
+        { "url": "https://signoz.io/about-us/", "title": "About us | SigNoz", "supports": "founder titles and bios, X links, signoz.io email domain" },
+        { "url": "https://signoz.io/blog/genesis-of-signoz/", "title": "Building a one-stop Open Source Observability Platform | SigNoz", "supports": "company founded Jan 2021 (project Oct 2020), Pranay's background, Bangalore base" },
+        { "url": "https://techcrunch.com/2023/09/28/open-source-datadog-rival-signoz-lands-on-the-cloud-with-6-5m-investment/", "title": "Open source Datadog rival SigNoz lands on the cloud with $6.5M investment - TechCrunch", "supports": "seed funding, founder roles" },
+        { "url": "https://www.signalfire.com/blog/signoz-pioneers-open-source-observability-with-65m-led-by-signalfire", "title": "SigNoz pioneers open source observability with $6.5M led by SignalFire", "supports": "investor announcement; Pranay from Microsoft, Ankit a serial founder" }
+      ],
+      "founders": [
+        {
+          "name": "Pranay Prateek",
+          "role": "Co-founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": "Bengaluru",
+          "education": [
+            { "school": "Indian Institute of Technology Madras (IIT Madras)", "degree": null, "field": null, "endYear": null, "source": "https://www.ycombinator.com/companies/signoz" }
+          ],
+          "experience": [
+            { "company": "Microsoft", "role": "Product Manager (Dynamics CRM)", "source": "https://signoz.io/blog/genesis-of-signoz/" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Started as a software engineer in machine learning and image processing before becoming a Microsoft PM on Dynamics CRM.", "source": "https://signoz.io/blog/genesis-of-signoz/" },
+            { "text": "The SigNoz idea came from 'war room' firefighting without observability tools while he led product at a Bangalore startup.", "source": "https://signoz.io/blog/genesis-of-signoz/" },
+            { "text": "Spent a lot of time in college reading philosophy before getting into technology.", "source": "https://signoz.io/about-us/" }
+          ],
+          "links": { "website": null, "x": "https://twitter.com/pranay01", "github": null }
+        },
+        {
+          "name": "Ankit Nayan",
+          "role": "Co-founder & CTO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Delhi (IIT Delhi)", "degree": null, "field": null, "endYear": null, "source": "https://www.ycombinator.com/companies/signoz" }
+          ],
+          "experience": [
+            { "company": "Citi", "role": null, "source": "https://www.ycombinator.com/companies/signoz" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Once dreamed of playing badminton professionally; now most interested in microservices and distributed systems.", "source": "https://signoz.io/about-us/" },
+            { "text": "Described by lead investor SignalFire as a serial founder.", "source": "https://www.signalfire.com/blog/signoz-pioneers-open-source-observability-with-65m-led-by-signalfire" },
+            { "text": "Both co-founders are electrical engineers, hence the name SigNoz ('signal vs noise').", "source": "https://signoz.io/blog/genesis-of-signoz/" }
+          ],
+          "links": { "website": null, "x": "https://twitter.com/ankitnayan", "github": null }
+        }
+      ]
+    },
+    {
+      "name": "Plane",
+      "website": "https://plane.so",
+      "emailDomain": "plane.so",
+      "oneLiner": "Open-source project management and wiki platform where teams and AI agents plan and track work.",
+      "hq": "Hyderabad",
+      "globalHq": null,
+      "founded": 2022,
+      "status": "private",
+      "stage": "Seed (2023)",
+      "headcount": null,
+      "notes": "Founded Nov 2022; the company describes itself as headquartered in Delaware and India, with operations in Hyderabad. $4M seed funded solely by OSS Capital (announced Nov 2023, reported again in Indian press in Apr 2024); no later round found. Acquired US-based database collaboration tool Sort in May 2025. Crossed 50K GitHub stars in Jun 2026 and launched Plane Agents in Sep 2026. COO Vihar Kurama previously worked at Appsmith (also in this batch). No education data found for Vamsi Kurama outside LinkedIn. legal@ and support@plane.so in the privacy policy confirm the email domain.",
+      "sources": [
+        { "url": "https://plane.so/blog/plane-raises-4m-seed", "title": "Plane ... raises a $4M seed", "supports": "founded Nov 2022, founders, OSS Capital seed, HQ Delaware and India, origin as an internal tool" },
+        { "url": "https://techcrunch.com/2023/11/28/plane-takes-on-jira-with-open-source-project-management-tools-for-software-teams/", "title": "Plane takes on Jira ... - TechCrunch (Nov 2023)", "supports": "founder roles (CEO, COO), IT-consulting origin, seed" },
+        { "url": "https://kr-asia.com/deals-in-brief-billease-and-prep-secure-funding-malaysias-khazanah-nasional-initiate-myr-3-billion-fund-with-two-partners-thunes-to-acquire-tilia-and-more", "title": "Deals in brief - KrASIA (Apr 2024)", "supports": "Hyderabad-based; $4M seed from OSS Capital" },
+        { "url": "https://news.ventureintelligence.com/ma/open-source-project-mgmt-platform-plane-acquires-database-collaboration-tool-sort", "title": "Plane acquires database collaboration tool Sort - Venture Intelligence (May 2025)", "supports": "Sort acquisition; Hyderabad-based" },
+        { "url": "https://plane.so/about", "title": "About Plane", "supports": "timeline incl. 50K GitHub stars (Jun 2026) and Plane Agents (Sep 2026)" },
+        { "url": "https://plane.so/privacy-policy", "title": "Privacy Policy | Plane", "supports": "legal@plane.so and support@plane.so" },
+        { "url": "https://github.com/vihar", "title": "Vihar Kurama (vihar) - GitHub", "supports": "Vihar Kurama's GitHub, works at Plane (@makeplane), London location" }
+      ],
+      "founders": [
+        {
+          "name": "Vamsi Kurama",
+          "role": "Co-founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": null,
+          "education": [],
+          "experience": [],
+          "hometown": null,
+          "facts": [
+            { "text": "Plane began as an internal tool at his previous product-consulting startup before launching in late 2022.", "source": "https://plane.so/blog/plane-raises-4m-seed" },
+            { "text": "His background spans web/mobile systems, compilers, cloud orchestration, high-performance compute and ML; earlier he worked on machine perception with deep neural networks.", "source": "https://vamsikurama.com" },
+            { "text": "Argues open source's biggest advantage is privacy and security, since customers can self-host Plane on their own infrastructure.", "source": "https://techcrunch.com/2023/11/28/plane-takes-on-jira-with-open-source-project-management-tools-for-software-teams/" }
+          ],
+          "links": { "website": "https://vamsikurama.com", "x": "https://twitter.com/vamsi_kurama", "github": "https://github.com/vamsi" }
+        },
+        {
+          "name": "Vihar Kurama",
+          "role": "Co-founder & COO",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": "London, UK",
+          "education": [
+            { "school": "Chaitanya Bharathi Institute of Technology (CBIT)", "degree": null, "field": null, "endYear": null, "source": "https://builtin.com/authors/vihar-kurama" }
+          ],
+          "experience": [
+            { "company": "Appsmith", "role": "Engineer & Developer Advocate", "source": "https://builtin.com/authors/vihar-kurama" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Was a developer advocate at Appsmith, where he wrote tutorials on building internal tools with the platform.", "source": "https://www.appsmith.com/blog/learn-how-to-push-content-from-multiple-sources-to-discord-in-one-go" },
+            { "text": "Says Plane's most active, committed users run self-managed instances and actively shape the roadmap.", "source": "https://plane.so/blog/plane-raises-4m-seed" }
+          ],
+          "links": { "website": null, "x": null, "github": "https://github.com/vihar" }
+        }
+      ]
+    },
+    {
+      "name": "Atlan",
+      "website": "https://atlan.com",
+      "emailDomain": "atlan.com",
+      "oneLiner": "Metadata and data-governance platform positioning itself as the context layer that makes enterprise AI agents reliable.",
+      "hq": "New Delhi",
+      "globalHq": "Singapore",
+      "founded": 2019,
+      "status": "private",
+      "stage": "Series C (2024)",
+      "headcount": "~275 (May 2024)",
+      "notes": "Built on internal tools from SocialCops, the founders' New Delhi data-for-good company; Atlan Pte. Ltd. was founded in 2019 in Singapore (some press says 2020, when Atlan launched publicly). Now a largely remote company with a New Delhi office and US offices; press releases are datelined San Francisco. Last round: $105M Series C at a $750M valuation (May 2024; GIC and Meritech), >$206M raised in total; no newer round found. Both founders hold the title Co-founder & Co-CEO. security@atlan.com on the official disclosure page confirms the email domain.",
+      "sources": [
+        { "url": "https://atlan.com/", "title": "Atlan (homepage structured data)", "supports": "legal name Atlan Pte. Ltd., founded 2019 in Singapore, both founders Co-founder & Co-CEO" },
+        { "url": "https://atlan.com/about/", "title": "About | Atlan", "supports": "founders' note (co-founders and co-CEOs), company story, Series C" },
+        { "url": "https://techcrunch.com/2019/07/01/atlan-socialcops/", "title": "Atlan raises $2.5M ... - TechCrunch (Jul 2019)", "supports": "Singapore-headquartered, built from SocialCops learnings, pre-Series A" },
+        { "url": "https://techcrunch.com/2024/05/08/atlan-scores-105m-for-data-control-plane-just-as-llms-increase-importance-of-data/", "title": "Atlan scores $105M ... - TechCrunch (May 2024)", "supports": "Series C, $750M valuation, 275 employees, $206M total" },
+        { "url": "https://jobs.insightpartners.com/companies/atlan", "title": "Atlan | Insight Partners Job Board", "supports": "office locations incl. New Delhi, Singapore, San Francisco, New York" },
+        { "url": "https://builtindelhi.in/job/staff-product-manager-b2b-saas/7001223", "title": "Staff Product Manager - Atlan | Built In Delhi", "supports": "Atlan New Delhi office address; Atlan describes itself as fully remote" },
+        { "url": "https://atlan.com/responsible-disclosure-program/", "title": "Responsible Disclosure Program | Atlan", "supports": "security@atlan.com" },
+        { "url": "https://www.forbesindia.com/article/30-under-30/socialcops-helps-tackle-big-problems-with-big-data/39605/1", "title": "SocialCops helps tackle big problems with Big data - Forbes India (2015)", "supports": "founders' NTU education, internships, hometowns, SocialCops" }
+      ],
+      "founders": [
+        {
+          "name": "Prukalpa Sankar",
+          "role": "Co-founder & Co-CEO",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": null,
+          "education": [
+            { "school": "Nanyang Technological University (NTU), Singapore", "degree": "B.Eng", "field": null, "endYear": null, "source": "https://atlan.com/authors/prukalpa-sankar/" }
+          ],
+          "experience": [
+            { "company": "SocialCops", "role": "Co-founder", "source": "https://atlan.com/authors/prukalpa-sankar/" },
+            { "company": "Goldman Sachs", "role": "Intern", "source": "https://www.forbesindia.com/article/30-under-30/socialcops-helps-tackle-big-problems-with-big-data/39605/1" },
+            { "company": "ExxonMobil", "role": "Intern", "source": "https://www.forbesindia.com/article/30-under-30/socialcops-helps-tackle-big-problems-with-big-data/39605/1" }
+          ],
+          "hometown": { "place": "Hyderabad, Telangana", "source": "https://www.forbesindia.com/article/30-under-30/socialcops-helps-tackle-big-problems-with-big-data/39605/1" },
+          "facts": [
+            { "text": "Co-founded SocialCops, a data-for-good company that worked with the UN, the Gates Foundation and the Government of India.", "source": "https://atlan.com/authors/prukalpa-sankar/" },
+            { "text": "Forbes 30 Under 30, Fortune 40 Under 40 and TED speaker; runs the 'Context and Chaos' newsletter (formerly Metadata Weekly).", "source": "https://atlan.com/authors/prukalpa-sankar/" },
+            { "text": "Won the 'Woman Ahead' category at the ET Startup Awards 2025.", "source": "https://m.economictimes.com/tech/startups/atlan-ceo-prukalpa-sankar-warns-founders-against-frothy-vc-markets-amid-ai-hype/amp_articleshow/127284436.cms" }
+          ],
+          "links": { "website": "https://prukalpa.com/", "x": "https://x.com/prukalpa", "github": null }
+        },
+        {
+          "name": "Varun Banka",
+          "role": "Co-founder & Co-CEO",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": null,
+          "education": [
+            { "school": "Nanyang Technological University (NTU), Singapore", "degree": null, "field": "Engineering", "endYear": null, "source": "https://www.forbesindia.com/article/30-under-30/socialcops-helps-tackle-big-problems-with-big-data/39605/1" }
+          ],
+          "experience": [
+            { "company": "SocialCops", "role": "Co-founder", "source": "https://www.forbesindia.com/article/30-under-30/socialcops-helps-tackle-big-problems-with-big-data/39605/1" },
+            { "company": "Barclays Capital", "role": "Intern", "source": "https://www.forbesindia.com/article/30-under-30/socialcops-helps-tackle-big-problems-with-big-data/39605/1" },
+            { "company": "Microsoft", "role": "Intern", "source": "https://www.forbesindia.com/article/30-under-30/socialcops-helps-tackle-big-problems-with-big-data/39605/1" }
+          ],
+          "hometown": { "place": "Ranchi, Jharkhand", "source": "https://www.forbesindia.com/article/30-under-30/socialcops-helps-tackle-big-problems-with-big-data/39605/1" },
+          "facts": [
+            { "text": "A student campaign on SocialCops in his hometown Ranchi pushed the city to install 2,000+ street lights.", "source": "https://www.forbesindia.com/article/30-under-30/socialcops-helps-tackle-big-problems-with-big-data/39605/1" },
+            { "text": "Met Prukalpa Sankar on a bus in Singapore; they planned startup ideas together while at NTU.", "source": "https://www.forbesindia.com/article/30-under-30/socialcops-helps-tackle-big-problems-with-big-data/39605/1" },
+            { "text": "Champions 'active metadata', moving from passive data catalogs to active metadata platforms.", "source": "https://atlan.com/activate-data-mesh/" }
+          ],
+          "links": { "website": null, "x": "https://x.com/bankavarun", "github": null }
+        }
+      ]
+    },
+    {
+      "name": "Rocketlane",
+      "website": "https://www.rocketlane.com",
+      "emailDomain": "rocketlane.com",
+      "oneLiner": "Agentic professional services automation (PSA) platform for customer onboarding, project delivery, resourcing and profitability.",
+      "hq": "Chennai",
+      "globalHq": null,
+      "founded": 2020,
+      "status": "private",
+      "stage": "Series C (2026)",
+      "headcount": "~120 (mid-2024)",
+      "notes": "Founded April 2020 by the trio who built Konotor (acquired by Freshdesk/Freshworks in 2015 and relaunched as Freshchat). Chennai-headquartered with a US entity (Wilmington, Delaware address) and offices in Lehi (Utah), San Francisco, New York and London. Raised a $60M Series C led by Insight Partners in Mar 2026 ($105M total) after a $24M Series B in 2024. All three co-founders are still at the company. Deepak Bala also appears as Deepak Balasubramanyam in press. Education details for the founders appear only on LinkedIn, so none are recorded. care@rocketlane.com confirms the email domain.",
+      "sources": [
+        { "url": "https://www.rocketlane.com/press/rocketlane-raises-24m-in-series-b-to-create-a-post-sales-crm-for-professional-services-teams", "title": "Rocketlane raises $24M in Series B (Jun 2024)", "supports": "founded April 2020 by the three co-founders, Konotor/Freshchat background, Series B" },
+        { "url": "https://yourstory.com/2026/03/rocketlane-raises-60-million-led-by-insight-partners", "title": "Rocketlane raises $60M led by Insight Partners - YourStory (Mar 2026)", "supports": "Series C, Chennai HQ, $105M total, new offices" },
+        { "url": "https://www.enterprisetimes.co.uk/2024/07/01/a-conversation-with-rocketlane/", "title": "A conversation with Rocketlane - Enterprise Times (Jul 2024)", "supports": "founder roles (CEO, CPO, CTO), ~120 employees, Lehi and Chennai offices" },
+        { "url": "https://www.business-standard.com/article/companies/freshdesk-acquires-mobile-first-user-engagement-platform-konotor-115121601024_1.html", "title": "Freshdesk acquires ... Konotor - Business Standard (Dec 2015)", "supports": "Konotor founding team, QPrize 2014, acquisition" },
+        { "url": "https://www.moneycontrol.com/technology/rocketlane-raises-24-million-funding-led-by-8vc-matrix-partners-india-and-nexus-venture-partners-article-12755968.html", "title": "Rocketlane raises $24 million funding - Moneycontrol (Jun 2024)", "supports": "founders previously worked together at Freshworks" },
+        { "url": "https://www.rocketlane.com/about-us", "title": "Rocketlane | About", "supports": "Delaware address, care@rocketlane.com" }
+      ],
+      "founders": [
+        {
+          "name": "Srikrishnan Ganesan",
+          "role": "Co-founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": null,
+          "education": [],
+          "experience": [
+            { "company": "Konotor (Demach Software)", "role": "Co-founder", "source": "https://www.business-standard.com/article/companies/freshdesk-acquires-mobile-first-user-engagement-platform-konotor-115121601024_1.html" },
+            { "company": "Freshworks", "role": null, "source": "https://www.enterprisetimes.co.uk/2024/07/01/a-conversation-with-rocketlane/" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Co-founded Konotor, a mobile in-app messaging platform that won the Qualcomm QPrize India 2014 and was acquired by Freshdesk in 2015.", "source": "https://www.business-standard.com/article/companies/freshdesk-acquires-mobile-first-user-engagement-platform-konotor-115121601024_1.html" },
+            { "text": "Spent about 4.5 years building that business inside Freshworks while Freshworks scaled from about $18M to about $230M.", "source": "https://www.enterprisetimes.co.uk/2024/07/01/a-conversation-with-rocketlane/" },
+            { "text": "Rocketlane started Preflight, a community for implementation teams, nine months before launching its product.", "source": "https://www.enterprisetimes.co.uk/2024/07/01/a-conversation-with-rocketlane/" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Vignesh Girishankar",
+          "role": "Co-founder & CPO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [],
+          "experience": [
+            { "company": "Konotor (Demach Software)", "role": "Co-founder", "source": "https://www.business-standard.com/article/companies/freshdesk-acquires-mobile-first-user-engagement-platform-konotor-115121601024_1.html" },
+            { "company": "Freshworks", "role": null, "source": "https://www.moneycontrol.com/technology/rocketlane-raises-24-million-funding-led-by-8vc-matrix-partners-india-and-nexus-venture-partners-article-12755968.html" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Co-founded Konotor, the Qualcomm QPrize India 2014 winner acquired by Freshdesk in 2015.", "source": "https://www.business-standard.com/article/companies/freshdesk-acquires-mobile-first-user-engagement-platform-konotor-115121601024_1.html" },
+            { "text": "Rocketlane grew out of the founders' own struggles onboarding customers onto Freshchat.", "source": "https://techcrunch.com/2024/06/25/rocketlane-snags-24m-to-bring-ai-led-experiences-for-professional-services-teams/" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Deepak Bala",
+          "role": "Co-founder & CTO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [],
+          "experience": [
+            { "company": "Konotor (Demach Software)", "role": "Co-founder", "source": "https://www.business-standard.com/article/companies/freshdesk-acquires-mobile-first-user-engagement-platform-konotor-115121601024_1.html" },
+            { "company": "Freshworks", "role": null, "source": "https://www.moneycontrol.com/technology/rocketlane-raises-24-million-funding-led-by-8vc-matrix-partners-india-and-nexus-venture-partners-article-12755968.html" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Helped build Konotor, which Freshworks acquired in 2015 and relaunched as its Freshchat messaging product.", "source": "https://www.enterprisetimes.co.uk/2024/07/01/a-conversation-with-rocketlane/" },
+            { "text": "Konotor's founding team, including Deepak, had previously built products at companies such as Verizon, eBay and Zynga.", "source": "https://www.business-standard.com/article/companies/freshdesk-acquires-mobile-first-user-engagement-platform-konotor-115121601024_1.html" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    },
+    {
+      "name": "Hevo Data",
+      "website": "https://hevodata.com",
+      "emailDomain": "hevodata.com",
+      "oneLiner": "No-code data pipeline platform that moves data from SaaS apps and databases into cloud warehouses.",
+      "hq": "Bengaluru",
+      "globalHq": "San Francisco",
+      "founded": 2016,
+      "status": "private",
+      "stage": "Series B (2021)",
+      "headcount": null,
+      "notes": "Founded in 2016 (some databases say 2017) by SpoonJoy co-founders after a year at Grofers. HQ in San Francisco (Hevo Data, Inc.) and Bengaluru, with hiring in Pune too. Last round: $30M Series B led by Sequoia Capital India, now Peak XV (Dec 2021), $43M total; no newer round found. Founder exit: co-founder and former CTO Sourabh Agarwal is no longer listed among Hevo's leaders (Dec 2026), and current privacy policies no longer name him as Data Protection Officer, which the Jan 2024 version did. An older Hevo blog author bio still calls him CTO. The exit is reported for Feb 2025, but no allowed source confirms the date. privacy@hevodata.com confirms the email domain.",
+      "sources": [
+        { "url": "https://techcrunch.com/2021/12/17/no-code-data-pipeline-platform-hevo-raises-30-million-led-by-sequoia-capital-india/", "title": "Hevo raises $30 million led by Sequoia Capital India - TechCrunch (Dec 2021)", "supports": "Series B, $43M total, SF and Bangalore HQ, Jethani CEO, SpoonJoy/Grofers story" },
+        { "url": "https://inc42.com/buzz/hevo-data-integration-idg-ventures/", "title": "Hevo Data Secures Funding From IDG Ventures - Inc42 (Nov 2017)", "supports": "founded 2016 by Sourabh Agarwal and Manish Jethani; SpoonJoy sold to Grofers in 2015" },
+        { "url": "https://techcrunch.com/2017/11/03/hevo-data-gets-1m-in-seed-funding-to-streamline-data-integration/", "title": "Hevo Data gets $1M in seed funding - TechCrunch (Nov 2017)", "supports": "founders spent a year at Grofers before founding Hevo" },
+        { "url": "https://hevodata.com/team/", "title": "Team | Hevo", "supports": "current leaders: Manish Jethani (CEO & Founder), an SVP and a VP Engineering; Sourabh Agarwal not listed" },
+        { "url": "https://hevodata.com/privacy/", "title": "Privacy Policy (Website Visitors) | Hevo (Feb 2026)", "supports": "privacy@hevodata.com, Hevo Data, Inc. San Francisco address" },
+        { "url": "https://hevodata.com/legal-resources/privacy/customers/2024-01-03/", "title": "Privacy Policy (Customers), Jan 2024 version | Hevo", "supports": "Sourabh Agarwal named as Data Protection Officer in Jan 2024" },
+        { "url": "https://hevodata.com/careers/", "title": "Careers | Hevo", "supports": "job locations San Francisco, Bengaluru, Pune" }
+      ],
+      "founders": [
+        {
+          "name": "Manish Jethani",
+          "role": "Co-founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Roorkee (IIT Roorkee)", "degree": null, "field": null, "endYear": null, "source": "https://www.techcircle.in/2019/10/10/hevo-data-raises-4-mn-in-seed-round-from-sequoia-surge-chiratae-ventures/" }
+          ],
+          "experience": [
+            { "company": "SpoonJoy", "role": "Co-founder", "source": "https://inc42.com/buzz/hevo-data-integration-idg-ventures/" },
+            { "company": "Grofers (now Blinkit)", "role": null, "source": "https://techcrunch.com/2017/11/03/hevo-data-gets-1m-in-seed-funding-to-streamline-data-integration/" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Co-founded meal-delivery startup SpoonJoy, acquired by Grofers in 2015, and spent a year at Grofers before starting Hevo.", "source": "https://techcrunch.com/2017/11/03/hevo-data-gets-1m-in-seed-funding-to-streamline-data-integration/" },
+            { "text": "Says the data-integration pain he hit at SpoonJoy and again at the larger Grofers inspired Hevo.", "source": "https://techcrunch.com/2021/12/17/no-code-data-pipeline-platform-hevo-raises-30-million-led-by-sequoia-capital-india/" },
+            { "text": "Hevo was part of the second cohort of Sequoia India's Surge accelerator in 2019.", "source": "https://www.techcircle.in/2019/10/10/hevo-data-raises-4-mn-in-seed-round-from-sequoia-surge-chiratae-ventures/" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Sourabh Agarwal",
+          "role": "Co-founder (former CTO)",
+          "currentlyAtCompany": false,
+          "technical": true,
+          "location": null,
+          "education": [],
+          "experience": [
+            { "company": "SpoonJoy", "role": "Co-founder", "source": "https://inc42.com/buzz/hevo-data-integration-idg-ventures/" },
+            { "company": "Grofers (now Blinkit)", "role": null, "source": "https://techcrunch.com/2017/11/03/hevo-data-gets-1m-in-seed-funding-to-streamline-data-integration/" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Co-founded SpoonJoy, a mass-market cloud-kitchen platform for daily meals that Grofers acquired.", "source": "https://hevodata.com/learn/author/sourabh/" },
+            { "text": "Brings more than a decade of experience in scalable real-time analytics, per his Hevo bio.", "source": "https://hevodata.com/learn/author/sourabh/" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    }
+  ]
+}

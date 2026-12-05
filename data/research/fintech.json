@@ -1,0 +1,632 @@
+{
+  "batch": "fintech",
+  "researchedAt": "2026-12-06",
+  "companies": [
+    {
+      "name": "Razorpay",
+      "website": "https://razorpay.com",
+      "emailDomain": "razorpay.com",
+      "oneLiner": "Payments and business-banking platform letting Indian businesses accept, process and disburse money, plus payroll and lending.",
+      "hq": "Bengaluru",
+      "globalHq": null,
+      "founded": 2014,
+      "status": "private",
+      "stage": "Series F (2021); updated DRHP for IPO filed Dec 2026",
+      "headcount": "~2,832 full-time, group (Sep 2026)",
+      "notes": "Still private as of 6 Dec 2026: SEBI issued observations on 3 Nov 2026 and Razorpay Software Ltd filed its UDRHP-I (dated 2 Dec 2026) proposing a Rs 2,700 Cr fresh issue plus OFS with BSE/NSE listing; dates and price band not announced. Legal entity incorporated May 2013; former US parent Razorpay Inc. was amalgamated into the Indian company in 2025. Co-founder Shashank Kumar's personal site lists a razorpay.com address, confirming the email domain.",
+      "sources": [
+        { "url": "https://razorpay.com/ai-instructions/", "title": "AI Instructions - Razorpay (official, updated Oct 2026)", "supports": "founding year, HQ, founders and titles, private status" },
+        { "url": "https://www.ycombinator.com/companies/razorpay", "title": "Razorpay | Y Combinator", "supports": "founders, YC W15, founding story, Series A-F funding" },
+        { "url": "https://razorpay.com/investor-relations/documents/Razorpay_UDRHP_I.pdf", "title": "Razorpay Software Ltd UDRHP-I (2 Dec 2026)", "supports": "not yet listed, headcount 2,832 at 30 Sep 2026, 2013 incorporation, 2025 amalgamation, promoters" },
+        { "url": "https://www.business-standard.com/markets/ipo/razorpay-ipo-updated-draft-papers-rs-2700-crore-fresh-issue-ofs-126120300223_1.html", "title": "Razorpay IPO to include Rs 2,700 crore fresh issue - Business Standard (Dec 2026)", "supports": "IPO status" },
+        { "url": "https://shashankkr.com/", "title": "About - Shashank Kumar (personal site)", "supports": "founder uses razorpay.com email domain" }
+      ],
+      "founders": [
+        {
+          "name": "Harshil Mathur",
+          "role": "Co-founder & CEO (also Chairperson)",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Roorkee (IIT Roorkee)", "degree": "B.Tech", "field": "Mechanical Engineering", "endYear": 2013, "source": "https://www.newsbytesapp.com/news/india/list-of-five-notable-alumni-of-iit-roorkee/story" }
+          ],
+          "experience": [
+            { "company": "Schlumberger (SLB)", "role": null, "source": "https://d6xcmfyh68wv8.cloudfront.net/newsroom-content/uploads/2023/06/Harshil-Mathur_CEO-Co-Founder-Razorpay.pdf" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Met Shashank Kumar at IIT Roorkee, where the two helped found SDSLabs, the campus software-development group; code from those days still underpins Razorpay.", "source": "https://www.ycombinator.com/companies/razorpay" },
+            { "text": "A mechanical engineer by degree who has coded since school days and wrote some of the code Razorpay runs on; also a karate black belt.", "source": "https://d6xcmfyh68wv8.cloudfront.net/newsroom-content/uploads/2023/06/Harshil-Mathur_CEO-Co-Founder-Razorpay.pdf" },
+            { "text": "Spent the full three months of YC W15 in Mountain View rather than shuttling to India; Razorpay became YC's first Indian unicorn.", "source": "https://www.ycombinator.com/companies/razorpay" }
+          ],
+          "links": { "website": null, "x": "https://x.com/harshilmathur", "github": null }
+        },
+        {
+          "name": "Shashank Kumar",
+          "role": "Co-founder & Managing Director",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Roorkee (IIT Roorkee)", "degree": "B.Tech", "field": "Computer Science", "endYear": 2012, "source": "https://www.newsbytesapp.com/news/india/list-of-five-notable-alumni-of-iit-roorkee/story" }
+          ],
+          "experience": [
+            { "company": "Microsoft (US)", "role": "Software Developer", "source": "https://d6xcmfyh68wv8.cloudfront.net/newsroom-content/uploads/2025/03/Shashank-Kumar_MD-Co-Founder-Razorpay.docx.pdf" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Was Razorpay's CTO until June 2022, when ex-AWS executive Murali Brahmadesam took over and he became Co-founder & MD.", "source": "https://razorpay.com/newsroom/razorpay-strengthens-its-leadership-team-appoints-ex-aws-executive-murali-b-as-new-cto-ex-cto-co-founder-shashank-kumar-takes-on-a-new-role-as-co-founder-managing-director/" },
+            { "text": "Leads Razorpay Rize (aiming to incubate 100k businesses) and runs Mars Shot, which seeds new-age tech startups.", "source": "https://shashankkr.com/" },
+            { "text": "Received IIT Roorkee's Distinguished Young Alumnus Award in 2019 alongside Harshil Mathur.", "source": "https://razorpay.com/blog/2019-year-in-review/" }
+          ],
+          "links": { "website": "https://shashankkr.com", "x": "https://x.com/shashank_kr", "github": null }
+        }
+      ]
+    },
+    {
+      "name": "Zerodha",
+      "website": "https://zerodha.com",
+      "emailDomain": "zerodha.com",
+      "oneLiner": "Discount stockbroker offering flat-fee online trading and investing in stocks, derivatives, commodities and mutual funds.",
+      "hq": "Bengaluru",
+      "globalHq": null,
+      "founded": 2010,
+      "status": "private",
+      "stage": null,
+      "headcount": "<1,100 (Sep 2026)",
+      "notes": "Bootstrapped and family-owned; has never raised external capital. Began operations 15 Aug 2010. FY26 net profit Rs 4,283 Cr (BusinessLine). CTO Kailash Nadh is a key leader but not a co-founder. Email domain assumed from website (zerodha.com contact page rate-limited during research).",
+      "sources": [
+        { "url": "https://zerodha.com/about/", "title": "Our company, history, and the people behind it - Zerodha", "supports": "founders and roles, operations start 15 Aug 2010" },
+        { "url": "https://en.wikipedia.org/wiki/Zerodha", "title": "Zerodha - Wikipedia", "supports": "private status, Bengaluru HQ, founded Aug 2010, Kamath family ownership" },
+        { "url": "https://nithinkamath.me/blog/inside-the-making-of-zerodha/", "title": "Inside the making of Zerodha - Nithin Kamath (Jul 2026)", "supports": "never raised external capital, ~1,000-person team" },
+        { "url": "https://hr.economictimes.indiatimes.com/news/workplace-4-0/zerodha-has-no-sales-team-as-it-builds-around-leaner-workforce/134565414", "title": "Zerodha has no sales team as it builds around leaner workforce - ETHRWorld (Sep 2026)", "supports": "headcount under 1,100" },
+        { "url": "https://www.thehindubusinessline.com/markets/stock-markets/zerodha-profit-rises-to-4283-crore-in-fy26-despite-flat-revenue/article71395099.ece", "title": "Zerodha profit rises to Rs 4,283 crore in FY26 - BusinessLine", "supports": "current operating status" },
+        { "url": "https://support.zerodha.com/category/your-zerodha-account/your-profile/general-profile-questions/articles/official-social-media-handles-zerodha", "title": "Official social media handles of Zerodha", "supports": "founders' X handles" }
+      ],
+      "founders": [
+        {
+          "name": "Nithin Kamath",
+          "role": "Founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": "Bengaluru",
+          "education": [
+            { "school": "Bangalore Institute of Technology (BIT)", "degree": null, "field": "Electronics and Telecommunications Engineering", "endYear": null, "source": "https://timesofindia.indiatimes.com/etimes/trending/nithin-kamaths-impressive-educational-qualification-know-the-zerodha-ceos-alma-mater/articleshow/119453998.cms" }
+          ],
+          "experience": [
+            { "company": "Reliance Money", "role": "Franchisee (advisory/brokerage business)", "source": "https://nithinkamath.me/" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Traded stocks through his engineering years, graduating from BIT in 2001; after the dot-com bust wiped out his gains he took a call-centre job.", "source": "https://zerodha.com/z-connect/general/29-th-oct-2012-the-economic-times" },
+            { "text": "Worked about four years in a call centre while trading on the side, then became a Reliance Money franchisee before starting Zerodha in 2010.", "source": "https://nithinkamath.me/" },
+            { "text": "Member of SEBI's Secondary Market Advisory Committee and Market Data Advisory Committee; also runs the Rainmatter fintech fund and incubator.", "source": "https://zerodha.com/about/" }
+          ],
+          "links": { "website": "https://nithinkamath.me", "x": "https://x.com/Nithin0dha", "github": null }
+        },
+        {
+          "name": "Nikhil Kamath",
+          "role": "Co-founder & CFO",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": "Bengaluru",
+          "education": [],
+          "experience": [
+            { "company": "Reliance Money franchise (with Nithin Kamath)", "role": "Trader", "source": "https://nithinkamath.me/" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Dropped out of school after class 10; his first full-time job was at a call centre, while trading equities on the side.", "source": "https://www.aljazeera.com/economy/2023/5/30/from-dropout-to-fintech-disruptor-zerodhas-nikhil-kamath" },
+            { "text": "Co-founded True Beacon (2020) and Gruhas (2021), and hosts the 'WTF is' podcast launched in March 2024.", "source": "https://en.wikipedia.org/wiki/Nikhil_Kamath" },
+            { "text": "Signed the Giving Pledge in 2023.", "source": "https://www.forbes.com/profile/nithin-and-nikhil-kamath/" }
+          ],
+          "links": { "website": null, "x": "https://x.com/nikhilkamathcio", "github": null }
+        }
+      ]
+    },
+    {
+      "name": "CRED",
+      "website": "https://cred.club",
+      "emailDomain": "cred.club",
+      "oneLiner": "Members-only app for creditworthy Indians: rewards for paying credit card bills, plus payments, lending and insurance.",
+      "hq": "Bengaluru",
+      "globalHq": null,
+      "founded": 2018,
+      "status": "private",
+      "stage": "Series H (Jun 2026)",
+      "headcount": null,
+      "notes": "STATUS CHANGE: solo founder Kunal Shah stepped down as CEO on 22 Jun 2026 to lead WhatsApp globally at Meta, and also resigned from CRED's board and promoter status (keeps ~20% stake). Miten Sampat (strategy and finance head since 2020) is interim CEO. Meta led a Rs 8,550 Cr (~$900M) Series H at ~$4.5B post-money; company says it is working toward an eventual IPO. Holding company: Dreamplug Technologies Pvt Ltd. A cred.club email to the founder is unlikely to reach him.",
+      "sources": [
+        { "url": "https://crednewsroom.ghost.io/cred-to-raise-8-550-crore-us-900m-from-meta/", "title": "CRED to raise Rs 8,550 crore (~US$900M) from Meta - CRED newsroom (22 Jun 2026)", "supports": "Series H, founding year, founder transition, interim CEO" },
+        { "url": "https://www.channelnewsasia.com/business/meta-invest-900-million-in-indias-cred-taps-founder-lead-whatsapp-6200996", "title": "Meta to invest $900 million in India's CRED, taps founder to lead WhatsApp - CNA/Reuters", "supports": "Bengaluru HQ, founded 2018, valuation" },
+        { "url": "https://www.livemint.com/companies/people/kunal-shah-promoter-board-member-cred-whatsapp-meta-platforms-shareholding-11784023818673.html", "title": "Kunal Shah steps down as promoter, board member of Cred - Mint (Jul 2026)", "supports": "founder exit from board, holding entity" },
+        { "url": "https://m.economictimes.com/tech/funding/cred-to-raise-900-million-in-new-funding-led-by-meta-founder-kunal-shah-to-step-down/amp_articleshow/131910855.cms", "title": "Kunal Shah named WhatsApp global CEO as Meta takes $900 million stake in Cred - ET", "supports": "founder's new role" },
+        { "url": "https://cred.club/privacy", "title": "CRED privacy page", "supports": "cred.club email domain" }
+      ],
+      "founders": [
+        {
+          "name": "Kunal Shah",
+          "role": "Founder (former CEO); now Head of WhatsApp at Meta",
+          "currentlyAtCompany": false,
+          "technical": false,
+          "location": null,
+          "education": [
+            { "school": "Wilson College, Mumbai", "degree": "B.A.", "field": "Philosophy", "endYear": 2000, "source": "https://www.timesnownews.com/education/kunal-shah-studied-philosophy-dropped-out-of-mba-now-leads-whatsapp-globally-article-154726076" },
+            { "school": "Narsee Monjee Institute of Management Studies (NMIMS), Mumbai", "degree": "MBA (part-time, did not complete)", "field": null, "endYear": null, "source": "https://www.timesnownews.com/education/kunal-shah-studied-philosophy-dropped-out-of-mba-now-leads-whatsapp-globally-article-154726076" }
+          ],
+          "experience": [
+            { "company": "PaisaBack", "role": "Founder", "source": "https://en.wikipedia.org/wiki/Kunal_Shah" },
+            { "company": "FreeCharge", "role": "Co-founder, CEO & Chairman", "source": "https://www.hindustantimes.com/trending/who-is-kunal-shah-cred-founder-appointed-as-whatsapps-new-global-head-101782140620108.html" },
+            { "company": "Y Combinator", "role": "Part-time Partner", "source": "https://www.hindustantimes.com/trending/who-is-kunal-shah-cred-founder-appointed-as-whatsapps-new-global-head-101782140620108.html" },
+            { "company": "Sequoia Capital", "role": "Advisor", "source": "https://www.hindustantimes.com/trending/who-is-kunal-shah-cred-founder-appointed-as-whatsapps-new-global-head-101782140620108.html" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Co-founded FreeCharge with Sandeep Tandon in 2010; Snapdeal acquired it in 2015 in one of India's largest startup deals of the time.", "source": "https://indianexpress.com/article/india/who-is-kunal-shah-cred-founder-whatsapp-global-chief-10752348/" },
+            { "text": "Started CRED in April 2018 with about $1M of his own capital.", "source": "https://www.hindustantimes.com/trending/who-is-kunal-shah-cred-founder-appointed-as-whatsapps-new-global-head-101782140620108.html" },
+            { "text": "Joined Meta in June 2026 to run WhatsApp globally, succeeding Will Cathcart, as part of Meta's $900M investment in CRED.", "source": "https://m.economictimes.com/tech/funding/cred-to-raise-900-million-in-new-funding-led-by-meta-founder-kunal-shah-to-step-down/amp_articleshow/131910855.cms" }
+          ],
+          "links": { "website": null, "x": "https://x.com/kunalb11", "github": null }
+        }
+      ]
+    },
+    {
+      "name": "Cashfree Payments",
+      "website": "https://www.cashfree.com",
+      "emailDomain": "cashfree.com",
+      "oneLiner": "Payment gateway and payouts platform for businesses, with cross-border payments and identity-verification APIs.",
+      "hq": "Bengaluru",
+      "globalHq": null,
+      "founded": 2015,
+      "status": "private",
+      "stage": "Series C (Feb 2025)",
+      "headcount": null,
+      "notes": "Last raised $53M Series C led by Krafton (Feb 2025, ~$700M valuation). In talks for an $80-100M+ round (Mint, Oct 2026) that the CEO calls effectively a pre-IPO round, with an IPO targeted in about three years. Turned monthly EBITDA-positive in March 2026 per co-founder. YC S17; incubated by PayPal. Legal entity Cashfree Payments India Pvt Ltd.",
+      "sources": [
+        { "url": "https://www.cashfree.com/about-us/", "title": "About Cashfree Payments", "supports": "founding year, leadership titles" },
+        { "url": "https://www.ycombinator.com/companies/cashfree-payments", "title": "Cashfree Payments | Y Combinator", "supports": "YC S17, Bengaluru, founders" },
+        { "url": "https://www.livemint.com/companies/start-ups/cashfree-in-talks-to-raise-80-100-million-11791298397253.html", "title": "Cashfree in talks to raise $80-100 million - Mint (Oct 2026)", "supports": "Series C details, current fundraising, private status" },
+        { "url": "https://www.business-standard.com/companies/news/cashfree-payments-plans-over-100-million-funding-round-in-fy27-126052501556_1.html", "title": "Cashfree Payments plans over $100 million funding round in FY27 - Business Standard", "supports": "pre-IPO plans, Bengaluru HQ" },
+        { "url": "https://www.cashfree.com/privacypolicy/", "title": "Cashfree privacy policy", "supports": "cashfree.com email domain" }
+      ],
+      "founders": [
+        {
+          "name": "Akash Sinha",
+          "role": "Co-founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [
+            { "school": "International Institute of Information Technology Hyderabad (IIIT Hyderabad)", "degree": null, "field": "Computer Science and Engineering", "endYear": null, "source": "https://www.edgardunn.com/articles/edc-podcast-ep16-akash-sinha-co-founder-and-ceo-cashfree-payments-building-one-of-indias-most-successful-fintechs" }
+          ],
+          "experience": [
+            { "company": "Amazon", "role": "Software Engineer", "source": "https://www.edgardunn.com/articles/edc-podcast-ep16-akash-sinha-co-founder-and-ceo-cashfree-payments-building-one-of-indias-most-successful-fintechs" },
+            { "company": "BankBazaar", "role": "Software Engineer", "source": "https://www.edgardunn.com/articles/edc-podcast-ep16-akash-sinha-co-founder-and-ceo-cashfree-payments-building-one-of-indias-most-successful-fintechs" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Selected for Google Summer of Code while at IIIT Hyderabad, and started his first company while still in college.", "source": "https://www.edgardunn.com/articles/edc-podcast-ep16-akash-sinha-co-founder-and-ceo-cashfree-payments-building-one-of-indias-most-successful-fintechs" },
+            { "text": "Quit Amazon in 2015 to start Cashfree with Reeju Datta; named to Forbes India 30 Under 30 (2021).", "source": "https://www.forbesindia.com/article/30-under-30-2021/akash-sinha-banking-on-the-digital-wave/66383/1" },
+            { "text": "Told Business Standard (May 2026) the planned $100M+ raise is 'one last round' before preparing to go public within three years.", "source": "https://www.business-standard.com/companies/news/cashfree-payments-plans-over-100-million-funding-round-in-fy27-126052501556_1.html" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Reeju Datta",
+          "role": "Co-founder",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Kharagpur (IIT Kharagpur)", "degree": null, "field": null, "endYear": null, "source": "https://www.techcircle.in/2018/11/29/cashfree-wants-to-catch-the-eye-by-being-more-than-a-payment-gateway" }
+          ],
+          "experience": [
+            { "company": "FabFurnish", "role": "Marketing", "source": "https://www.techcircle.in/2018/11/29/cashfree-wants-to-catch-the-eye-by-being-more-than-a-payment-gateway" },
+            { "company": "ZS Associates", "role": "Business analysis (consulting)", "source": "https://column.iresearch.cn/b/202004/885872.shtml" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Met Akash Sinha through a mutual friend in Bengaluru in early 2015 while working as a marketing executive at FabFurnish.", "source": "https://www.techcircle.in/2018/11/29/cashfree-wants-to-catch-the-eye-by-being-more-than-a-payment-gateway" },
+            { "text": "Told CNBC-TV18 (May 2026) Cashfree turned EBITDA-positive monthly in March 2026 and its cross-border business grew ~7x, driven by AI companies accepting UPI.", "source": "https://www.cnbctv18.com/videos/business/startup/ai-payments-startup-cashfree-ebitda-profitability-fundraise-ipo-plans-outlook-19913912.htm" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    },
+    {
+      "name": "Juspay",
+      "website": "https://juspay.in",
+      "emailDomain": "juspay.in",
+      "oneLiner": "Payment orchestration and processing infrastructure for large merchants and banks, including checkout SDKs and UPI stacks.",
+      "hq": "Bengaluru",
+      "globalHq": null,
+      "founded": 2012,
+      "status": "private",
+      "stage": "Series D follow-on (Jan 2026)",
+      "headcount": null,
+      "notes": "Global site is juspay.io, but its privacy policy lists @juspay.in addresses, so juspay.in is the corporate email domain. Became a unicorn in Jan 2026 ($50M from WestBridge at $1.2B). Co-founder Sheetal Lalwani said (Nov 2025) no IPO until ~$1B revenue. Founded by Vimal Kumar and Ramanathan RV in 2012; Sheetal Lalwani joined as co-founder in 2014; Ramanathan RV has since left and co-founded Hyperface.",
+      "sources": [
+        { "url": "https://juspay.io/newsroom/juspay-secures-usd50-million-investment-from-westbridge-capital", "title": "Juspay Secures $50 million Investment from WestBridge Capital (Jan 2026)", "supports": "stage, valuation, Bengaluru" },
+        { "url": "https://www.techcircle.in/2016/02/25/juspay-raises-5-8m-from-accel-bookmyshow-founders/", "title": "Juspay raises $5.8M from Accel, BookMyShow founders - TechCircle", "supports": "founded 2012, founding team" },
+        { "url": "https://www.business-standard.com/markets/ipo/companies-juspay-billion-dollar-revenue-ipo-plan-125111201497_1.html", "title": "Juspay aims for $1 bn revenue before exploring IPO - Business Standard", "supports": "private status, IPO stance" },
+        { "url": "https://juspay.io/privacy-policy", "title": "Juspay privacy policy", "supports": "juspay.in email domain" },
+        { "url": "https://vef.vc/wp-content/uploads/VEF-Juspay.pdf", "title": "VEF Annual Report 2020/21 - interview with Vimal Kumar and Sheetal Lalwani", "supports": "founder backgrounds" }
+      ],
+      "founders": [
+        {
+          "name": "Vimal Kumar",
+          "role": "Founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [
+            { "school": "College of Engineering, Guindy (CEG), Chennai", "degree": null, "field": "Computer Science", "endYear": null, "source": "https://vef.vc/wp-content/uploads/FT-Partners-Juspay-Interview.pdf" }
+          ],
+          "experience": [
+            { "company": "Trilogy", "role": null, "source": "https://vef.vc/wp-content/uploads/FT-Partners-Juspay-Interview.pdf" },
+            { "company": "Amazon Web Services", "role": "Engineer (Flexible Payments Service)", "source": "https://vef.vc/wp-content/uploads/FT-Partners-Juspay-Interview.pdf" },
+            { "company": "BankBazaar", "role": "CIO", "source": "https://vef.vc/wp-content/uploads/VEF-Juspay.pdf" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "An early AWS engineer who helped develop and scale Amazon's Flexible Payments Service.", "source": "https://vef.vc/wp-content/uploads/FT-Partners-Juspay-Interview.pdf" },
+            { "text": "Led BankBazaar's tech team as CIO before starting Juspay to fix the friction of India's mandatory card 2FA (Juspay Safe 1-click 2FA).", "source": "https://vef.vc/wp-content/uploads/VEF-Juspay.pdf" },
+            { "text": "Juspay designed and built BHIM, the UPI consumer app that hit 10M downloads in its first 10 days.", "source": "https://vef.vc/wp-content/uploads/VEF-Juspay.pdf" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Sheetal Lalwani",
+          "role": "Co-founder & COO",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": null,
+          "education": [
+            { "school": "Purdue University", "degree": "Master's", "field": null, "endYear": null, "source": "https://vef.vc/wp-content/uploads/VEF-Juspay.pdf" }
+          ],
+          "experience": [
+            { "company": "Bloomberg", "role": null, "source": "https://vef.vc/wp-content/uploads/VEF-Juspay.pdf" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Spent over a decade in the US, starting at Bloomberg after a master's at Purdue; studied undergrad together with Vimal Kumar.", "source": "https://vef.vc/wp-content/uploads/VEF-Juspay.pdf" },
+            { "text": "Joined Juspay as a co-founder in 2014, two years after it was started.", "source": "https://www.techcircle.in/2016/02/25/juspay-raises-5-8m-from-accel-bookmyshow-founders/" },
+            { "text": "Told Business Standard (Nov 2025) Juspay wants to reach $1B in revenue before considering an IPO.", "source": "https://www.business-standard.com/markets/ipo/companies-juspay-billion-dollar-revenue-ipo-plan-125111201497_1.html" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Ramanathan RV",
+          "role": "Co-founder & former CTO; now Co-founder & CEO, Hyperface",
+          "currentlyAtCompany": false,
+          "technical": true,
+          "location": null,
+          "education": [],
+          "experience": [
+            { "company": "Amazon", "role": null, "source": "https://www.techcircle.in/2016/02/25/juspay-raises-5-8m-from-accel-bookmyshow-founders/" },
+            { "company": "BankBazaar", "role": null, "source": "https://www.techcircle.in/2016/02/25/juspay-raises-5-8m-from-accel-bookmyshow-founders/" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Co-founded Juspay as CTO and helped build BHIM, India's first UPI app.", "source": "https://www.hyperface.co/about-us/" },
+            { "text": "Co-founded credit-card-as-a-service startup Hyperface in 2021 with banker Aishwarya Jaishankar; it raised a $9M seed led by 3one4 Capital in 2022.", "source": "https://yourstory.com/2022/07/bengaluru-credit-card-as-a-service-platform-hyperface-seed-round-3one4capital" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    },
+    {
+      "name": "Setu",
+      "website": "https://setu.co",
+      "emailDomain": "setu.co",
+      "oneLiner": "API infrastructure for bill payments, UPI, KYC and account-aggregator data sharing; a Pine Labs subsidiary.",
+      "hq": "Bengaluru",
+      "globalHq": null,
+      "founded": 2018,
+      "status": "acquired",
+      "stage": null,
+      "headcount": null,
+      "notes": "Acquired by Pine Labs in June 2022 (reportedly ~$70M); operates as a Pine Labs subsidiary (Pine Labs is now listed). FOUNDER EXITS: Sahil Kini handed the CEO role to Anand Raisinghani (ex-SAP India) and became CEO of the Reserve Bank Innovation Hub in July 2025; Nikhil Kumar stepped away from his day-to-day role in June 2026. setu.co blocked automated fetches, so the email domain is assumed from the website.",
+      "sources": [
+        { "url": "https://www.pinelabs.com/media-analyst/pine-labs-acquires-leading-api-fintech-startup-setu", "title": "Pine Labs acquires leading API fintech startup Setu (23 Jun 2022)", "supports": "acquisition, Bengaluru, co-founders" },
+        { "url": "https://www.moneycontrol.com/news/business/startup/setu-ropes-in-former-razorpay-executives-as-cto-cpo-bolsters-top-deck-with-new-hires-13325277.html", "title": "Setu ropes in former Razorpay executives as CTO, CPO - Moneycontrol (Jul 2025)", "supports": "founded 2018, ~$70M deal, new CEO, Sahil Kini to RBIH" },
+        { "url": "https://www.moneycontrol.com/news/business/startup/setu-co-founder-nikhil-kumar-exits-operational-role-at-pine-labs-owned-fintech-startup-13939977.html", "title": "Setu co-founder Nikhil Kumar exits operational role - Moneycontrol (Jun 2026)", "supports": "Nikhil Kumar exit, subsidiary status" },
+        { "url": "https://inc42.com/buzz/pine-labs-owned-setus-cofounder-nikhil-kumar-steps-down/", "title": "Pine Labs-Owned Setu's Cofounder Nikhil Kumar Steps Down - Inc42", "supports": "parent Pine Labs is listed, Setu products" }
+      ],
+      "founders": [
+        {
+          "name": "Sahil Kini",
+          "role": "Co-founder (former CEO); now CEO, Reserve Bank Innovation Hub",
+          "currentlyAtCompany": false,
+          "technical": false,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Madras (IIT Madras)", "degree": null, "field": null, "endYear": null, "source": "https://www.moneycontrol.com/news/business/setu-co-founder-sahil-kini-appointed-as-ceo-of-reserve-bank-innovation-hub-13219972.html" }
+          ],
+          "experience": [
+            { "company": "McKinsey & Company", "role": null, "source": "https://yourstory.com/2017/08/conversations-ys-sahil-kini-principal-aspada-investments" },
+            { "company": "UIDAI (Aadhaar founding team)", "role": "Year-long stint", "source": "https://yourstory.com/2017/08/conversations-ys-sahil-kini-principal-aspada-investments" },
+            { "company": "Titan Industries", "role": null, "source": "https://yourstory.com/2017/08/conversations-ys-sahil-kini-principal-aspada-investments" },
+            { "company": "Ezetap", "role": null, "source": "https://yourstory.com/2017/08/conversations-ys-sahil-kini-principal-aspada-investments" },
+            { "company": "MagnetWorks", "role": "Founder & CEO", "source": "https://yourstory.com/2017/08/conversations-ys-sahil-kini-principal-aspada-investments" },
+            { "company": "Aspada Investments", "role": "Principal", "source": "https://yourstory.com/2017/08/conversations-ys-sahil-kini-principal-aspada-investments" }
+          ],
+          "hometown": { "place": "Mangaluru (Mangalore), Karnataka", "source": "https://setu.co/blog/mentors-first-founders-next-nikhil-and-sahil" },
+          "facts": [
+            { "text": "Appointed CEO of the RBI's Reserve Bank Innovation Hub in July 2025 after a search that drew 400+ applicants.", "source": "https://www.moneycontrol.com/news/business/setu-co-founder-sahil-kini-appointed-as-ceo-of-reserve-bank-innovation-hub-13219972.html" },
+            { "text": "Core member of iSPIRT's IndiaStack team, helping frame policy and architecture for UPI and DigiLocker; earlier spent a year on Aadhaar's founding team.", "source": "https://yourstory.com/2017/08/conversations-ys-sahil-kini-principal-aspada-investments" },
+            { "text": "As a principal at Aspada Investments he sat on the boards of Dunzo, Reverie Language Technologies and Aasaanjobs.", "source": "https://yourstory.com/2017/08/conversations-ys-sahil-kini-principal-aspada-investments" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Nikhil Kumar",
+          "role": "Co-founder (formerly Chief Evangelist); stepped back from day-to-day role Jun 2026",
+          "currentlyAtCompany": false,
+          "technical": false,
+          "location": null,
+          "education": [
+            { "school": "Siddaganga Institute of Technology, Tumkur (Visvesvaraya Technological University)", "degree": null, "field": "Electronics and Instrumentation Engineering", "endYear": null, "source": "https://yourstory.com/2019/12/techie-tuesday-india-stack-nikhil-kumar-nandan-nilekani" }
+          ],
+          "experience": [
+            { "company": "Tally Solutions", "role": "Strategic alliances", "source": "https://yourstory.com/2019/12/techie-tuesday-india-stack-nikhil-kumar-nandan-nilekani" },
+            { "company": "Intuit", "role": "API go-to-market", "source": "https://yourstory.com/2019/12/techie-tuesday-india-stack-nikhil-kumar-nandan-nilekani" },
+            { "company": "Voyce", "role": "Co-founder", "source": "https://yourstory.com/2019/12/techie-tuesday-india-stack-nikhil-kumar-nandan-nilekani" },
+            { "company": "Exotel", "role": null, "source": "https://yourstory.com/2019/12/techie-tuesday-india-stack-nikhil-kumar-nandan-nilekani" },
+            { "company": "iSPIRT Foundation", "role": "Full-time fellow (IndiaStack developer ecosystem)", "source": "https://www.forbes.com/profile/nikhil-kumar/" }
+          ],
+          "hometown": { "place": "Kolar, Karnataka", "source": "https://yourstory.com/2019/12/techie-tuesday-india-stack-nikhil-kumar-nandan-nilekani" },
+          "facts": [
+            { "text": "Worked with Juspay to conceptualise and build the BHIM app during demonetisation (late 2016) and led IndiaStack's UPI developer ecosystem.", "source": "https://yourstory.com/2019/12/techie-tuesday-india-stack-nikhil-kumar-nandan-nilekani" },
+            { "text": "Built Voyce, a customer-feedback platform for SMEs, which Exotel acqui-hired in November 2015; then helped Exotel launch in Singapore.", "source": "https://yourstory.com/2019/12/techie-tuesday-india-stack-nikhil-kumar-nandan-nilekani" },
+            { "text": "Stepped away from his everyday role at Setu in June 2026 after nearly eight years.", "source": "https://www.moneycontrol.com/news/business/startup/setu-co-founder-nikhil-kumar-exits-operational-role-at-pine-labs-owned-fintech-startup-13939977.html" }
+          ],
+          "links": { "website": "https://medium.com/@nikhilkumarks", "x": null, "github": null }
+        }
+      ]
+    },
+    {
+      "name": "smallcase",
+      "website": "https://www.smallcase.com",
+      "emailDomain": "smallcase.com",
+      "oneLiner": "Platform for investing in model portfolios of stocks and ETFs through existing broker demat accounts.",
+      "hq": "Bengaluru",
+      "globalHq": null,
+      "founded": 2015,
+      "status": "private",
+      "stage": "Series D (Mar 2025)",
+      "headcount": "350+ (company site, Dec 2026)",
+      "notes": "In Aug 2026 the legal entity Smallcase Technologies Pvt Ltd was renamed CASE Platforms Pvt Ltd; smallcase continues as the model-portfolio brand alongside Windmill Capital, Tickertape and creditcase. CASE raised its stake in the Zerodha AMC JV to 53.44% and became co-sponsor of the renamed Zerodha CASE Mutual Fund (Nov 2026). caseplatforms.com still lists a smallcase.com press contact, so the email domain is unchanged. Started in a fintech accelerator run by Zerodha. Some 2019 press dates the launch to 2016; company says founded July 2015. Rohan Gupta was last confirmed as CTO in 2021 coverage; current role unverified.",
+      "sources": [
+        { "url": "https://www.smallcase.com/about", "title": "About | smallcase", "supports": "founded July 2015 by three IIT Kharagpur graduates, Bangalore HQ, team size, smallcase.com emails" },
+        { "url": "https://www.smallcase.com/blog/smallcase-raises-50m-in-series-d-funding/", "title": "smallcase Raises $50M in Series D Funding (Mar 2025)", "supports": "latest stage" },
+        { "url": "https://bestmediainfo.com/mediainfo/mediainfo-marketing/smallcase-technologies-introduces-case-platforms-as-new-corporate-identity-12398802", "title": "Smallcase Technologies introduces CASE Platforms as new corporate identity - BestMediaInfo (Aug 2026)", "supports": "2026 rebrand, Vasanth Kamath's title" },
+        { "url": "https://portal.amfiindia.com/spages/sai77.pdf", "title": "Statement of Additional Information - Zerodha CASE Mutual Fund (AMFI)", "supports": "founders, current roles, degrees, CASE co-sponsorship" },
+        { "url": "https://www.livemint.com/companies/start-ups/a-curated-basket-of-stocks-now-just-a-click-away-11581268426287.html", "title": "A curated basket of stocks now just a click away - Mint (Feb 2020)", "supports": "founder backgrounds, Zerodha accelerator origin" },
+        { "url": "https://www.caseplatforms.com/", "title": "CASE Platforms", "supports": "smallcase.com email domain still used" }
+      ],
+      "founders": [
+        {
+          "name": "Vasanth Kamath",
+          "role": "Co-founder & CEO (Founder & CEO, CASE Platforms)",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Kharagpur (IIT Kharagpur)", "degree": "Integrated B.Sc. & M.Sc.", "field": "Economics", "endYear": 2013, "source": "https://portal.amfiindia.com/spages/sai77.pdf" }
+          ],
+          "experience": [
+            { "company": "Tracxn", "role": "Analyst (one of the first employees)", "source": "https://yourstory.com/2018/06/bengaluru-based-smallcase-betting-big-thematic-investing-outperform-market" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Joined Tracxn as one of its first employees after graduating in 2013 and researched 20,000+ startups as an analyst.", "source": "https://yourstory.com/2018/06/bengaluru-based-smallcase-betting-big-thematic-investing-outperform-market" },
+            { "text": "Led the Aug 2026 move to bring smallcase, Windmill Capital, Tickertape, creditcase and the Zerodha AMC JV under the new CASE Platforms identity.", "source": "https://bestmediainfo.com/mediainfo/mediainfo-marketing/smallcase-technologies-introduces-case-platforms-as-new-corporate-identity-12398802" },
+            { "text": "Recipient of the Government of Karnataka's Swami Vivekananda Youth Award (2021).", "source": "https://portal.amfiindia.com/spages/sai77.pdf" }
+          ],
+          "links": { "website": null, "x": "https://x.com/vasanthkamath", "github": null }
+        },
+        {
+          "name": "Anugrah Shrivastava",
+          "role": "Co-founder & Chief Product Officer",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Kharagpur (IIT Kharagpur)", "degree": "Integrated M.Sc.", "field": "Economics", "endYear": 2012, "source": "https://portal.amfiindia.com/spages/sai77.pdf" },
+            { "school": "CFA Institute", "degree": "CFA Level III", "field": null, "endYear": 2013, "source": "https://portal.amfiindia.com/spages/sai77.pdf" }
+          ],
+          "experience": [
+            { "company": "Nomura", "role": "Thematic and quantitative index products for institutional clients", "source": "https://portal.amfiindia.com/spages/sai77.pdf" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Built thematic and quantitative indices for institutional clients at Nomura, which led to the idea of offering such portfolios to retail investors.", "source": "https://portal.amfiindia.com/spages/sai77.pdf" },
+            { "text": "Was Vasanth Kamath's senior at IIT Kharagpur and did the CFA programme while still in college.", "source": "https://www.livemint.com/companies/start-ups/a-curated-basket-of-stocks-now-just-a-click-away-11581268426287.html" },
+            { "text": "Serves as an associate director on the board of the Zerodha CASE asset management company.", "source": "https://portal.amfiindia.com/spages/sai77.pdf" }
+          ],
+          "links": { "website": null, "x": "https://x.com/anugrah_shrivas", "github": null }
+        },
+        {
+          "name": "Rohan Gupta",
+          "role": "Co-founder & CTO",
+          "currentlyAtCompany": null,
+          "technical": true,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Kharagpur (IIT Kharagpur)", "degree": null, "field": null, "endYear": null, "source": "https://www.livemint.com/companies/start-ups/a-curated-basket-of-stocks-now-just-a-click-away-11581268426287.html" }
+          ],
+          "experience": [
+            { "company": "Goldman Sachs", "role": "Built low-latency trading platforms", "source": "https://www.livemint.com/companies/start-ups/a-curated-basket-of-stocks-now-just-a-click-away-11581268426287.html" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Built low-latency trading platforms at Goldman Sachs before quitting to co-found smallcase in 2015.", "source": "https://www.livemint.com/companies/start-ups/a-curated-basket-of-stocks-now-just-a-click-away-11581268426287.html" },
+            { "text": "Was Vasanth Kamath's batchmate at IIT Kharagpur.", "source": "https://yourstory.com/2018/06/bengaluru-based-smallcase-betting-big-thematic-investing-outperform-market" },
+            { "text": "Described by co-founder Anugrah Shrivastava in 2021 as the CTO who 'takes care of all the technology' at smallcase.", "source": "https://www.capitalmind.in/podcasts/capitalmind-podcast-with-smallcase-founders" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    },
+    {
+      "name": "Jar",
+      "website": "https://www.myjar.app",
+      "emailDomain": "changejar.in",
+      "oneLiner": "Micro-savings app that automatically invests small amounts in digital gold; also sells jewellery via Nek.",
+      "hq": "Bengaluru",
+      "globalHq": null,
+      "founded": 2021,
+      "status": "private",
+      "stage": "Series B extension (Sep 2026)",
+      "headcount": null,
+      "notes": "Legal entity Changejar Technologies Pvt Ltd; myjar.app's privacy policy and homepage list @changejar.in addresses, so founders most likely use changejar.in rather than myjar.app. Sep 2026: Rs 29 Cr Series B2 from existing backer Unitary Fund at an estimated ~Rs 3,155 Cr valuation after a larger $100M raise reportedly stalled; Entrackr also reports a Bengaluru Police FIR against the company over digital-gold collections, which the Karnataka High Court declined to quash. Filings cited by Entrackr also list Capt. Prashant Priya as a co-founder shareholder; no public role or background found, so he is not profiled.",
+      "sources": [
+        { "url": "https://www.myjar.app/about", "title": "About Jar", "supports": "co-founders and current titles" },
+        { "url": "https://techcrunch.com/2021/08/31/tribe-and-arkam-back-jar-app-to-help-millions-in-india-start-their-savings-journey/", "title": "Tribe and Arkam back Jar app - TechCrunch (Aug 2021)", "supports": "founded 2021, founders' backgrounds" },
+        { "url": "https://entrackr.com/exclusive/exclusive-jar-raises-small-fresh-funding-from-unitary-fund-12547515", "title": "Exclusive: Jar raises small fresh funding from Unitary Fund - Entrackr (Sep 2026)", "supports": "latest stage, Bengaluru, regulatory issue, co-founder shareholders" },
+        { "url": "https://www.myjar.app/privacy-policy", "title": "Jar privacy policy", "supports": "changejar.in email domain" },
+        { "url": "https://www.forbesindia.com/article/leadership/jar-how-to-build-your-own-pot-of-gold/93180/1", "title": "Jar: How to build your own pot of gold - Forbes India (May 2024)", "supports": "co-founders' roles and how they met" }
+      ],
+      "founders": [
+        {
+          "name": "Nishchay AG",
+          "role": "Co-founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [],
+          "experience": [
+            { "company": "Honeywell Aerospace", "role": "IT (including a stint in the US)", "source": "https://blume.vc/commentaries/pmf-convo-4-nishchay-a-g-co-founder-ceo-jar" },
+            { "company": "Accenture", "role": null, "source": "https://blume.vc/commentaries/pmf-convo-4-nishchay-a-g-co-founder-ceo-jar" },
+            { "company": "Bounce (formerly Wicked Ride)", "role": "Director", "source": "https://techcrunch.com/2021/08/31/tribe-and-arkam-back-jar-app-to-help-millions-in-india-start-their-savings-journey/" }
+          ],
+          "hometown": { "place": "Hassan, Karnataka", "source": "https://blume.vc/commentaries/pmf-convo-4-nishchay-a-g-co-founder-ceo-jar" },
+          "facts": [
+            { "text": "Spent about nine years in IT, including Honeywell Aerospace in the US and Accenture, before joining friends' startup Wicked Ride (later Bounce) to build its tech.", "source": "https://blume.vc/commentaries/pmf-convo-4-nishchay-a-g-co-founder-ceo-jar" },
+            { "text": "At Bounce he headed engineering, then moved to run supply and manufacturing, and later monetisation.", "source": "https://www.kuwi.news/p/a-conversation-with-misbah-ashraf" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Misbah Ashraf",
+          "role": "Co-founder & Chief Product Officer",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [
+            { "school": "Amity University", "degree": null, "field": "Computer Science", "endYear": null, "source": "https://www.kuwi.news/p/a-conversation-with-misbah-ashraf" }
+          ],
+          "experience": [
+            { "company": "Marsplay", "role": "Co-founder", "source": "https://techcrunch.com/2021/08/31/tribe-and-arkam-back-jar-app-to-help-millions-in-india-start-their-savings-journey/" }
+          ],
+          "hometown": { "place": "Bihar Sharif, Bihar", "source": "https://techcrunch.com/2021/08/31/tribe-and-arkam-back-jar-app-to-help-millions-in-india-start-their-savings-journey/" },
+          "facts": [
+            { "text": "Co-founded Marsplay, a social-commerce platform for beauty and fashion content, which was sold to Foxy before he started Jar.", "source": "https://techcrunch.com/2021/08/31/tribe-and-arkam-back-jar-app-to-help-millions-in-india-start-their-savings-journey/" },
+            { "text": "Dropped out of Amity University after two years to start a fintech company with friends from IIT Delhi, then worked with US startups on product and growth.", "source": "https://www.kuwi.news/p/a-conversation-with-misbah-ashraf" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    },
+    {
+      "name": "Khatabook",
+      "website": "https://khatabook.com",
+      "emailDomain": "khatabook.com",
+      "oneLiner": "Digital ledger and bookkeeping app for small merchants, with payment reminders and business loans.",
+      "hq": "Bengaluru",
+      "globalHq": null,
+      "founded": 2018,
+      "status": "private",
+      "stage": "Series C (Aug 2021)",
+      "headcount": "~700 (Sep 2023)",
+      "notes": "The original Khatabook app was built and published solo by Vaibhav Kalpe in 2016; Ravish Naresh's Kyte team (YC S18) acquired it in 2018 and relaunched it. Founding year varies by source (YC lists 2019; Inc42 and DNA say 2018). Was owned by US parent Kyte Technologies Inc.; reported in Nov 2024 to be moving its domicile to India. Five co-founders per Inc42: Ravish Naresh, Vaibhav Kalpe, Jaideep Poonia, Dhanesh Kumar, Ashish Sonone. Only Ravish Naresh is confirmed current; Tracxn lists Jaideep Poonia and Ashish Sonone as former co-founders and Inc42 lists Dhanesh Kumar as ex-Khatabook. Ashish Sonone (IIT Bombay, Knit Messaging) is not profiled to keep the list at four. Vaibhav Kalpe's status after 2019 is unverified.",
+      "sources": [
+        { "url": "https://www.ycombinator.com/companies/khatabook", "title": "Khatabook | Y Combinator", "supports": "YC S18, Bengaluru, Ravish Naresh as founder" },
+        { "url": "https://inc42.com/company/khatabook/people/", "title": "Khatabook Key People 2026 - Inc42", "supports": "five co-founders, CEO, Series C, founded 2018" },
+        { "url": "https://www.techcircle.in/2018/10/11/reboot-after-a-hard-landing-with-housing-com-this-founder-is-taking-off-with-kyte/", "title": "Reboot: After a hard landing with Housing.com, this founder is taking off with Kyte - TechCircle", "supports": "Kyte origins, IIT Bombay co-founders" },
+        { "url": "https://inc42.com/buzz/khatabook-fires-over-40-employees-restructuring-exercise/", "title": "Khatabook Fires Over 40 Employees In A Restructuring Exercise - Inc42 (Sep 2023)", "supports": "~700 employees, founded by Vaibhav Kalpe and acquired by Kyte in 2018" },
+        { "url": "https://yourstory.com/2024/11/ms-dhoni-backed-khatabook-clocks-rs-1027-cr-revenue-cuts-losses-7-in-fy24", "title": "Dhoni-backed Khatabook clocks Rs 102.7 Cr revenue in FY24 - YourStory", "supports": "operating status, domicile move" },
+        { "url": "https://tracxn.com/d/companies/khatabook/__eDRrLjOmNlhOqRHeaRojQ-Iogt3Ta9yfYViSlx6CPWI", "title": "Khatabook company profile - Tracxn (Oct 2026)", "supports": "Jaideep Poonia and Ashish Sonone listed as former co-founders" },
+        { "url": "https://inc42.com/person/dhanesh-kumar/", "title": "Dhanesh Kumar - Inc42", "supports": "Dhanesh Kumar listed as ex-Khatabook" },
+        { "url": "https://khatabook.com/about-us", "title": "About Khatabook", "supports": "khatabook.com email domain" }
+      ],
+      "founders": [
+        {
+          "name": "Ravish Naresh",
+          "role": "Co-founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Bombay (IIT Bombay)", "degree": null, "field": null, "endYear": null, "source": "https://inc42.com/startups/sequoia-surge-backed-khatabook-is-helping-indian-shopkeepers-get-cashback/" }
+          ],
+          "experience": [
+            { "company": "Housing.com", "role": "Co-founder & COO", "source": "https://www.dnaindia.com/business/report-meet-ravish-naresh-who-built-rs-4500-crore-company-with-ms-dhoni-s-help-his-business-is-khatabook-3117195" },
+            { "company": "Kyte (kyte.ai)", "role": "Founder", "source": "https://www.techcircle.in/2018/10/11/reboot-after-a-hard-landing-with-housing-com-this-founder-is-taking-off-with-kyte/" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "One of the dozen IIT Bombay graduates who launched Housing.com in 2012; says it taught him the cost of raising too much capital too early.", "source": "https://www.techcircle.in/2018/10/11/reboot-after-a-hard-landing-with-housing-com-this-founder-is-taking-off-with-kyte/" },
+            { "text": "Was building kite.ai, an AI-based SMS inbox, when he acquired the Khatabook app, which already had 60,000 merchants.", "source": "https://www.gadgets360.com/apps/features/indian-startups-101-khatabook-ceo-ravish-naresh-all-you-need-to-know-2330036" },
+            { "text": "Took Khatabook through Y Combinator's Summer 2018 batch.", "source": "https://www.ycombinator.com/companies/khatabook" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Vaibhav Kalpe",
+          "role": "Co-founder (original creator of the Khatabook app)",
+          "currentlyAtCompany": null,
+          "technical": true,
+          "location": null,
+          "education": [],
+          "experience": [],
+          "hometown": null,
+          "facts": [
+            { "text": "An engineering graduate who built and launched the original Khatabook ledger app in 2016; it had nearly 60,000 users when Ravish Naresh bought it in an all-stock deal in 2018.", "source": "https://the-ken.com/story/khatabooks-fundraising-hack/" },
+            { "text": "Credited by Inc42 as the founder of Khatabook before Kyte Technologies acquired it in 2018.", "source": "https://inc42.com/buzz/khatabook-fires-over-40-employees-restructuring-exercise/" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Jaideep Poonia",
+          "role": "Co-founder (former)",
+          "currentlyAtCompany": false,
+          "technical": null,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Bombay (IIT Bombay)", "degree": null, "field": null, "endYear": null, "source": "https://www.techcircle.in/2018/10/11/reboot-after-a-hard-landing-with-housing-com-this-founder-is-taking-off-with-kyte/" }
+          ],
+          "experience": [
+            { "company": "Housing.com", "role": null, "source": "https://www.techcircle.in/2018/10/11/reboot-after-a-hard-landing-with-housing-com-this-founder-is-taking-off-with-kyte/" },
+            { "company": "Knit Messaging", "role": null, "source": "https://www.techcircle.in/2018/10/11/reboot-after-a-hard-landing-with-housing-com-this-founder-is-taking-off-with-kyte/" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Was Ravish Naresh's colleague at Housing.com and worked on Knit, a messaging app for teachers and parents, before co-building Kyte.", "source": "https://www.techcircle.in/2018/10/11/reboot-after-a-hard-landing-with-housing-com-this-founder-is-taking-off-with-kyte/" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Dhanesh Kumar",
+          "role": "Co-founder (former)",
+          "currentlyAtCompany": false,
+          "technical": null,
+          "location": "Bengaluru",
+          "education": [
+            { "school": "Indian Institute of Technology Bombay (IIT Bombay)", "degree": null, "field": null, "endYear": null, "source": "https://www.techcircle.in/2018/10/11/reboot-after-a-hard-landing-with-housing-com-this-founder-is-taking-off-with-kyte/" }
+          ],
+          "experience": [
+            { "company": "Knit Messaging", "role": null, "source": "https://www.techcircle.in/2018/10/11/reboot-after-a-hard-landing-with-housing-com-this-founder-is-taking-off-with-kyte/" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "One of three IIT Bombay juniors of Ravish Naresh who worked on Knit Messaging and then co-built Kyte, the startup that became Khatabook.", "source": "https://www.techcircle.in/2018/10/11/reboot-after-a-hard-landing-with-housing-com-this-founder-is-taking-off-with-kyte/" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1336 @@
+{
+  "fetchedAt": "2026-12-05T22:27:45.984Z",
+  "orgs": {
+    "Sarvam AI": {
+      "org": "sarvamai",
+      "url": "https://github.com/sarvamai",
+      "verifiedBy": "website",
+      "publicRepos": 21,
+      "activeRepos": 10,
+      "totalStars": 433,
+      "languages": [
+        "Python",
+        "Jupyter Notebook",
+        "TypeScript"
+      ],
+      "topRepos": [
+        {
+          "name": "sarvam-ai-cookbook",
+          "url": "https://github.com/sarvamai/sarvam-ai-cookbook",
+          "stars": 197,
+          "description": "Open Source Sarvam AI Cookbook",
+          "language": "Jupyter Notebook",
+          "pushedAt": "2026-12-05T15:42:28Z"
+        },
+        {
+          "name": "skills",
+          "url": "https://github.com/sarvamai/skills",
+          "stars": 75,
+          "description": "A curated set of practical skills and examples for building AI applications using Sarvam APIs.",
+          "language": null,
+          "pushedAt": "2026-12-05T15:42:02Z"
+        },
+        {
+          "name": "llm_intent_entity",
+          "url": "https://github.com/sarvamai/llm_intent_entity",
+          "stars": 66,
+          "description": "LLM-Eval framework for evaluating performance of ASR models",
+          "language": "Python",
+          "pushedAt": "2026-11-12T18:20:54Z"
+        },
+        {
+          "name": "sarvam-mcp",
+          "url": "https://github.com/sarvamai/sarvam-mcp",
+          "stars": 39,
+          "description": "Official Sarvam MCP server",
+          "language": "Python",
+          "pushedAt": "2026-12-03T18:28:45Z"
+        }
+      ],
+      "lastPush": "2026-12-05T15:42:48Z"
+    },
+    "Composio": {
+      "org": "ComposioHQ",
+      "url": "https://github.com/ComposioHQ",
+      "verifiedBy": "website",
+      "publicRepos": 19,
+      "activeRepos": 17,
+      "totalStars": 113518,
+      "languages": [
+        "TypeScript",
+        "Python",
+        "Go Template",
+        "HTML"
+      ],
+      "topRepos": [
+        {
+          "name": "awesome-claude-skills",
+          "url": "https://github.com/ComposioHQ/awesome-claude-skills",
+          "stars": 81056,
+          "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
+          "language": "Python",
+          "pushedAt": "2026-09-18T07:16:11Z"
+        },
+        {
+          "name": "composio",
+          "url": "https://github.com/ComposioHQ/composio",
+          "stars": 31446,
+          "description": "Composio powers 1000+ toolkits, tool search, context management, authentication, and a sandboxed workbench to help you build AI agents that turn intent into action.",
+          "language": "TypeScript",
+          "pushedAt": "2026-12-05T16:19:25Z"
+        },
+        {
+          "name": "trustclaw",
+          "url": "https://github.com/ComposioHQ/trustclaw",
+          "stars": 927,
+          "description": "A self-hostable personal AI agent with vector memory, Composio tools, and Telegram.",
+          "language": "TypeScript",
+          "pushedAt": "2026-11-17T05:15:01Z"
+        },
+        {
+          "name": "composio-mcp-plugin",
+          "url": "https://github.com/ComposioHQ/composio-mcp-plugin",
+          "stars": 32,
+          "description": "Plugins and skills for MCP registries ",
+          "language": "Python",
+          "pushedAt": "2026-11-05T00:09:18Z"
+        }
+      ],
+      "lastPush": "2026-12-05T18:38:08Z"
+    },
+    "Bolna": {
+      "org": "bolna-ai",
+      "url": "https://github.com/bolna-ai",
+      "verifiedBy": "website",
+      "publicRepos": 11,
+      "activeRepos": 9,
+      "totalStars": 849,
+      "languages": [
+        "Python",
+        "TypeScript",
+        "Go",
+        "Swift",
+        "MDX"
+      ],
+      "topRepos": [
+        {
+          "name": "bolna",
+          "url": "https://github.com/bolna-ai/bolna",
+          "stars": 841,
+          "description": "Conversational voice AI agents",
+          "language": "Python",
+          "pushedAt": "2026-12-05T13:14:05Z"
+        },
+        {
+          "name": "skills",
+          "url": "https://github.com/bolna-ai/skills",
+          "stars": 5,
+          "description": "Official collection of skills for building with Bolna — npx skills add bolna-ai/skills",
+          "language": "Python",
+          "pushedAt": "2026-12-04T07:02:27Z"
+        },
+        {
+          "name": "mcp",
+          "url": "https://github.com/bolna-ai/mcp",
+          "stars": 2,
+          "description": null,
+          "language": "TypeScript",
+          "pushedAt": "2026-12-03T10:08:58Z"
+        },
+        {
+          "name": "web-call",
+          "url": "https://github.com/bolna-ai/web-call",
+          "stars": 1,
+          "description": null,
+          "language": "TypeScript",
+          "pushedAt": "2026-12-05T12:21:51Z"
+        }
+      ],
+      "lastPush": "2026-12-05T13:14:05Z"
+    },
+    "Smallest.ai": null,
+    "Gnani.ai": {
+      "org": "gnaniai",
+      "url": "https://github.com/gnaniai",
+      "verifiedBy": "website",
+      "publicRepos": 1,
+      "activeRepos": 1,
+      "totalStars": 0,
+      "languages": [
+        "Python"
+      ],
+      "topRepos": [
+        {
+          "name": "benchmark_suite",
+          "url": "https://github.com/gnaniai/benchmark_suite",
+          "stars": 0,
+          "description": null,
+          "language": "Python",
+          "pushedAt": "2026-06-10T05:24:47Z"
+        }
+      ],
+      "lastPush": "2026-06-10T05:24:47Z"
+    },
+    "Atomicwork": null,
+    "Neysa": null,
+    "Qure.ai": {
+      "org": "qureai",
+      "url": "https://github.com/qureai",
+      "verifiedBy": "website",
+      "publicRepos": 37,
+      "activeRepos": 0,
+      "totalStars": 0,
+      "languages": [],
+      "topRepos": [],
+      "lastPush": null
+    },
+    "Eka Care": {
+      "org": "eka-care",
+      "url": "https://github.com/eka-care",
+      "verifiedBy": "website",
+      "publicRepos": 92,
+      "activeRepos": 67,
+      "totalStars": 109,
+      "languages": [
+        "Python",
+        "Kotlin",
+        "Swift",
+        "TypeScript",
+        "Go",
+        "JavaScript"
+      ],
+      "topRepos": [
+        {
+          "name": "BODHI",
+          "url": "https://github.com/eka-care/BODHI",
+          "stars": 25,
+          "description": "BODHI: Bharat Ontology for Disease & Healthcare Informatics. Contains data dump in different formats.",
+          "language": "Cypher",
+          "pushedAt": "2026-04-13T16:43:36Z"
+        },
+        {
+          "name": "eka_mcp_server",
+          "url": "https://github.com/eka-care/eka_mcp_server",
+          "stars": 20,
+          "description": "Eka MCP Server",
+          "language": "Python",
+          "pushedAt": "2026-02-02T18:50:31Z"
+        },
+        {
+          "name": "KARMA-OpenMedEvalKit",
+          "url": "https://github.com/eka-care/KARMA-OpenMedEvalKit",
+          "stars": 18,
+          "description": null,
+          "language": "Python",
+          "pushedAt": "2026-08-12T12:39:47Z"
+        },
+        {
+          "name": "echo-sdk",
+          "url": "https://github.com/eka-care/echo-sdk",
+          "stars": 14,
+          "description": "Open-source SDK for agent creation",
+          "language": "Python",
+          "pushedAt": "2026-12-03T13:03:55Z"
+        }
+      ],
+      "lastPush": "2026-12-04T18:16:40Z"
+    },
+    "Postman": {
+      "org": "postmanlabs",
+      "url": "https://github.com/postmanlabs",
+      "verifiedBy": "website",
+      "publicRepos": 232,
+      "activeRepos": 62,
+      "totalStars": 30940,
+      "languages": [
+        "JavaScript",
+        "TypeScript",
+        "Python",
+        "Go",
+        "Shell",
+        "Handlebars"
+      ],
+      "topRepos": [
+        {
+          "name": "httpbin",
+          "url": "https://github.com/postmanlabs/httpbin",
+          "stars": 13640,
+          "description": "HTTP Request & Response Service, written in Python + Flask.",
+          "language": "Python",
+          "pushedAt": "2026-11-16T22:05:17Z"
+        },
+        {
+          "name": "newman",
+          "url": "https://github.com/postmanlabs/newman",
+          "stars": 7279,
+          "description": "Newman is a command-line collection runner for Postman",
+          "language": "JavaScript",
+          "pushedAt": "2026-10-09T10:51:48Z"
+        },
+        {
+          "name": "postman-app-support",
+          "url": "https://github.com/postmanlabs/postman-app-support",
+          "stars": 6028,
+          "description": "Postman is an API platform for building and using APIs. Postman simplifies each step of the API lifecycle and streamlines collaboration so you can create better APIs—faster.",
+          "language": null,
+          "pushedAt": "2026-11-19T09:32:45Z"
+        },
+        {
+          "name": "openapi-to-postman",
+          "url": "https://github.com/postmanlabs/openapi-to-postman",
+          "stars": 1061,
+          "description": "Plugin for converting OpenAPI 3.0 specs to the Postman Collection (v2) format",
+          "language": "JavaScript",
+          "pushedAt": "2026-12-02T10:55:46Z"
+        }
+      ],
+      "lastPush": "2026-12-04T18:54:40Z"
+    },
+    "BrowserStack": {
+      "org": "browserstack",
+      "url": "https://github.com/browserstack",
+      "verifiedBy": "website",
+      "publicRepos": 266,
+      "activeRepos": 93,
+      "totalStars": 723,
+      "languages": [
+        "JavaScript",
+        "Java",
+        "C#",
+        "TypeScript",
+        "Python",
+        "Ruby"
+      ],
+      "topRepos": [
+        {
+          "name": "mcp-server",
+          "url": "https://github.com/browserstack/mcp-server",
+          "stars": 155,
+          "description": "BrowserStack's Official MCP Server",
+          "language": "TypeScript",
+          "pushedAt": "2026-12-04T14:21:02Z"
+        },
+        {
+          "name": "nightwatch-browserstack",
+          "url": "https://github.com/browserstack/nightwatch-browserstack",
+          "stars": 80,
+          "description": "Selenium examples for Nightwatch and BrowserStack Automate",
+          "language": "JavaScript",
+          "pushedAt": "2026-06-26T07:36:36Z"
+        },
+        {
+          "name": "browserstack-local-nodejs",
+          "url": "https://github.com/browserstack/browserstack-local-nodejs",
+          "stars": 73,
+          "description": "NodeJS bindings for BrowserStack Local",
+          "language": "JavaScript",
+          "pushedAt": "2026-12-01T13:37:05Z"
+        },
+        {
+          "name": "github-actions",
+          "url": "https://github.com/browserstack/github-actions",
+          "stars": 67,
+          "description": "A collection of GitHub Actions for BrowserStack. For internal reference: https://browserstack.atlassian.net/wiki/spaces/ENG/pages/1750928573/GitHub+Integration+via+GitHub+Actions",
+          "language": "JavaScript",
+          "pushedAt": "2026-11-23T14:09:13Z"
+        }
+      ],
+      "lastPush": "2026-12-04T20:03:42Z"
+    },
+    "Hasura": {
+      "org": "hasura",
+      "url": "https://github.com/hasura",
+      "verifiedBy": "website",
+      "publicRepos": 476,
+      "activeRepos": 90,
+      "totalStars": 32976,
+      "languages": [
+        "TypeScript",
+        "Rust",
+        "Go",
+        "JavaScript",
+        "Python",
+        "Shell"
+      ],
+      "topRepos": [
+        {
+          "name": "graphql-engine",
+          "url": "https://github.com/hasura/graphql-engine",
+          "stars": 32123,
+          "description": "Blazing fast, instant realtime GraphQL APIs on all your data with fine grained access control, also trigger webhooks on database events.",
+          "language": "TypeScript",
+          "pushedAt": "2026-12-03T10:47:48Z"
+        },
+        {
+          "name": "graphql-bench",
+          "url": "https://github.com/hasura/graphql-bench",
+          "stars": 269,
+          "description": "A super simple tool to benchmark GraphQL queries",
+          "language": "TSQL",
+          "pushedAt": "2026-10-14T15:32:02Z"
+        },
+        {
+          "name": "graphql-engine-heroku",
+          "url": "https://github.com/hasura/graphql-engine-heroku",
+          "stars": 237,
+          "description": "Blazing fast, instant realtime GraphQL APIs on Postgres with fine grained access control, also trigger webhooks on database events.",
+          "language": "Dockerfile",
+          "pushedAt": "2026-11-19T23:28:54Z"
+        },
+        {
+          "name": "rxdb-hasura-demo",
+          "url": "https://github.com/hasura/rxdb-hasura-demo",
+          "stars": 39,
+          "description": "An Offline first todo app",
+          "language": "JavaScript",
+          "pushedAt": "2026-02-04T01:49:02Z"
+        }
+      ],
+      "lastPush": "2026-12-04T21:21:54Z"
+    },
+    "Appsmith": {
+      "org": "appsmithorg",
+      "url": "https://github.com/appsmithorg",
+      "verifiedBy": "website",
+      "publicRepos": 59,
+      "activeRepos": 24,
+      "totalStars": 41714,
+      "languages": [
+        "TypeScript",
+        "JavaScript",
+        "MDX",
+        "HCL",
+        "HTML",
+        "Java"
+      ],
+      "topRepos": [
+        {
+          "name": "appsmith",
+          "url": "https://github.com/appsmithorg/appsmith",
+          "stars": 41346,
+          "description": "Platform to build admin panels, internal tools, and dashboards. Integrates with 25+ databases and any API.",
+          "language": "TypeScript",
+          "pushedAt": "2026-12-05T15:51:23Z"
+        },
+        {
+          "name": "awesome-appsmith",
+          "url": "https://github.com/appsmithorg/awesome-appsmith",
+          "stars": 133,
+          "description": null,
+          "language": null,
+          "pushedAt": "2021-10-31T18:33:08Z"
+        },
+        {
+          "name": "appsmith-docs",
+          "url": "https://github.com/appsmithorg/appsmith-docs",
+          "stars": 98,
+          "description": "Mirror of documentation at https://docs.appsmith.com. Raise Pull requests against this repository to update the documentation",
+          "language": "MDX",
+          "pushedAt": "2026-12-03T22:47:15Z"
+        },
+        {
+          "name": "foundry",
+          "url": "https://github.com/appsmithorg/foundry",
+          "stars": 60,
+          "description": "A collection of apps smithed in the foundry. Browse templates, sample apps, designs, and other resources, from Appsmith and the Appsmith community. ",
+          "language": "JavaScript",
+          "pushedAt": "2024-09-28T13:07:39Z"
+        }
+      ],
+      "lastPush": "2026-12-05T15:51:23Z"
+    },
+    "ToolJet": {
+      "org": "ToolJet",
+      "url": "https://github.com/ToolJet",
+      "verifiedBy": "website",
+      "publicRepos": 11,
+      "activeRepos": 9,
+      "totalStars": 41471,
+      "languages": [
+        "HTML",
+        "JavaScript",
+        "Python",
+        "Go Template",
+        "TypeScript"
+      ],
+      "topRepos": [
+        {
+          "name": "ToolJet",
+          "url": "https://github.com/ToolJet/ToolJet",
+          "stars": 41362,
+          "description": "Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP 🚀",
+          "language": "HTML",
+          "pushedAt": "2026-12-05T20:42:32Z"
+        },
+        {
+          "name": "ActionRail",
+          "url": "https://github.com/ToolJet/ActionRail",
+          "stars": 38,
+          "description": "Open-source runtime action grounding framework for AI agents. Verify proposed actions against live systems of record before execution.",
+          "language": "Python",
+          "pushedAt": "2026-08-14T09:24:16Z"
+        },
+        {
+          "name": "tooljet-mcp",
+          "url": "https://github.com/ToolJet/tooljet-mcp",
+          "stars": 31,
+          "description": "Build ToolJet apps end-to-end via governed MCP tools and an app-builder skill.",
+          "language": "JavaScript",
+          "pushedAt": "2026-12-04T09:36:21Z"
+        },
+        {
+          "name": "yjs-crdt-game",
+          "url": "https://github.com/ToolJet/yjs-crdt-game",
+          "stars": 14,
+          "description": null,
+          "language": "JavaScript",
+          "pushedAt": "2022-03-21T10:39:27Z"
+        }
+      ],
+      "lastPush": "2026-12-05T20:42:32Z"
+    },
+    "SigNoz": {
+      "org": "SigNoz",
+      "url": "https://github.com/SigNoz",
+      "verifiedBy": "website",
+      "publicRepos": 160,
+      "activeRepos": 58,
+      "totalStars": 33664,
+      "languages": [
+        "Go",
+        "TypeScript",
+        "Python",
+        "JavaScript",
+        "Go Template",
+        "PHP"
+      ],
+      "topRepos": [
+        {
+          "name": "signoz",
+          "url": "https://github.com/SigNoz/signoz",
+          "stars": 32789,
+          "description": "SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI agents. Get logs, metrics, and traces in one tool with features like APM, distributed tracing, log management, infra monitoring, etc. Combined with SigNoz MCP and a native AI teammate (in SigNoz Cloud) it helps you build more resilient apps.",
+          "language": "TypeScript",
+          "pushedAt": "2026-12-04T16:03:28Z"
+        },
+        {
+          "name": "charts",
+          "url": "https://github.com/SigNoz/charts",
+          "stars": 150,
+          "description": "Helm charts for running SigNoz on Kubernetes",
+          "language": "Go Template",
+          "pushedAt": "2026-12-04T13:17:07Z"
+        },
+        {
+          "name": "dashboards",
+          "url": "https://github.com/SigNoz/dashboards",
+          "stars": 148,
+          "description": "A collection of SigNoz dashboard templates in JSON format for monitoring popular services such as MySQL, MongoDB, APM, JVM, and more. Easily import and customize these dashboards to visualize your application’s performance and metrics with SigNoz.",
+          "language": null,
+          "pushedAt": "2026-11-20T14:12:14Z"
+        },
+        {
+          "name": "signoz-mcp-server",
+          "url": "https://github.com/SigNoz/signoz-mcp-server",
+          "stars": 134,
+          "description": "MCP Server for SigNoz",
+          "language": "Go",
+          "pushedAt": "2026-12-03T11:33:20Z"
+        }
+      ],
+      "lastPush": "2026-12-05T11:25:04Z"
+    },
+    "Plane": {
+      "org": "makeplane",
+      "url": "https://github.com/makeplane",
+      "verifiedBy": "website",
+      "publicRepos": 27,
+      "activeRepos": 12,
+      "totalStars": 64250,
+      "languages": [
+        "TypeScript",
+        "Python",
+        "Go Template",
+        "HCL",
+        "Shell"
+      ],
+      "topRepos": [
+        {
+          "name": "plane",
+          "url": "https://github.com/makeplane/plane",
+          "stars": 63782,
+          "description": "🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage.",
+          "language": "TypeScript",
+          "pushedAt": "2026-12-03T21:08:16Z"
+        },
+        {
+          "name": "plane-mcp-server",
+          "url": "https://github.com/makeplane/plane-mcp-server",
+          "stars": 381,
+          "description": "Plane's Official Model Context Protocol Server 🔌 ⌨️ 🔥",
+          "language": "Python",
+          "pushedAt": "2026-12-03T15:51:26Z"
+        },
+        {
+          "name": "helm-charts",
+          "url": "https://github.com/makeplane/helm-charts",
+          "stars": 22,
+          "description": "🚢 Official Helm charts of Plane: Modern Project Management Platform.",
+          "language": "Go Template",
+          "pushedAt": "2026-12-04T09:46:14Z"
+        },
+        {
+          "name": "plane-python-sdk",
+          "url": "https://github.com/makeplane/plane-python-sdk",
+          "stars": 18,
+          "description": "Python SDK for plane.so",
+          "language": "Python",
+          "pushedAt": "2026-12-02T13:21:40Z"
+        }
+      ],
+      "lastPush": "2026-12-04T11:32:46Z"
+    },
+    "Atlan": {
+      "org": "atlanhq",
+      "url": "https://github.com/atlanhq",
+      "verifiedBy": "website",
+      "publicRepos": 76,
+      "activeRepos": 19,
+      "totalStars": 155,
+      "languages": [
+        "Python",
+        "JavaScript",
+        "Java",
+        "Go",
+        "Ruby",
+        "TypeScript"
+      ],
+      "topRepos": [
+        {
+          "name": "agent-toolkit",
+          "url": "https://github.com/atlanhq/agent-toolkit",
+          "stars": 43,
+          "description": "Atlan AI Agent Toolkit",
+          "language": "Python",
+          "pushedAt": "2026-11-11T10:08:28Z"
+        },
+        {
+          "name": "application-sdk",
+          "url": "https://github.com/atlanhq/application-sdk",
+          "stars": 29,
+          "description": "Application SDK is a python library to build resilient applications on the Atlan platform",
+          "language": "Python",
+          "pushedAt": "2026-12-05T22:19:27Z"
+        },
+        {
+          "name": "argopm",
+          "url": "https://github.com/atlanhq/argopm",
+          "stars": 24,
+          "description": "Ship argo workflows in packages",
+          "language": "JavaScript",
+          "pushedAt": "2026-12-05T02:14:46Z"
+        },
+        {
+          "name": "atlan-python",
+          "url": "https://github.com/atlanhq/atlan-python",
+          "stars": 23,
+          "description": "Official Python SDK for the Atlan 💙",
+          "language": "Python",
+          "pushedAt": "2026-12-04T11:29:58Z"
+        }
+      ],
+      "lastPush": "2026-12-05T22:19:27Z"
+    },
+    "Rocketlane": null,
+    "Hevo Data": {
+      "org": "hevoio",
+      "url": "https://github.com/hevoio",
+      "verifiedBy": "website",
+      "publicRepos": 15,
+      "activeRepos": 6,
+      "totalStars": 24,
+      "languages": [
+        "Python",
+        "Go",
+        "JavaScript",
+        "AL"
+      ],
+      "topRepos": [
+        {
+          "name": "recoverable-kafka-producer",
+          "url": "https://github.com/hevoio/recoverable-kafka-producer",
+          "stars": 17,
+          "description": null,
+          "language": "Java",
+          "pushedAt": "2021-08-05T05:45:55Z"
+        },
+        {
+          "name": "collabcode",
+          "url": "https://github.com/hevoio/collabcode",
+          "stars": 5,
+          "description": null,
+          "language": "JavaScript",
+          "pushedAt": "2025-12-02T07:30:14Z"
+        },
+        {
+          "name": "hevo-airflow-provider",
+          "url": "https://github.com/hevoio/hevo-airflow-provider",
+          "stars": 1,
+          "description": "Hevo Airflow Provider",
+          "language": "Python",
+          "pushedAt": "2026-06-13T09:02:43Z"
+        },
+        {
+          "name": "maven-s3-wagon",
+          "url": "https://github.com/hevoio/maven-s3-wagon",
+          "stars": 1,
+          "description": null,
+          "language": "Java",
+          "pushedAt": "2022-07-15T21:11:22Z"
+        }
+      ],
+      "lastPush": "2026-11-19T10:51:48Z"
+    },
+    "Razorpay": {
+      "org": "razorpay",
+      "url": "https://github.com/razorpay",
+      "verifiedBy": "website",
+      "publicRepos": 181,
+      "activeRepos": 66,
+      "totalStars": 4087,
+      "languages": [
+        "PHP",
+        "Go",
+        "TypeScript",
+        "JavaScript",
+        "Java",
+        "Python"
+      ],
+      "topRepos": [
+        {
+          "name": "blade",
+          "url": "https://github.com/razorpay/blade",
+          "stars": 667,
+          "description": "Design System that powers Razorpay",
+          "language": "TypeScript",
+          "pushedAt": "2026-12-04T14:10:28Z"
+        },
+        {
+          "name": "slashdocs",
+          "url": "https://github.com/razorpay/slashdocs",
+          "stars": 430,
+          "description": "Give your agents the power to publish reviewable HTML documents. Self-hosted server + CLI + remote MCP; agents push, humans review with comments and versions.",
+          "language": "TypeScript",
+          "pushedAt": "2026-12-04T09:30:05Z"
+        },
+        {
+          "name": "ifsc",
+          "url": "https://github.com/razorpay/ifsc",
+          "stars": 399,
+          "description": ":bank: IFSC Codes Repository",
+          "language": "HTML",
+          "pushedAt": "2026-10-04T14:08:48Z"
+        },
+        {
+          "name": "go-financial",
+          "url": "https://github.com/razorpay/go-financial",
+          "stars": 320,
+          "description": "A go port of numpy-financial functions and more.",
+          "language": "Go",
+          "pushedAt": "2026-08-03T08:38:49Z"
+        }
+      ],
+      "lastPush": "2026-12-05T20:02:32Z"
+    },
+    "Zerodha": {
+      "org": "zerodha",
+      "url": "https://github.com/zerodha",
+      "verifiedBy": "manual",
+      "publicRepos": 52,
+      "activeRepos": 25,
+      "totalStars": 5573,
+      "languages": [
+        "Go",
+        "Python",
+        "HTML",
+        "Java",
+        "Rust",
+        "TypeScript"
+      ],
+      "topRepos": [
+        {
+          "name": "pykiteconnect",
+          "url": "https://github.com/zerodha/pykiteconnect",
+          "stars": 1341,
+          "description": "The official Python client library for the Kite Connect trading APIs",
+          "language": "Python",
+          "pushedAt": "2026-09-15T06:29:11Z"
+        },
+        {
+          "name": "dungbeetle",
+          "url": "https://github.com/zerodha/dungbeetle",
+          "stars": 1294,
+          "description": "A distributed job server built specifically for queuing and executing heavy SQL read jobs asynchronously. Separate out reporting layer from apps. MySQL, Postgres, ClickHouse.",
+          "language": "Go",
+          "pushedAt": "2026-11-03T10:06:05Z"
+        },
+        {
+          "name": "kiteconnectjs",
+          "url": "https://github.com/zerodha/kiteconnectjs",
+          "stars": 402,
+          "description": "The official typescript client library for the Kite Connect trading APIs",
+          "language": "TypeScript",
+          "pushedAt": "2026-07-23T12:11:05Z"
+        },
+        {
+          "name": "kite-mcp-server",
+          "url": "https://github.com/zerodha/kite-mcp-server",
+          "stars": 340,
+          "description": "Zerodha Kite MCP server",
+          "language": "Go",
+          "pushedAt": "2026-11-23T09:52:12Z"
+        }
+      ],
+      "lastPush": "2026-12-04T04:29:31Z"
+    },
+    "CRED": {
+      "org": "CRED-CLUB",
+      "url": "https://github.com/CRED-CLUB",
+      "verifiedBy": "website",
+      "publicRepos": 16,
+      "activeRepos": 2,
+      "totalStars": 4212,
+      "languages": [
+        "Go",
+        "Python"
+      ],
+      "topRepos": [
+        {
+          "name": "neopop-web",
+          "url": "https://github.com/CRED-CLUB/neopop-web",
+          "stars": 1031,
+          "description": "NeoPOP components library based on CRED's design system",
+          "language": "TypeScript",
+          "pushedAt": "2023-10-18T19:01:45Z"
+        },
+        {
+          "name": "synth-android",
+          "url": "https://github.com/CRED-CLUB/synth-android",
+          "stars": 1031,
+          "description": "Synth is CRED's inbuilt library for using Neumorphic components in your app.",
+          "language": "Kotlin",
+          "pushedAt": "2021-03-30T07:39:24Z"
+        },
+        {
+          "name": "synth-ios",
+          "url": "https://github.com/CRED-CLUB/synth-ios",
+          "stars": 536,
+          "description": "Synth is CRED's inbuilt library for using Neumorphic components in your app.",
+          "language": "Swift",
+          "pushedAt": "2022-07-03T11:41:09Z"
+        },
+        {
+          "name": "neopop-flutter",
+          "url": "https://github.com/CRED-CLUB/neopop-flutter",
+          "stars": 460,
+          "description": "NeoPOP is CRED's inbuilt library for using NeoPOP components in your app",
+          "language": "Dart",
+          "pushedAt": "2024-03-31T09:46:10Z"
+        }
+      ],
+      "lastPush": "2026-09-26T16:32:32Z"
+    },
+    "Cashfree Payments": {
+      "org": "cashfree",
+      "url": "https://github.com/cashfree",
+      "verifiedBy": "website",
+      "publicRepos": 77,
+      "activeRepos": 43,
+      "totalStars": 251,
+      "languages": [
+        "TypeScript",
+        "PHP",
+        "Java",
+        "JavaScript",
+        "Python",
+        "Swift"
+      ],
+      "topRepos": [
+        {
+          "name": "kafka-delayed-queue",
+          "url": "https://github.com/cashfree/kafka-delayed-queue",
+          "stars": 41,
+          "description": "Delayed Queue implementation over Kafka",
+          "language": "Java",
+          "pushedAt": "2024-06-28T13:17:58Z"
+        },
+        {
+          "name": "cashfree-pg-sdk-nodejs",
+          "url": "https://github.com/cashfree/cashfree-pg-sdk-nodejs",
+          "stars": 27,
+          "description": "Cashfree Nodejs Plugin",
+          "language": "TypeScript",
+          "pushedAt": "2026-11-23T09:22:19Z"
+        },
+        {
+          "name": "agent-skills",
+          "url": "https://github.com/cashfree/agent-skills",
+          "stars": 23,
+          "description": "Cashfree Agent Skills",
+          "language": "TypeScript",
+          "pushedAt": "2026-11-16T06:50:24Z"
+        },
+        {
+          "name": "agent-tools-js",
+          "url": "https://github.com/cashfree/agent-tools-js",
+          "stars": 17,
+          "description": "agent-tools-js",
+          "language": "TypeScript",
+          "pushedAt": "2026-07-09T10:29:24Z"
+        }
+      ],
+      "lastPush": "2026-11-25T08:25:39Z"
+    },
+    "Juspay": {
+      "org": "juspay",
+      "url": "https://github.com/juspay",
+      "verifiedBy": "website",
+      "publicRepos": 382,
+      "activeRepos": 84,
+      "totalStars": 51173,
+      "languages": [
+        "TypeScript",
+        "Rust",
+        "ReScript",
+        "Swift",
+        "Nix",
+        "Kotlin"
+      ],
+      "topRepos": [
+        {
+          "name": "hyperswitch",
+          "url": "https://github.com/juspay/hyperswitch",
+          "stars": 45969,
+          "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
+          "language": "Rust",
+          "pushedAt": "2026-12-05T18:26:31Z"
+        },
+        {
+          "name": "hyperswitch-prism",
+          "url": "https://github.com/juspay/hyperswitch-prism",
+          "stars": 1397,
+          "description": "One library | Many payment processors | Scale to multiple processors with few lines of code.",
+          "language": "Rust",
+          "pushedAt": "2026-12-05T20:42:39Z"
+        },
+        {
+          "name": "xyne-spaces",
+          "url": "https://github.com/juspay/xyne-spaces",
+          "stars": 837,
+          "description": "The AI Org-OS — a collaborative platform for humans and agents. Explore: https://spaces.xyne.ai",
+          "language": "TypeScript",
+          "pushedAt": "2026-12-05T18:58:58Z"
+        },
+        {
+          "name": "services-flake",
+          "url": "https://github.com/juspay/services-flake",
+          "stars": 786,
+          "description": "NixOS-like services for Nix flakes [maintainer=@shivaraj-bh,@srid]",
+          "language": "Nix",
+          "pushedAt": "2026-11-29T06:11:22Z"
+        }
+      ],
+      "lastPush": "2026-12-05T22:08:30Z"
+    },
+    "Setu": {
+      "org": "SetuHQ",
+      "url": "https://github.com/SetuHQ",
+      "verifiedBy": "website",
+      "publicRepos": 6,
+      "activeRepos": 0,
+      "totalStars": 0,
+      "languages": [],
+      "topRepos": [],
+      "lastPush": null
+    },
+    "smallcase": {
+      "org": "smallcase",
+      "url": "https://github.com/smallcase",
+      "verifiedBy": "website",
+      "publicRepos": 21,
+      "activeRepos": 11,
+      "totalStars": 258,
+      "languages": [
+        "TypeScript",
+        "Kotlin",
+        "Swift",
+        "Objective-C",
+        "Ruby",
+        "Go"
+      ],
+      "topRepos": [
+        {
+          "name": "react-native-simple-biometrics",
+          "url": "https://github.com/smallcase/react-native-simple-biometrics",
+          "stars": 231,
+          "description": "simple interface to verify user authenticity",
+          "language": "Kotlin",
+          "pushedAt": "2026-11-25T13:59:10Z"
+        },
+        {
+          "name": "sc-fe-bite",
+          "url": "https://github.com/smallcase/sc-fe-bite",
+          "stars": 8,
+          "description": "Babel Integrated typescript enabler",
+          "language": "TypeScript",
+          "pushedAt": "2026-12-03T13:58:02Z"
+        },
+        {
+          "name": "cdk-vpc-module",
+          "url": "https://github.com/smallcase/cdk-vpc-module",
+          "stars": 8,
+          "description": null,
+          "language": "TypeScript",
+          "pushedAt": "2026-12-03T08:30:26Z"
+        },
+        {
+          "name": "cdk-eks-cluster-module",
+          "url": "https://github.com/smallcase/cdk-eks-cluster-module",
+          "stars": 7,
+          "description": null,
+          "language": "TypeScript",
+          "pushedAt": "2026-11-26T08:20:32Z"
+        }
+      ],
+      "lastPush": "2026-12-03T13:58:02Z"
+    },
+    "Jar": null,
+    "Khatabook": {
+      "org": "khatabook",
+      "url": "https://github.com/khatabook",
+      "verifiedBy": "website",
+      "publicRepos": 0,
+      "activeRepos": 0,
+      "totalStars": 0,
+      "languages": [],
+      "topRepos": [],
+      "lastPush": null
+    },
+    "Zepto": {
+      "org": "zeptonow",
+      "url": "https://github.com/zeptonow",
+      "verifiedBy": "website",
+      "publicRepos": 22,
+      "activeRepos": 4,
+      "totalStars": 58,
+      "languages": [
+        "Kotlin",
+        "TypeScript",
+        "Shell"
+      ],
+      "topRepos": [
+        {
+          "name": "mcp",
+          "url": "https://github.com/zeptonow/mcp",
+          "stars": 58,
+          "description": "Your favourite quick commerce app, now available as a MCP 🚀",
+          "language": null,
+          "pushedAt": "2026-02-18T09:33:24Z"
+        },
+        {
+          "name": "lenz-android-native-sdk-public",
+          "url": "https://github.com/zeptonow/lenz-android-native-sdk-public",
+          "stars": 0,
+          "description": "This is lenz-android-native-sdk-public",
+          "language": "Kotlin",
+          "pushedAt": "2026-11-30T12:00:10Z"
+        },
+        {
+          "name": "lenz-public",
+          "url": "https://github.com/zeptonow/lenz-public",
+          "stars": 0,
+          "description": "This is lenz-public",
+          "language": "TypeScript",
+          "pushedAt": "2026-11-10T11:50:49Z"
+        },
+        {
+          "name": "public",
+          "url": "https://github.com/zeptonow/public",
+          "stars": 0,
+          "description": null,
+          "language": "Shell",
+          "pushedAt": "2026-01-27T11:50:04Z"
+        }
+      ],
+      "lastPush": "2026-11-30T12:00:10Z"
+    },
+    "Rapido": {
+      "org": "roppenlabs",
+      "url": "https://github.com/roppenlabs",
+      "verifiedBy": "website",
+      "publicRepos": 0,
+      "activeRepos": 0,
+      "totalStars": 0,
+      "languages": [],
+      "topRepos": [],
+      "lastPush": null
+    },
+    "Pocket FM": {
+      "org": "pocketfm",
+      "url": "https://github.com/pocketfm",
+      "verifiedBy": "website",
+      "publicRepos": 0,
+      "activeRepos": 0,
+      "totalStars": 0,
+      "languages": [],
+      "topRepos": [],
+      "lastPush": null
+    },
+    "Kuku FM": null,
+    "Ultrahuman": {
+      "org": "Ultrahuman-tech",
+      "url": "https://github.com/Ultrahuman-tech",
+      "verifiedBy": "website",
+      "publicRepos": 21,
+      "activeRepos": 3,
+      "totalStars": 2,
+      "languages": [
+        "Python",
+        "JavaScript"
+      ],
+      "topRepos": [
+        {
+          "name": "ppk2-mcp",
+          "url": "https://github.com/Ultrahuman-tech/ppk2-mcp",
+          "stars": 2,
+          "description": "MCP server for Nordic Semiconductor Power Profiler Kit II (PPK2) — 12 tools for current measurement and power profiling",
+          "language": "Python",
+          "pushedAt": "2026-11-19T12:02:04Z"
+        },
+        {
+          "name": "spacerace",
+          "url": "https://github.com/Ultrahuman-tech/spacerace",
+          "stars": 0,
+          "description": "GrowthHack Project",
+          "language": "JavaScript",
+          "pushedAt": "2026-11-19T12:11:49Z"
+        },
+        {
+          "name": "pulsefit-takehome",
+          "url": "https://github.com/Ultrahuman-tech/pulsefit-takehome",
+          "stars": 0,
+          "description": null,
+          "language": "Python",
+          "pushedAt": "2026-11-19T12:03:10Z"
+        }
+      ],
+      "lastPush": "2026-11-19T12:11:49Z"
+    },
+    "Apna": null,
+    "Spinny": {
+      "org": "Spinny-com",
+      "url": "https://github.com/Spinny-com",
+      "verifiedBy": "website",
+      "publicRepos": 0,
+      "activeRepos": 0,
+      "totalStars": 0,
+      "languages": [],
+      "topRepos": [],
+      "lastPush": null
+    },
+    "Scaler": {
+      "org": "scaleracademy",
+      "url": "https://github.com/scaleracademy",
+      "verifiedBy": "website",
+      "publicRepos": 134,
+      "activeRepos": 3,
+      "totalStars": 1180,
+      "languages": [
+        "HTML",
+        "Python"
+      ],
+      "topRepos": [
+        {
+          "name": "scaler-open-source-september-challenge",
+          "url": "https://github.com/scaleracademy/scaler-open-source-september-challenge",
+          "stars": 322,
+          "description": null,
+          "language": null,
+          "pushedAt": "2023-11-12T12:19:24Z"
+        },
+        {
+          "name": "open-source-projects",
+          "url": "https://github.com/scaleracademy/open-source-projects",
+          "stars": 137,
+          "description": "Scaler Academy Open Source Projects Hub",
+          "language": null,
+          "pushedAt": "2023-08-29T10:34:24Z"
+        },
+        {
+          "name": "MC-JS-BootCamp-09OCT2022",
+          "url": "https://github.com/scaleracademy/MC-JS-BootCamp-09OCT2022",
+          "stars": 47,
+          "description": null,
+          "language": "JavaScript",
+          "pushedAt": "2022-10-09T14:24:37Z"
+        },
+        {
+          "name": "FullStack-LLD-Notes",
+          "url": "https://github.com/scaleracademy/FullStack-LLD-Notes",
+          "stars": 45,
+          "description": null,
+          "language": null,
+          "pushedAt": "2024-01-15T14:19:24Z"
+        }
+      ],
+      "lastPush": "2026-11-07T09:16:45Z"
+    },
+    "Newton School": {
+      "org": "Newton-School",
+      "url": "https://github.com/Newton-School",
+      "verifiedBy": "website",
+      "publicRepos": 1157,
+      "activeRepos": 96,
+      "totalStars": 28,
+      "languages": [
+        "Jupyter Notebook",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Go",
+        "HTML"
+      ],
+      "topRepos": [
+        {
+          "name": "grauity",
+          "url": "https://github.com/Newton-School/grauity",
+          "stars": 20,
+          "description": "Design System for Newton School.",
+          "language": "TypeScript",
+          "pushedAt": "2026-11-16T07:10:18Z"
+        },
+        {
+          "name": "watchtower",
+          "url": "https://github.com/Newton-School/watchtower",
+          "stars": 3,
+          "description": "macOS-only Tauri Slack mention automation platform with Codex workflows",
+          "language": "TypeScript",
+          "pushedAt": "2026-11-21T20:23:48Z"
+        },
+        {
+          "name": "SKILLS",
+          "url": "https://github.com/Newton-School/SKILLS",
+          "stars": 2,
+          "description": null,
+          "language": "JavaScript",
+          "pushedAt": "2026-09-22T13:21:05Z"
+        },
+        {
+          "name": "AgentFlow",
+          "url": "https://github.com/Newton-School/AgentFlow",
+          "stars": 2,
+          "description": null,
+          "language": "Python",
+          "pushedAt": "2026-09-04T11:07:34Z"
+        }
+      ],
+      "lastPush": "2026-12-03T12:46:34Z"
+    },
+    "Skyroot Aerospace": null,
+    "Agnikul Cosmos": null,
+    "Pixxel": {
+      "org": "pixxelhq",
+      "url": "https://github.com/pixxelhq",
+      "verifiedBy": "website",
+      "publicRepos": 13,
+      "activeRepos": 5,
+      "totalStars": 17,
+      "languages": [
+        "Go",
+        "Jupyter Notebook",
+        "Ruby",
+        "Verilog"
+      ],
+      "topRepos": [
+        {
+          "name": "clay",
+          "url": "https://github.com/pixxelhq/clay",
+          "stars": 16,
+          "description": "Open-source framework for packaging ML models as deployable blocks",
+          "language": "Go",
+          "pushedAt": "2026-12-04T08:45:56Z"
+        },
+        {
+          "name": "hyperspectral-academy",
+          "url": "https://github.com/pixxelhq/hyperspectral-academy",
+          "stars": 1,
+          "description": null,
+          "language": "Jupyter Notebook",
+          "pushedAt": "2026-07-23T13:18:24Z"
+        },
+        {
+          "name": "homebrew-tap",
+          "url": "https://github.com/pixxelhq/homebrew-tap",
+          "stars": 0,
+          "description": "Homebrew formulae for Pixxel open-source tools",
+          "language": "Ruby",
+          "pushedAt": "2026-11-20T07:31:35Z"
+        },
+        {
+          "name": "VSCMG-sizing-power",
+          "url": "https://github.com/pixxelhq/VSCMG-sizing-power",
+          "stars": 0,
+          "description": "Using basilisk VSCMG state effector to verify if they can handle the guidance torques",
+          "language": null,
+          "pushedAt": "2026-11-12T12:42:20Z"
+        }
+      ],
+      "lastPush": "2026-12-04T08:45:56Z"
+    },
+    "Digantara": null,
+    "Exponent Energy": {
+      "org": "exponentenergy",
+      "url": "https://github.com/exponentenergy",
+      "verifiedBy": "website",
+      "publicRepos": 1,
+      "activeRepos": 0,
+      "totalStars": 0,
+      "languages": [],
+      "topRepos": [],
+      "lastPush": null
+    },
+    "Euler Motors": {
+      "org": "eulermotor",
+      "url": "https://github.com/eulermotor",
+      "verifiedBy": "website",
+      "publicRepos": 25,
+      "activeRepos": 1,
+      "totalStars": 0,
+      "languages": [],
+      "topRepos": [
+        {
+          "name": "TnV-GUI-Parser",
+          "url": "https://github.com/eulermotor/TnV-GUI-Parser",
+          "stars": 0,
+          "description": "This is the parser which is used by TnV to parse there vehicle test data, this parser is used by both 3W and 4W TnV on the daily basis.",
+          "language": null,
+          "pushedAt": "2026-06-09T11:53:08Z"
+        }
+      ],
+      "lastPush": "2026-06-09T11:53:08Z"
+    },
+    "CynLr": null,
+    "Classplus": {
+      "org": "XPrepOfficial",
+      "url": "https://github.com/XPrepOfficial",
+      "verifiedBy": "website",
+      "publicRepos": 0,
+      "activeRepos": 0,
+      "totalStars": 0,
+      "languages": [],
+      "topRepos": [],
+      "lastPush": null
+    },
+    "Seekho": null
+  }
+}

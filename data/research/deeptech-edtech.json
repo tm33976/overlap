@@ -1,0 +1,635 @@
+{
+  "batch": "deeptech-edtech",
+  "researchedAt": "2026-12-06",
+  "companies": [
+    {
+      "name": "Skyroot Aerospace",
+      "website": "https://www.skyroot.in",
+      "emailDomain": "skyroot.in",
+      "oneLiner": "Builds Vikram-series small-satellite launch vehicles; first Indian private company to reach orbit (July 2026).",
+      "hq": "Hyderabad",
+      "globalHq": null,
+      "founded": 2018,
+      "status": "private",
+      "stage": "Pre-Series C2 (May 2026)",
+      "headcount": "1,000+ (2026)",
+      "notes": "India's first space-tech unicorn: ~$60M pre-Series C2 co-led by Sherpalo Ventures and GIC at a $1.1B pre-money valuation (May 2026); ~$160M raised to date. Vikram-1 reached orbit on its maiden flight on 18 July 2026 (Mission Aagaman), India's first private orbital launch; Vikram-2 targeted for 2027; Reflect Orbital bought two launches (Oct 2026). Naga Bharath Daka is titled COO in 2026 press and in parts of skyroot.in, but 'Co-founder and CTO' elsewhere on the same About page. Company media/contact addresses use @skyroot.in.",
+      "sources": [
+        { "url": "https://www.skyroot.in/about-skyroot", "title": "About Skyroot (company site)", "supports": "founding year 2018, founders and titles, Hyderabad HQ, 1,000+ team, $160M raised at $1.1B valuation, Vikram-1 orbit on 18 Jul 2026" },
+        { "url": "https://techcrunch.com/2026/05/07/indias-first-space-tech-unicorn-emerges-as-skyroot-gears-up-for-orbital-launch/", "title": "India's first space tech unicorn emerges as Skyroot gears up for orbital launch (TechCrunch, May 2026)", "supports": "$60M round at $1.1B pre-money, founders ex-ISRO, Vikram-2 in 2027" },
+        { "url": "https://www.scconline.com/blog/post/2026/05/14/cam-advises-greenko-entity-skyroot-pre-series-c2-funding/", "title": "CAM advised Greenko founders' entity on Skyroot's pre-Series C2 (SCC Times, May 2026)", "supports": "round named pre-Series C2" },
+        { "url": "https://timesofindia.indiatimes.com/city/hyderabad/meet-the-rocket-boys-behind-mission-aagaman/articleshow/132495224.cms", "title": "Meet the Rocket Boys behind Mission Aagaman (Times of India, Jul 2026)", "supports": "founder education, ISRO roles, current responsibilities, Vikram-1 orbital launch" },
+        { "url": "https://www.fortuneindia.com/people/pawan-kumar-chandana-naga-bharath-daka", "title": "Pawan Kumar Chandana & Naga Bharath Daka (Fortune India 40 Under 40, 2026)", "supports": "current titles CEO/COO, 40 Under 40 recognition" },
+        { "url": "https://www.prnewswire.com/news-releases/skyroot-aerospace-completes-series-a-funding-to-become-the-most-affordable-on-demand-ride-to-space-on-the-planet-301325874.html", "title": "Skyroot Aerospace completes Series A funding (PR Newswire, 2021)", "supports": "corporate email domain skyroot.in" },
+        { "url": "https://www.reflectorbital.com/press/reflect-orbital-purchases-two-skyroot-launches", "title": "Reflect Orbital Purchases Two Skyroot Launches (Oct 2026)", "supports": "post-orbit commercial customer; skyroot.in media contact domain" }
+      ],
+      "founders": [
+        {
+          "name": "Pawan Kumar Chandana",
+          "role": "Co-founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Kharagpur (IIT Kharagpur)", "degree": "Dual Degree", "field": "Mechanical Engineering and Thermal Science", "endYear": 2012, "source": "https://timesofindia.indiatimes.com/city/hyderabad/meet-the-rocket-boys-behind-mission-aagaman/articleshow/132495224.cms" }
+          ],
+          "experience": [
+            { "company": "ISRO - Vikram Sarabhai Space Centre", "role": "Systems Engineer, S200 solid booster (GSLV Mk-III/LVM3)", "source": "https://timesofindia.indiatimes.com/city/hyderabad/meet-the-rocket-boys-behind-mission-aagaman/articleshow/132495224.cms" },
+            { "company": "ISRO", "role": "Deputy Project Manager, Small Satellite Launch Vehicle (SSLV)", "source": "https://timesofindia.indiatimes.com/city/hyderabad/meet-the-rocket-boys-behind-mission-aagaman/articleshow/132495224.cms" }
+          ],
+          "hometown": { "place": "Visakhapatnam, Andhra Pradesh", "source": "https://timesofindia.indiatimes.com/city/hyderabad/meet-the-rocket-boys-behind-mission-aagaman/articleshow/132495224.cms" },
+          "facts": [
+            { "text": "Led Skyroot to India's first private orbital launch: Vikram-1 reached orbit on its maiden flight on 18 July 2026 (Mission Aagaman).", "source": "https://timesofindia.indiatimes.com/city/hyderabad/meet-the-rocket-boys-behind-mission-aagaman/articleshow/132495224.cms" },
+            { "text": "Earned two innovation awards at ISRO while working on GSLV Mk-III and the SSLV programme.", "source": "https://timesofindia.indiatimes.com/city/hyderabad/meet-the-rocket-boys-behind-mission-aagaman/articleshow/132495224.cms" },
+            { "text": "Named to Fortune India's 40 Under 40 (2026) together with co-founder Naga Bharath Daka.", "source": "https://www.fortuneindia.com/people/pawan-kumar-chandana-naga-bharath-daka" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Naga Bharath Daka",
+          "role": "Co-founder & COO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Madras (IIT Madras)", "degree": "Dual Degree", "field": "Electrical Engineering; Microelectronics and VLSI Design", "endYear": null, "source": "https://timesofindia.indiatimes.com/city/hyderabad/meet-the-rocket-boys-behind-mission-aagaman/articleshow/132495224.cms" }
+          ],
+          "experience": [
+            { "company": "ISRO - Vikram Sarabhai Space Centre", "role": "Flight computer / avionics engineer", "source": "https://ianslive.in/pawan-chandana-bharath-daka-the-duo-behind-indias-historic-vikram-1-mission--20260718164257" },
+            { "company": "Xilinx", "role": null, "source": "https://timesofindia.indiatimes.com/city/hyderabad/meet-the-rocket-boys-behind-mission-aagaman/articleshow/132495224.cms" }
+          ],
+          "hometown": { "place": "Andhra Pradesh", "source": "https://timesofindia.indiatimes.com/city/hyderabad/meet-the-rocket-boys-behind-mission-aagaman/articleshow/132495224.cms" },
+          "facts": [
+            { "text": "At ISRO's VSSC he developed hardware and firmware for launch-vehicle onboard computers handling sequencing, navigation, guidance and control.", "source": "https://timesofindia.indiatimes.com/city/hyderabad/meet-the-rocket-boys-behind-mission-aagaman/articleshow/132495224.cms" },
+            { "text": "Was Pawan Chandana's colleague and flatmate at ISRO before they co-founded Skyroot in 2018.", "source": "https://timesofindia.indiatimes.com/city/hyderabad/meet-the-rocket-boys-behind-mission-aagaman/articleshow/132495224.cms" },
+            { "text": "Oversees avionics, guidance and navigation, mission operations and programme execution at Skyroot.", "source": "https://timesofindia.indiatimes.com/city/hyderabad/meet-the-rocket-boys-behind-mission-aagaman/articleshow/132495224.cms" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    },
+    {
+      "name": "Agnikul Cosmos",
+      "website": "https://agnikul.in",
+      "emailDomain": "agnikul.in",
+      "oneLiner": "Develops Agnibaan small-satellite launch vehicles using single-piece 3D-printed semi-cryogenic engines and a mobile launchpad.",
+      "hq": "Chennai",
+      "globalHq": null,
+      "founded": 2017,
+      "status": "private",
+      "stage": "Series C (Nov 2025; further tranche Mar 2026)",
+      "headcount": "200+ (2024)",
+      "notes": "Incorporated Dec 2017; incubated at IIT Madras (NCCRD) and headquartered at IIT Madras Research Park. Flew the Agnibaan SOrTeD suborbital demo on 30 May 2024 (first flight of a single-piece 3D-printed engine; first launch from a private Indian pad). Still pre-orbital as of late 2026: Mission-02 (orbital attempt plus first-stage recovery) targeted for early/H1 2027. Raised ~$17M at ~$500M valuation (Nov 2025); TIDCO invested Rs 25 crore (Mar 2026); ET (May 2026) reported talks for $50-75M more. Ex-ISRO chairman S. Somanath joined as board observer (Jul 2026). Company lists Prof. S. R. Chakravarthy as 'Co-founder and advisor' (PIB 2024 calls him Founding Advisor). Site contact addresses use @agnikul.in.",
+      "sources": [
+        { "url": "https://agnikul.in/llms-full.txt", "title": "Agnikul Cosmos - Full Reference (company-maintained, last verified Jul 2026)", "supports": "founders and titles incl. Chakravarthy, founding year, Chennai HQ, flight record, pre-orbital status, funding, board observer" },
+        { "url": "https://agnikul.in/", "title": "Agnikul Cosmos homepage", "supports": "IIT Madras Research Park address, @agnikul.in contact domain" },
+        { "url": "https://www.livemint.com/technology/agnikul-cosmos-agnibaan-sriharikota-mobile-launchpad-aerospace-isro-spacex-boeing-rocket-science-space-technology-11723980092198.html", "title": "Agnikul Cosmos: It's definitely rocket science (Mint, Aug 2024)", "supports": "Dec 2017 incorporation, 200+ employees, founder backgrounds" },
+        { "url": "https://www.moneycontrol.com/news/business/funding/chennai-based-agnikul-cosmos-raises-17-million-at-500-million-valuation-13690959.html", "title": "Agnikul Cosmos raises $17 million at $500 million valuation (Moneycontrol, Nov 2025)", "supports": "latest priced round and valuation" },
+        { "url": "https://m.economictimes.com/tech/startups/spacetech-firm-agnikul-eyes-50-75-million-at-flat-500-million-value/amp_articleshow/130996599.cms", "title": "Spacetech firm Agnikul eyes $50-75 million at flat $500 million value (ET, May 2026)", "supports": "Series C designation, TIDCO tranche Mar 2026, fundraising talks" },
+        { "url": "https://www.thehindubusinessline.com/news/science/agnikul-cosmos-bets-on-reusable-rockets-to-make-launches-on-demand-and-affordable-eyes-early-2027-for-mission-2/article71297966.ece", "title": "AgniKul bets on reusable rockets; eyes early 2027 for Mission 2 (BusinessLine, Aug 2026)", "supports": "Mission 2 timeline, current founder titles, Chennai office" },
+        { "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2022161&lang=2&reg=48", "title": "Agnikul launches World's First Rocket with Fully 3D Printed Engine (PIB, May 2024)", "supports": "30 May 2024 launch, Chakravarthy as Founding Advisor and NCCRD head" },
+        { "url": "https://www.business-standard.com/content/press-releases-ani/iit-madras-based-start-up-agnikul-cosmos-unveils-made-in-india-rocket-engine-at-dubai-121111201620_1.html", "title": "Agnikul unveils Agnilet at Dubai (ANI/NewsVoir press release, 2021)", "supports": "company boilerplate: founded 2017 by Srinath Ravichandran, Moin SPM and Prof. SR Chakravarthy" }
+      ],
+      "founders": [
+        {
+          "name": "Srinath Ravichandran",
+          "role": "Co-founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": "Chennai",
+          "education": [
+            { "school": "College of Engineering, Guindy (CEG), Anna University", "degree": null, "field": "Electrical Engineering", "endYear": 2006, "source": "https://www.livemint.com/technology/agnikul-cosmos-agnibaan-sriharikota-mobile-launchpad-aerospace-isro-spacex-boeing-rocket-science-space-technology-11723980092198.html" },
+            { "school": "Columbia University", "degree": "Master's", "field": "Financial Engineering", "endYear": 2009, "source": "https://www.financialexpress.com/business/news/the-big-idea-building-a-rocket/4385264/lite/" },
+            { "school": "University of California, Los Angeles (UCLA)", "degree": "Certificate", "field": "Aeronautical Engineering", "endYear": null, "source": "https://indianexpress.com/article/technology/science/rocket-boys-cricket-buddies-from-chennai-built-a-rocket-with-3d-printed-engine-9391535/" },
+            { "school": "University of Illinois Urbana-Champaign (UIUC)", "degree": null, "field": "Aerospace Engineering (master's programme; he says he did not complete it)", "endYear": null, "source": "https://www.livemint.com/technology/agnikul-cosmos-agnibaan-sriharikota-mobile-launchpad-aerospace-isro-spacex-boeing-rocket-science-space-technology-11723980092198.html" }
+          ],
+          "experience": [
+            { "company": "ABB", "role": null, "source": "https://www.livemint.com/technology/agnikul-cosmos-agnibaan-sriharikota-mobile-launchpad-aerospace-isro-spacex-boeing-rocket-science-space-technology-11723980092198.html" },
+            { "company": "AXA (US)", "role": "Senior Director, Portfolio Management/Investments", "source": "https://java-capital.medium.com/why-we-invested-in-agnikul-cosmos-bdd07e5e338c" },
+            { "company": "AIG", "role": "Assistant Director, Market Risk Management", "source": "https://java-capital.medium.com/why-we-invested-in-agnikul-cosmos-bdd07e5e338c" }
+          ],
+          "hometown": { "place": "Chennai, Tamil Nadu", "source": "https://indianexpress.com/article/technology/science/rocket-boys-cricket-buddies-from-chennai-built-a-rocket-with-3d-printed-engine-9391535/" },
+          "facts": [
+            { "text": "Describes himself as an electrical engineer turned Wall Street trader turned aerospace engineer.", "source": "https://www.gadgets360.com/science/features/agnikul-cosmos-tech-startup-srinath-ravichandran-co-founder-ceo-indian-startups-101-2598415" },
+            { "text": "Reached the semi-finals of NASA's 'Red Rover Goes to Mars' student project in Class 10.", "source": "https://www.financialexpress.com/business/news/the-big-idea-building-a-rocket/4385264/lite/" },
+            { "text": "Moved to Los Angeles in 2015 and lived within five miles of SpaceX's Hawthorne base to learn the industry before starting Agnikul.", "source": "https://www.financialexpress.com/business/news/the-big-idea-building-a-rocket/4385264/lite/" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Moin SPM",
+          "role": "Co-founder & COO",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": "Chennai",
+          "education": [
+            { "school": "Anna University", "degree": "B.E.", "field": "Aeronautical Engineering", "endYear": null, "source": "https://java-capital.medium.com/why-we-invested-in-agnikul-cosmos-bdd07e5e338c" },
+            { "school": "University of Newcastle (Australia)", "degree": "MBA", "field": "Aerospace Management", "endYear": null, "source": "https://java-capital.medium.com/why-we-invested-in-agnikul-cosmos-bdd07e5e338c" }
+          ],
+          "experience": [
+            { "company": "Gin Cosmetica", "role": "CEO", "source": "https://java-capital.medium.com/why-we-invested-in-agnikul-cosmos-bdd07e5e338c" }
+          ],
+          "hometown": { "place": "Chennai, Tamil Nadu", "source": "https://indianexpress.com/article/technology/science/rocket-boys-cricket-buddies-from-chennai-built-a-rocket-with-3d-printed-engine-9391535/" },
+          "facts": [
+            { "text": "Childhood 'gully cricket' friend of co-founder Srinath Ravichandran.", "source": "https://www.livemint.com/technology/agnikul-cosmos-agnibaan-sriharikota-mobile-launchpad-aerospace-isro-spacex-boeing-rocket-science-space-technology-11723980092198.html" },
+            { "text": "Built and ran a cosmetics contract-manufacturing business after his Australian MBA, before joining Agnikul.", "source": "https://www.livemint.com/technology/agnikul-cosmos-agnibaan-sriharikota-mobile-launchpad-aerospace-isro-spacex-boeing-rocket-science-space-technology-11723980092198.html" },
+            { "text": "Leads Agnikul's push to bring manufacturing in-house, e.g. the PROOF composite pressure-vessel facility opened in Sept 2026.", "source": "https://www.business-standard.com/companies/start-ups/agnikul-cosmos-opens-two-units-scales-infra-for-reusable-rockets-126090700943_1.html" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Satyanarayanan R. Chakravarthy",
+          "role": "Co-founder & advisor (Professor of Aerospace Engineering, IIT Madras)",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": "Chennai",
+          "education": [
+            { "school": "Indian Institute of Technology Madras (IIT Madras)", "degree": "B.Tech", "field": null, "endYear": 1991, "source": "https://www.weforum.org/people/satya-chakravarthy/" },
+            { "school": "Georgia Institute of Technology (Georgia Tech)", "degree": "M.S. and Ph.D.", "field": null, "endYear": null, "source": "https://www.weforum.org/people/satya-chakravarthy/" }
+          ],
+          "experience": [
+            { "company": "Georgia Institute of Technology", "role": "Postdoctoral researcher", "source": "https://www.weforum.org/people/satya-chakravarthy/" },
+            { "company": "IIT Madras", "role": "Professor of Aerospace Engineering (faculty since 1997)", "source": "https://www.weforum.org/people/satya-chakravarthy/" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Heads IIT Madras's National Centre for Combustion Research and Development (NCCRD), where Agnikul was incubated.", "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2022161&lang=2&reg=48" },
+            { "text": "Co-founder in at least six IIT Madras-incubated deep-tech startups, including ePlane, GalaxEye and Aerostrovilos.", "source": "https://www.moneycontrol.com/technology/meet-the-ex-wall-st-trader-ops-expert-and-iit-madras-professor-behind-agnikul-cosmos-article-12736479.html" },
+            { "text": "Founder of The ePlane Company, an electric-aviation startup focused on urban air mobility.", "source": "https://en.wikipedia.org/wiki/Satyanarayanan_Chakravarthy" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    },
+    {
+      "name": "Pixxel",
+      "website": "https://www.pixxel.space",
+      "emailDomain": "pixxel.space",
+      "oneLiner": "Builds and operates hyperspectral Earth-observation satellites plus Aurora analytics software; also manufactures satellites for others.",
+      "hq": "Bengaluru",
+      "globalHq": null,
+      "founded": 2019,
+      "status": "private",
+      "stage": "Series C (Sep 2026)",
+      "headcount": null,
+      "notes": "Closed a $100M Series C co-led by Temasek and Seraphim on 7 Sep 2026 (largest Indian space-tech round; $195M raised to date). Operates six Firefly hyperspectral satellites; contracts with NASA and the US NRO; selected to lead IN-SPACe's 12-satellite public-private EO constellation. Dual base in Bengaluru and Los Angeles (US commercial organisation). Media/staff addresses use @pixxel.space; the PR alias on Pixxel's support site uses pixxel.co.in.",
+      "sources": [
+        { "url": "https://www.pixxel.space/news/pixxel-raises-100-million-in-series-c-funding-to-build-the-infrastructure-for-a-changing-planet", "title": "Pixxel Raises $100 Million in Series C Funding (Pixxel, Sep 2026)", "supports": "Series C, total funding, Bengaluru/Los Angeles, Firefly constellation, NASA/NRO contracts, CEO title" },
+        { "url": "https://www.vccircle.com/temaseklondon-listed-seraphim-lead-spacetech-startup-pixxel-s-series-c", "title": "Temasek, Seraphim lead Pixxel's Series C (VCCircle, Sep 2026)", "supports": "Bengaluru HQ, founded 2019, founders" },
+        { "url": "https://www.moneycontrol.com/news/business/startup/pixxel-raises-100-million-from-temasek-seraphim-in-india-space-tech-s-biggest-round-14023917.html", "title": "Pixxel raises $100 million from Temasek, Seraphim (Moneycontrol, Sep 2026)", "supports": "founder titles CEO/CTO" },
+        { "url": "https://www.thenetworkcapital.com/p/pixxels-founders-on-building-the", "title": "Pixxel's Founders on Building the Global Planetary Infrastructure (Network Capital, Nov 2026)", "supports": "founders still CEO/CTO, BITS Pilani students, division of responsibilities" },
+        { "url": "https://www.livemint.com/companies/start-ups/how-this-student-startup-landed-in-a-space-accelerator-1565535908270.html", "title": "How this student startup landed in a space accelerator (Mint, Aug 2019)", "supports": "founder education, hometowns, Hyperloop India and nanosatellite projects, Techstars" },
+        { "url": "https://media-kit.pixxel.space/about", "title": "About | Pixxel Media Kit", "supports": "email domain pixxel.space" },
+        { "url": "https://support.pixxel.space/hc/en-us/articles/9564758477212-Get-in-touch-with-the-Public-Relations-PR-Team", "title": "Get in touch with the PR Team (Pixxel Support)", "supports": "PR alias on pixxel.co.in" }
+      ],
+      "founders": [
+        {
+          "name": "Awais Ahmed",
+          "role": "Founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": null,
+          "education": [
+            { "school": "Birla Institute of Technology and Science, Pilani (BITS Pilani)", "degree": "M.Sc.", "field": "Mathematics", "endYear": null, "source": "https://www.livemint.com/companies/start-ups/how-this-student-startup-landed-in-a-space-accelerator-1565535908270.html" }
+          ],
+          "experience": [
+            { "company": "Hyperloop India (BITS Pilani student team)", "role": "Founding member & engineering lead", "source": "https://www.iafastro.org/biographie/awais-ahmed.html" },
+            { "company": "BITS Pilani student nanosatellite project ('Ananth', with ISRO scientists)", "role": null, "source": "https://www.livemint.com/companies/start-ups/how-this-student-startup-landed-in-a-space-accelerator-1565535908270.html" }
+          ],
+          "hometown": { "place": "Aldur, Chikkamagaluru district, Karnataka", "source": "https://www.livemint.com/companies/start-ups/how-this-student-startup-landed-in-a-space-accelerator-1565535908270.html" },
+          "facts": [
+            { "text": "Named to MIT Technology Review's Innovators Under 35 (2023, Climate & Energy).", "source": "https://www.technologyreview.com/innovator/awais-ahmed/" },
+            { "text": "Founding member and engineering lead of Hyperloop India, a finalist at SpaceX's 2017 Hyperloop Pod Competition.", "source": "https://www.iafastro.org/biographie/awais-ahmed.html" },
+            { "text": "Validated early demand for hyperspectral data by cold-writing ~30 potential customers he found quoted in news stories and press releases.", "source": "https://www.thenetworkcapital.com/p/pixxels-founders-on-building-the" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Kshitij Khandelwal",
+          "role": "Co-founder & CTO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": "Bengaluru",
+          "education": [
+            { "school": "Birla Institute of Technology and Science, Pilani (BITS Pilani)", "degree": "Bachelor's", "field": "Electrical Engineering", "endYear": null, "source": "https://spacegeneration.org/mentors" }
+          ],
+          "experience": [
+            { "company": "Student Hyperloop pod team (BITS Pilani)", "role": null, "source": "https://www.thenetworkcapital.com/p/pixxels-founders-on-building-the" }
+          ],
+          "hometown": { "place": "Amrapur, Vidarbha region, Maharashtra", "source": "https://www.livemint.com/companies/start-ups/how-this-student-startup-landed-in-a-space-accelerator-1565535908270.html" },
+          "facts": [
+            { "text": "Co-founded Pixxel in the final year of his electrical engineering degree at BITS Pilani.", "source": "https://spacegeneration.org/mentors" },
+            { "text": "Leads Pixxel's space team, from mission engineering and payloads to production and image processing.", "source": "https://www.thenetworkcapital.com/p/pixxels-founders-on-building-the" },
+            { "text": "Targets building 50+ satellites a quarter by late 2028/early 2029 from new factories in India, Europe and the US.", "source": "https://www.thenetworkcapital.com/p/pixxels-founders-on-building-the" }
+          ],
+          "links": { "website": "https://kshitijkhandelwal.com/", "x": null, "github": null }
+        }
+      ]
+    },
+    {
+      "name": "Digantara",
+      "website": "https://www.digantara.co.in",
+      "emailDomain": "digantara.co.in",
+      "oneLiner": "Builds space-surveillance satellites, ground sensors and analytics to track orbital objects and support missile warning.",
+      "hq": "Bengaluru",
+      "globalHq": null,
+      "founded": 2020,
+      "status": "private",
+      "stage": "Series B (Dec 2025)",
+      "headcount": "~150 (2026)",
+      "notes": "Legal entity Digantara Research and Technologies Pvt Ltd (brand Digantara Industries). Founding year varies by source: the first entity was registered in 2018 (Forbes; Entrackr cites Dec 2018 filings), while the CEO dates inception to 2020. $50M Series B announced 16 Dec 2025 (Reliance Business Ventures largest cheque) at ~$200M post-money; in early talks (Nov 2026) to raise $150-200M over ~18 months, not closed. SCOT space-surveillance satellite launched Jan 2025. Singapore subsidiary (2022) and a separate US company, Zenith Space Technologies (Colorado), for US defence work. Company contact addresses use @digantara.co.in.",
+      "sources": [
+        { "url": "https://www.forbes.com/sites/meghamandavia/2026/07/09/meet-the-small-indian-firm-building-a-missile-tracking-system-for-space/", "title": "Meet The Small Indian Firm Building A Missile-Tracking System For Space (Forbes, Jul 2026)", "supports": "founders and roles, education, 2018 entity registration, Series B, Zenith Space Technologies, 30 Under 30 Asia" },
+        { "url": "https://india.entrepreneur.com/leadership/redefining-space-surveillance/503252", "title": "Redefining Space Surveillance (Entrepreneur India, Mar 2026)", "supports": "2020 inception per CEO, ~150 employees, three co-founders" },
+        { "url": "https://xpr.media/story/492597/digantara-raises-usd-50-million-to-advance-sovereign-space-intelligence/", "title": "Digantara Raises USD 50 Million (company press release, 16 Dec 2025)", "supports": "Series B amount and date" },
+        { "url": "https://entrackr.com/decoding/spacetech-startup-digantara-hits-200-mn-valuation-after-series-b-funding-11056913", "title": "Digantara hits $200 Mn valuation after Series B (Entrackr, Jan 2026)", "supports": "valuation, Reliance cheque, Dec 2018 founding per filings" },
+        { "url": "https://www.business-standard.com/companies/news/space-tech-firm-digantara-eyes-200-million-fundraise-expansion-in-us-126111801319_1.html", "title": "Space tech firm Digantara eyes $200 million fundraise (Business Standard, Nov 2026)", "supports": "status and fundraising talks as of Nov 2026, Bengaluru HQ, CEO title" },
+        { "url": "https://www.digantara.co.in/mission", "title": "Digantara - Mission (company site)", "supports": "Bengaluru HQ address, Singapore and Colorado Springs offices" },
+        { "url": "https://www.forbesindia.com/article/business/startups/how-indian-space-tech-startups-are-going-global-and-attracting-foreign-capital/2999531/1", "title": "How Indian space tech startups are going global (Forbes India, Oct 2026)", "supports": "Singapore subsidiary since 2022, US facility" },
+        { "url": "https://www.crunchbase.com/organization/digantara", "title": "Digantara - Crunchbase", "supports": "legal name; company contact email on digantara.co.in" }
+      ],
+      "founders": [
+        {
+          "name": "Anirudh Sharma",
+          "role": "Co-founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": "Bengaluru",
+          "education": [
+            { "school": "Lovely Professional University (LPU), Punjab", "degree": null, "field": "Computer Science", "endYear": null, "source": "https://www.forbes.com/sites/meghamandavia/2026/07/09/meet-the-small-indian-firm-building-a-missile-tracking-system-for-space/" }
+          ],
+          "experience": [],
+          "hometown": null,
+          "facts": [
+            { "text": "Dropped out of LPU in his third year to focus on space tech and defence, founding Digantara with two school friends.", "source": "https://timesofindia.indiatimes.com/technology/times-techies/managing-traffic-in-outer-space/articleshow/131339712.cms" },
+            { "text": "Says mountaineering trips in Himachal and Uttarakhand (2016-18), under clear night skies, sparked his fascination with space.", "source": "https://timesofindia.indiatimes.com/technology/times-techies/managing-traffic-in-outer-space/articleshow/131339712.cms" },
+            { "text": "Named to Forbes 30 Under 30 Asia (2025) along with co-founders Rahul Rawat and Tanveer Ahmed.", "source": "https://www.forbes.com/sites/meghamandavia/2026/07/09/meet-the-small-indian-firm-building-a-missile-tracking-system-for-space/" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Rahul Rawat",
+          "role": "Co-founder & COO",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": "Bengaluru",
+          "education": [
+            { "school": "Lovely Professional University (LPU), Punjab", "degree": null, "field": "Computer Science", "endYear": null, "source": "https://www.forbes.com/sites/meghamandavia/2026/07/09/meet-the-small-indian-firm-building-a-missile-tracking-system-for-space/" }
+          ],
+          "experience": [],
+          "hometown": null,
+          "facts": [
+            { "text": "Studied computer science at LPU with Anirudh Sharma and dropped out with him in early 2020 to pursue Digantara full-time.", "source": "https://www.forbes.com/sites/meghamandavia/2026/07/09/meet-the-small-indian-firm-building-a-missile-tracking-system-for-space/" },
+            { "text": "School friend of co-founders Anirudh Sharma and Tanveer Ahmed.", "source": "https://timesofindia.indiatimes.com/technology/times-techies/managing-traffic-in-outer-space/articleshow/131339712.cms" },
+            { "text": "Named to Forbes 30 Under 30 Asia (2025) with his co-founders.", "source": "https://www.forbes.com/sites/meghamandavia/2026/07/09/meet-the-small-indian-firm-building-a-missile-tracking-system-for-space/" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Tanveer Ahmed",
+          "role": "Co-founder & CTO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": "Bengaluru",
+          "education": [
+            { "school": "RV College of Engineering (RVCE), Bengaluru", "degree": null, "field": "Aerospace Engineering", "endYear": null, "source": "https://www.forbes.com/sites/meghamandavia/2026/07/09/meet-the-small-indian-firm-building-a-missile-tracking-system-for-space/" }
+          ],
+          "experience": [],
+          "hometown": null,
+          "facts": [
+            { "text": "Was involved in RV College of Engineering's student satellite programme, which inspired the co-founders to start their own.", "source": "https://www.forbes.com/sites/meghamandavia/2026/07/09/meet-the-small-indian-firm-building-a-missile-tracking-system-for-space/" },
+            { "text": "High-school friend of CEO Anirudh Sharma; joined the team in Bengaluru after completing his undergraduate degree.", "source": "https://www.forbes.com/sites/meghamandavia/2026/07/09/meet-the-small-indian-firm-building-a-missile-tracking-system-for-space/" },
+            { "text": "Named to Forbes 30 Under 30 Asia (2025) with his co-founders.", "source": "https://www.forbes.com/sites/meghamandavia/2026/07/09/meet-the-small-indian-firm-building-a-missile-tracking-system-for-space/" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    },
+    {
+      "name": "Exponent Energy",
+      "website": "https://www.exponent.energy",
+      "emailDomain": "exponent.energy",
+      "oneLiner": "Builds battery packs and a charging stack enabling 15-minute rapid charging for commercial EVs using standard LFP cells.",
+      "hq": "Bengaluru",
+      "globalHq": null,
+      "founded": 2020,
+      "status": "private",
+      "stage": "Series B2 (Jun 2026)",
+      "headcount": null,
+      "notes": "Founded by ex-Ather Energy executives. Raised Rs 200 crore (~$21M) Series B2/extension co-led by 360 ONE Asset and TDK Ventures (Jun 2026); ~$65.7M raised to date per the company. FOUNDER CHANGE: co-founder Sanjay Byalal Jagannath stepped out of his operational role into an advisory position (announced May 2026; decision taken Aug 2025); Moneycontrol describes it as an exit. Launched EV-financing arm Exponent One (Feb 2026). Website lists a partnerships address on @exponent.energy.",
+      "sources": [
+        { "url": "https://entrackr.com/news/exponent-energy-raises-200-cr-in-series-b2-round-led-by-360-one-asset-and-tdk-ventures-12020238", "title": "Exponent Energy raises Rs 200 Cr in Series B2 (Entrackr, Jun 2026)", "supports": "Series B2, founded 2020, founders, Bengaluru, total raised" },
+        { "url": "https://www.moneycontrol.com/news/business/startup/exponent-energy-raises-rs-200-crore-in-funding-round-led-by-360-one-asset-tdk-ventures-13945390.html", "title": "Exponent Energy raises Rs 200 crore (Moneycontrol, Jun 2026)", "supports": "commercial-EV focus, CEO quote, Jagannath exit, ex-Ather founders" },
+        { "url": "https://www.thehindubusinessline.com/companies/exponent-energy-co-founder-sanjay-jagannath-steps-down/article71028666.ece", "title": "Exponent Energy co-founder Sanjay Jagannath steps down, moves to advisory role (BusinessLine, May 2026)", "supports": "founder status change and timeline" },
+        { "url": "https://www.livemint.com/companies/start-ups/exponent-energy-raises-rs-200-crore-to-expand-ev-charging-network-11780980978982.html", "title": "Exponent Energy raises Rs 200 cr in Series B extension (Mint, Jun 2026)", "supports": "Exponent One subsidiary, FY25 financials, CEO title" },
+        { "url": "https://www.exponent.energy/", "title": "Exponent Energy homepage", "supports": "15-minute charging with regular LFP cells, @exponent.energy contact domain" },
+        { "url": "https://inc42.com/buzz/former-ather-execs-ev-startup-exponent-energy-raises-funds-from-yournest-others/", "title": "Former Ather Execs' EV Startup Exponent Energy Raises Funds (Inc42, 2021)", "supports": "founder backgrounds at Ather, IIT Madras, Chicago Booth, Unilever" }
+      ],
+      "founders": [
+        {
+          "name": "Arun Vinayak",
+          "role": "Co-founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Madras (IIT Madras)", "degree": null, "field": "Mechanical Engineering", "endYear": null, "source": "https://archive.factordaily.com/the-ather-340-450-journey/" }
+          ],
+          "experience": [
+            { "company": "Ather Energy", "role": "Founding Partner & Chief Product Officer", "source": "https://india.entrepreneur.com/news-and-trends/the-transformer-arun-vinayak-co-founder-and-ceo-exponent/469706" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Built his first go-kart in Class 10 at school in Bengaluru, scavenging parts from Shivajinagar scrapyards.", "source": "https://archive.factordaily.com/the-ather-340-450-journey/" },
+            { "text": "Was in IIT Madras's student Formula car team (Centre for Innovation), where he met Ather co-founder Swapnil Jain; the car raced at Hockenheim and Silverstone.", "source": "https://archive.factordaily.com/the-ather-340-450-journey/" },
+            { "text": "Joined Ather Energy as chief product officer in June 2014, while it was developing its first electric scooter.", "source": "https://archive.factordaily.com/the-ather-340-450-journey/" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Sanjay Byalal Jagannath",
+          "role": "Co-founder (moved to advisory role, 2026)",
+          "currentlyAtCompany": false,
+          "technical": false,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Madras (IIT Madras)", "degree": null, "field": null, "endYear": null, "source": "https://inc42.com/buzz/former-ather-execs-ev-startup-exponent-energy-raises-funds-from-yournest-others/" },
+            { "school": "University of Chicago Booth School of Business", "degree": null, "field": null, "endYear": null, "source": "https://inc42.com/buzz/former-ather-execs-ev-startup-exponent-energy-raises-funds-from-yournest-others/" }
+          ],
+          "experience": [
+            { "company": "Ather Energy", "role": "Hardware Strategic Sourcing & Cell Strategy Lead", "source": "https://inc42.com/buzz/former-ather-execs-ev-startup-exponent-energy-raises-funds-from-yournest-others/" },
+            { "company": "Unilever", "role": null, "source": "https://inc42.com/buzz/former-ather-execs-ev-startup-exponent-energy-raises-funds-from-yournest-others/" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Built much of Exponent's charging network, operations and finance functions in its early years.", "source": "https://www.thehindubusinessline.com/companies/exponent-energy-co-founder-sanjay-jagannath-steps-down/article71028666.ece" },
+            { "text": "Moved to an advisory role at Exponent in 2026 while exploring 'new directions and ideas'.", "source": "https://www.thehindubusinessline.com/companies/exponent-energy-co-founder-sanjay-jagannath-steps-down/article71028666.ece" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    },
+    {
+      "name": "Euler Motors",
+      "website": "https://www.eulermotors.com",
+      "emailDomain": "eulermotors.com",
+      "oneLiner": "Manufactures electric three- and four-wheeler cargo vehicles for last-mile logistics, with in-house batteries and electronics.",
+      "hq": "New Delhi",
+      "globalHq": null,
+      "founded": 2018,
+      "status": "private",
+      "stage": "Series E (Mar 2026)",
+      "headcount": null,
+      "notes": "Single founder (Saurav Kumar). Raised Rs 437.5 crore (~$47M) Series E led by Lightrock plus Rs 250 crore debt (Mar 2026); Hero MotoCorp is the largest shareholder (~34-37%); founder stake ~3.7% per Entrackr. FY26 revenue Rs 433 crore (Mint, Aug 2026). Founder says no IPO before profitability (EBITDA break-even targeted ~FY29). Factory in Palwal, Haryana. Contact page lists addresses on @eulermotors.com.",
+      "sources": [
+        { "url": "https://www.business-standard.com/companies/start-ups/euler-motors-raises-rs-437-crore-in-series-e-funding-round-126032401025_1.html", "title": "Euler Motors raises Rs 437 crore in Series E led by Lightrock (Business Standard, Mar 2026)", "supports": "Series E, founded 2018, founder title" },
+        { "url": "https://entrackr.com/decoding/euler-motors-founders-stake-falls-to-single-digits-after-fresh-funding-11728013", "title": "Euler Motors founder's stake falls to single digits (Entrackr, Apr 2026)", "supports": "shareholding, Delhi base, sole founder" },
+        { "url": "https://www.livemint.com/companies/news/after-athers-gain-heros-electric-cv-bet-begins-to-scale-11787222464832.html", "title": "After Ather's gain, Hero's electric CV bet begins to scale (Mint, Aug 2026)", "supports": "FY26 revenue, Palwal factory, in-house battery packs/BMS/VCU, founder still CEO" },
+        { "url": "https://inc42.com/startups/how-euler-motors-zoomed-in-on-electric-cargo-laid-out-its-growth-blueprint/", "title": "How Euler Motors zoomed in on electric cargo (Inc42, May 2026)", "supports": "IPO only after profitability" },
+        { "url": "https://www.eulermotors.com/contact-us", "title": "Euler Motors - Contact Us", "supports": "New Delhi address, @eulermotors.com contact domain" },
+        { "url": "https://yourstory.com/2019/10/ev-startup-euler-motors-china-entrepreneur", "title": "How a visit to China helped this entrepreneur shape his EV startup (YourStory, 2019)", "supports": "founder background, Yahoo/Moat, Cube26 sale, origin story" }
+      ],
+      "founders": [
+        {
+          "name": "Saurav Kumar",
+          "role": "Founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [
+            { "school": "Delhi College of Engineering (DCE, now Delhi Technological University)", "degree": null, "field": "Computer Science Engineering", "endYear": 2009, "source": "https://dtu.ac.in/modules/alumni/pages/fame.html" },
+            { "school": "Cornell University", "degree": "Master's", "field": "Computer Science (machine learning, computer vision, NLP)", "endYear": null, "source": "https://asiacleanenergyforum.adb.org/speakers/saurav-kumar/" }
+          ],
+          "experience": [
+            { "company": "INRIA (France)", "role": null, "source": "https://asiacleanenergyforum.adb.org/speakers/saurav-kumar/" },
+            { "company": "Yahoo", "role": null, "source": "https://yourstory.com/2019/10/ev-startup-euler-motors-china-entrepreneur" },
+            { "company": "Moat", "role": null, "source": "https://yourstory.com/2019/10/ev-startup-euler-motors-china-entrepreneur" },
+            { "company": "Cube26", "role": "Co-founder & CEO", "source": "https://dtu.ac.in/modules/alumni/pages/fame.html" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Previously co-founded Cube26, a mobile technology platform backed by Tiger Global and Flipkart that Paytm acquired in early 2018.", "source": "https://asiacleanenergyforum.adb.org/speakers/saurav-kumar/" },
+            { "text": "Got the idea for Euler on a China trip during his Cube26 days, after seeing the country's manufacturing prowess.", "source": "https://yourstory.com/2019/10/ev-startup-euler-motors-china-entrepreneur" },
+            { "text": "At Cornell he built a machine-learning/computer-vision system for autonomous underwater vehicles that was recognised by the US Office of Naval Research.", "source": "https://asiacleanenergyforum.adb.org/speakers/saurav-kumar/" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    },
+    {
+      "name": "CynLr",
+      "website": "https://www.cynlr.com",
+      "emailDomain": "cynlr.com",
+      "oneLiner": "Builds vision-guided robotic 'object intelligence' systems that learn to grasp and manipulate unfamiliar objects in factories.",
+      "hq": "Bengaluru",
+      "globalHq": null,
+      "founded": 2019,
+      "status": "private",
+      "stage": "Series A (Nov 2024)",
+      "headcount": null,
+      "notes": "CynLr = Cybernetics Laboratory; Crunchbase lists the legal entity as Vyuti Systems Pvt Ltd (the founders' 2015-19 vision-consulting firm). $10M Series A (Nov 2024, led by Pavestone and Athera Venture Partners); $15.2M raised to date. In Feb 2026 began raising a $40M+ round (part of ~$75M planned by 2028); no close reported as of Dec 2026. R&D centre in Prilly, Switzerland (Sept 2024) and a US office in Austin, Texas; WEF Technology Pioneer 2025. Titles have shifted: YourStory (2022) listed Nikhil as CEO and Gokul as CTO; 2024-26 sources describe Gokul as leading product/technology/brand and Nikhil as leading GTM, sales and investment. Careers address uses @cynlr.com.",
+      "sources": [
+        { "url": "https://www.therobotreport.com/cynlr-raises-series-a-funding-to-realize-robot-vision-for-universal-factory/", "title": "CynLr raises Series A funding (The Robot Report, Nov 2024)", "supports": "founders, founded 2019, Bengaluru, Series A, founder responsibilities" },
+        { "url": "https://www.cnbctv18.com/business/startup/robotics-startup-cynlr-eyes-75-million-dollars-fundraise-targets-break-even-before-2030-ipo-exclusive-ws-l-19851845.htm", "title": "Robotics startup CynLr eyes $75 million raise (CNBC-TV18, Feb 2026)", "supports": "2026 fundraising status, IPO not before 2030" },
+        { "url": "https://www.moneycontrol.com/technology/cynlrs-10-second-learning-robots-highlight-scale-up-challenge-in-deep-tech-robotics-article-13826169.html", "title": "CynLr showcases rapid-learning robots (Moneycontrol, Feb 2026)", "supports": "Bengaluru base, India/Switzerland R&D, US presence, WEF Technology Pioneer 2025" },
+        { "url": "https://www.specialeinvest.com/post/building-a-multi-home-indian-deep-tech-company-the-cynlr-playbook", "title": "Building a multi-home Indian deep tech company: the CynLr playbook (Speciale Invest)", "supports": "Bengaluru HQ, Swiss R&D (Sept 2024), Nikhil based in US" },
+        { "url": "https://yourstory.com/2022/05/cynlr-visual-object-intelligence-platform-industrial-robots-universal-factories", "title": "This visual object intelligence platform is making industrial robots smarter (YourStory, 2022)", "supports": "founder education, NI careers, Vyuti consulting firm, earlier titles" },
+        { "url": "https://www.cynlr.com/contact-us", "title": "Contact CynLr (company site)", "supports": "Bengaluru, Prilly (Switzerland) and Austin (US) addresses" },
+        { "url": "https://www.cynlr.com/careers", "title": "Careers at CynLr (company site)", "supports": "@cynlr.com email domain" },
+        { "url": "https://www.crunchbase.com/organization/cynlr", "title": "CynLr - Crunchbase", "supports": "legal entity name Vyuti Systems Pvt Ltd" }
+      ],
+      "founders": [
+        {
+          "name": "Gokul NA",
+          "role": "Co-founder (leads product design, technology & brand)",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [
+            { "school": "Amrita School of Engineering", "degree": "B.Tech", "field": null, "endYear": null, "source": "https://www.entrepreneurindia.com/techshow/gokul.php" }
+          ],
+          "experience": [
+            { "company": "National Instruments (NI)", "role": "Software Architect & Specialist (Vision, RF, Embedded)", "source": "https://www.entrepreneurindia.com/techshow/gokul.php" },
+            { "company": "Vyuti Systems", "role": "Co-founder", "source": "https://yourstory.com/2022/05/cynlr-visual-object-intelligence-platform-industrial-robots-universal-factories" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Designed 40+ machine-vision systems at National Instruments for automotive clients including Jaguar Land Rover.", "source": "https://www.entrepreneurindia.com/techshow/gokul.php" },
+            { "text": "Developed CynLr's CLX vision platform and CyRo robot, which use neuroscience-inspired methods to handle unfamiliar, transparent and reflective objects.", "source": "https://www.entrepreneurindia.com/techshow/gokul.php" },
+            { "text": "Argues robots must learn like babies, using a sensorimotor approach to see, touch and interpret objects in real time.", "source": "https://yourstory.com/2026/02/robots-that-learn-like-babies-capturing-moments-in-motion" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Nikhil Ramaswamy",
+          "role": "Co-founder (leads go-to-market, sales & investment)",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": "United States",
+          "education": [
+            { "school": "Birla Institute of Technology and Science, Pilani (BITS Pilani)", "degree": null, "field": "Electronics", "endYear": null, "source": "https://yourstory.com/2022/05/cynlr-visual-object-intelligence-platform-industrial-robots-universal-factories" }
+          ],
+          "experience": [
+            { "company": "National Instruments (NI)", "role": "Key Accounts Manager", "source": "https://www.expresscomputer.in/news/creating-smarter-industrial-robots-with-visual-intelligence-technology/77109/" },
+            { "company": "Vyuti Systems", "role": "Co-founder", "source": "https://yourstory.com/2022/05/cynlr-visual-object-intelligence-platform-industrial-robots-universal-factories" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "At National Instruments he managed key accounts such as GE, Honeywell and Bosch worth ~$1.5M in annual sales.", "source": "https://www.expresscomputer.in/news/creating-smarter-industrial-robots-with-visual-intelligence-technology/77109/" },
+            { "text": "Relocated to the US to lead CynLr's customer engagement and product strategy for American automotive and logistics customers.", "source": "https://www.specialeinvest.com/post/building-a-multi-home-indian-deep-tech-company-the-cynlr-playbook" },
+            { "text": "Member of Robotics 24/7's Executive Advisory Board (quoted in its MODEX 2026 preview).", "source": "https://www.robotics247.com/article/modex-2026-qa-robotics-leaders-on-supply-chain-automation-innovation" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    },
+    {
+      "name": "Classplus",
+      "website": "https://classplusapp.com",
+      "emailDomain": "classplus.co",
+      "oneLiner": "SaaS platform letting tutors and creators launch branded apps to sell courses; also owns test-prep platform Testbook.",
+      "hq": "Noida",
+      "globalHq": null,
+      "founded": 2018,
+      "status": "private",
+      "stage": "Series D (Mar 2022)",
+      "headcount": null,
+      "notes": "Operated by Bunch Microtechnologies Pvt Ltd; launched Jan 2018 after the founders' earlier edtech attempt (started 2015) closed in 2017. $70M Series D (Mar 2022) co-led by Alpha Wave and Tiger Global at ~$570-600M valuation; no priced round disclosed since. Holds a controlling stake in Testbook (Sept 2022), which drove ~64% of FY24 revenue. CEO said in Jan 2026 an IPO is being evaluated; no DRHP filing found as of Dec 2026. Founders also launched Polaris School of Technology (Bengaluru, 2024). The brief's classplus.co does not resolve as a website (main site is classplusapp.com), but it is the domain used in published contact addresses and has MX records; classplusapp.com has no MX.",
+      "sources": [
+        { "url": "https://techcrunch.com/2022/03/28/indias-classplus-raises-70-million-to-help-teachers-and-creators-expand-their-reach/", "title": "India's Classplus raises $70 million (TechCrunch, Mar 2022)", "supports": "Series D, Noida base" },
+        { "url": "https://www.business-standard.com/article/companies/noida-based-edtech-startup-classplus-raises-70-mn-in-fresh-funding-122032900294_1.html", "title": "Noida-based edtech startup Classplus raises $70 mn (Business Standard, Mar 2022)", "supports": "founded 2018 by Mukul Rustagi and Bhaswat Agarwal, ~$600M valuation" },
+        { "url": "https://www.vccircle.com/classplus-raises-70-mn-from-tiger-global-alpha-wave-others-at-600-mn-vln", "title": "Classplus raises $70 mn at $600 mn valuation (VCCircle, Mar 2022)", "supports": "legal entity Bunch Microtechnologies Pvt Ltd" },
+        { "url": "https://inc42.com/features/classplus-flips-its-edtech-playbook/", "title": "Classplus Flips Its Edtech Playbook From SaaS To Test Prep (Inc42, Jul 2025)", "supports": "Testbook acquisition and revenue mix" },
+        { "url": "https://www.livemint.com/companies/start-ups/mid-sized-indian-startups-earlier-ipos-private-fundingslows-11767682202092.html", "title": "Why India's mid-sized startups are choosing IPOs (Mint, Jan 2026)", "supports": "IPO under evaluation, Mukul Rustagi still co-founder & CEO" },
+        { "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/", "title": "Indian Startup IPO Tracker 2026 (Inc42, Nov 2026)", "supports": "Classplus not listed among DRHP filers" },
+        { "url": "https://classplusapp.com/contact", "title": "Classplus - Contact us (company site)", "supports": "Noida address, @classplus.co contact domain" },
+        { "url": "https://inc42.com/buzz/edtech-startup-classplus-opens-college-to-provide-offline-btech-courses/", "title": "Classplus opens college to provide offline BTech courses (Inc42, May 2024)", "supports": "Polaris School of Technology founded by both co-founders" }
+      ],
+      "founders": [
+        {
+          "name": "Mukul Rustagi",
+          "role": "Co-founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Roorkee (IIT Roorkee)", "degree": "B.Tech", "field": "Electrical, Electronics and Communications", "endYear": null, "source": "https://lvxventures.com/blogs/lvstartup-stories-classplus" }
+          ],
+          "experience": [
+            { "company": "Futures First", "role": "Financial Derivatives Analyst", "source": "https://india.entrepreneur.com/entrepreneurs/the-coaching-coaches/418639" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Met co-founder Bhaswat Agarwal at IIT-JEE coaching classes in 2007-08; the centre's abrupt shutdown and poor communication with parents later inspired Classplus.", "source": "https://lvxventures.com/blogs/lvstartup-stories-classplus" },
+            { "text": "Joined Futures First after graduating from IIT Roorkee in 2013; his first edtech venture with Bhaswat closed in 2017 before they started Classplus in 2018.", "source": "https://www.entrepreneurindia.com/2024/mukul-rustagi.php" },
+            { "text": "Co-founded Polaris School of Technology, a Bengaluru work-integrated B.Tech programme launched in 2024.", "source": "https://inc42.com/buzz/edtech-startup-classplus-opens-college-to-provide-offline-btech-courses/" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Bhaswat Agarwal",
+          "role": "Co-founder & COO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [
+            { "school": "Netaji Subhas Institute of Technology (NSIT, now NSUT), Delhi", "degree": "B.E.", "field": "Electronics and Communication", "endYear": null, "source": "https://lvxventures.com/blogs/lvstartup-stories-classplus" }
+          ],
+          "experience": [
+            { "company": "Microsoft", "role": "Technology Strategist", "source": "https://india.entrepreneur.com/entrepreneurs/the-coaching-coaches/418639" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "As COO, leads customer obsession, product and engineering at Classplus.", "source": "https://www.entrepreneurindia.com/startup/bhaswat.php" },
+            { "text": "Graduated from NSIT in 2013 and joined Microsoft before quitting to build an edtech venture with Mukul Rustagi.", "source": "https://india.entrepreneur.com/entrepreneurs/the-coaching-coaches/418639" },
+            { "text": "Co-founded Polaris School of Technology (Bengaluru, 2024) with Mukul Rustagi.", "source": "https://inc42.com/buzz/edtech-startup-classplus-opens-college-to-provide-offline-btech-courses/" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    },
+    {
+      "name": "Seekho",
+      "website": "https://seekho.in",
+      "emailDomain": "seekhoapp.com",
+      "oneLiner": "Subscription app of 3-5 minute vernacular learning videos on careers, money, business and technology.",
+      "hq": "Bengaluru",
+      "globalHq": null,
+      "founded": 2020,
+      "status": "private",
+      "stage": "Series B (Sep 2025)",
+      "headcount": null,
+      "notes": "DOMAIN MISMATCH: the brief listed seekho.ai, but that domain belongs to an unrelated Gurugram startup, Seekho.ai (Seekify Technologies Pvt Ltd; career-upskilling platform launched 2021 by Arihant Jain, Ajeet Singh Kushwaha and Divya Jain; $3M pre-Series A in 2022), which appears inactive (Tracxn lists its Singapore entity as deadpooled; seekho.ai did not respond and has no MX records). This record covers the well-known Bengaluru short-video learning app Seekho (seekho.in), whose published support address uses @seekhoapp.com. Started Aug 2020 (first app launched from Udaipur), later moved to Bengaluru. $28M Series B led by Bessemer (Sep 2025) at ~$180M valuation; ~$40M raised in total. FY25 revenue Rs 141.5 crore (12x YoY), loss Rs 39 crore.",
+      "sources": [
+        { "url": "https://seekho.in/team/", "title": "Meet the Seekho Team & Culture (company site)", "supports": "founders and titles, Aug 2020 start, Udaipur-to-Bengaluru move, IIT Kanpur, KukuFM, @seekhoapp.com address" },
+        { "url": "https://www.vccircle.com/bessemerventure-partner-leads-edtech-app-seekho-s-series-b", "title": "Bessemer Venture Partners leads Seekho's Series B (VCCircle, Sep 2025)", "supports": "Series B, founded 2020 by the three founders" },
+        { "url": "https://www.bvp.com/news/powering-indias-digital-learning-revolution-with-seekho", "title": "Powering India's digital learning revolution with Seekho (Bessemer, Sep 2025)", "supports": "founder titles CEO/COO/CTO" },
+        { "url": "https://entrackr.com/fintrackr/seekho-spends-rs-134-cr-on-advertising-for-rs-142-cr-revenue-in-fy25-11205187", "title": "Seekho spends Rs 134 Cr on advertising for Rs 142 Cr revenue in FY25 (Entrackr, Mar 2026)", "supports": "Bengaluru base, valuation, FY25 financials, founder shareholding" },
+        { "url": "https://openthemagazine.com/business/untold-160-rejections-no-revenue-and-a-bet-that-shouldnt-have-worked-the-untold-story-of-seekho", "title": "160 Rejections, No Revenue: The Untold Story of Seekho (Open, May 2026)", "supports": "founder backgrounds (Toppr, KukuFM, UPSC prelims, Jodhpur), early struggles" },
+        { "url": "https://www.freepressjournal.in/business/seekhoai-raises-3-mn-in-pre-series-a-funding", "title": "Seekho.ai raises $3 mn in pre-Series A funding (Free Press Journal, Mar 2022)", "supports": "seekho.ai is a separate company with different founders" },
+        { "url": "https://tracxn.com/d/companies/seekhoai/__Go3apaXMnrNc7vwvqurEC_5yEb228o7_w9KDQMGU6Jg", "title": "Seekho.ai company profile (Tracxn)", "supports": "Seekify Technologies legal entities; Singapore entity deadpooled" }
+      ],
+      "founders": [
+        {
+          "name": "Rohit Choudhary",
+          "role": "Co-founder & CEO",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Kanpur (IIT Kanpur)", "degree": null, "field": null, "endYear": null, "source": "https://seekho.in/team/" }
+          ],
+          "experience": [
+            { "company": "Toppr", "role": null, "source": "https://openthemagazine.com/business/untold-160-rejections-no-revenue-and-a-bet-that-shouldnt-have-worked-the-untold-story-of-seekho" },
+            { "company": "KukuFM", "role": null, "source": "https://openthemagazine.com/business/untold-160-rejections-no-revenue-and-a-bet-that-shouldnt-have-worked-the-untold-story-of-seekho" }
+          ],
+          "hometown": { "place": "Jodhpur, Rajasthan", "source": "https://openthemagazine.com/business/untold-160-rejections-no-revenue-and-a-bet-that-shouldnt-have-worked-the-untold-story-of-seekho" },
+          "facts": [
+            { "text": "Seekho faced ~160 investor rejections by early 2022 before its pivot to paid subscriptions took off.", "source": "https://openthemagazine.com/business/untold-160-rejections-no-revenue-and-a-bet-that-shouldnt-have-worked-the-untold-story-of-seekho" },
+            { "text": "Spotted the idea with his co-founders at KukuFM, seeing users seek practical, regional-language learning content.", "source": "https://seekho.in/team/" },
+            { "text": "Led Seekho to Rs 141.5 crore FY25 revenue (12x YoY) and a $28M Bessemer-led Series B in Sept 2025.", "source": "https://entrackr.com/fintrackr/seekho-spends-rs-134-cr-on-advertising-for-rs-142-cr-revenue-in-fy25-11205187" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Keertay Agarwal",
+          "role": "Co-founder & COO",
+          "currentlyAtCompany": true,
+          "technical": false,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Kanpur (IIT Kanpur)", "degree": null, "field": null, "endYear": null, "source": "https://seekho.in/team/" }
+          ],
+          "experience": [
+            { "company": "KukuFM", "role": null, "source": "https://openthemagazine.com/business/untold-160-rejections-no-revenue-and-a-bet-that-shouldnt-have-worked-the-untold-story-of-seekho" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Cleared the UPSC civil services prelims before stepping away to pursue the startup path.", "source": "https://openthemagazine.com/business/untold-160-rejections-no-revenue-and-a-bet-that-shouldnt-have-worked-the-untold-story-of-seekho" },
+            { "text": "Met Rohit Choudhary while preparing for the IIT entrance exam; credited with Seekho's content expertise.", "source": "https://seekho.in/team/" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        },
+        {
+          "name": "Yash Banwani",
+          "role": "Co-founder & CTO",
+          "currentlyAtCompany": true,
+          "technical": true,
+          "location": null,
+          "education": [
+            { "school": "Indian Institute of Technology Kanpur (IIT Kanpur)", "degree": null, "field": null, "endYear": null, "source": "https://seekho.in/team/" }
+          ],
+          "experience": [
+            { "company": "KukuFM", "role": null, "source": "https://openthemagazine.com/business/untold-160-rejections-no-revenue-and-a-bet-that-shouldnt-have-worked-the-untold-story-of-seekho" }
+          ],
+          "hometown": null,
+          "facts": [
+            { "text": "Lived in the same IIT Kanpur hostel as co-founders Rohit Choudhary and Keertay Agarwal; the three have been friends for 12+ years.", "source": "https://seekho.in/team/" },
+            { "text": "Worked in product/engineering roles at KukuFM with his co-founders; Seekho began as a side project alongside those jobs.", "source": "https://openthemagazine.com/business/untold-160-rejections-no-revenue-and-a-bet-that-shouldnt-have-worked-the-untold-story-of-seekho" }
+          ],
+          "links": { "website": null, "x": null, "github": null }
+        }
+      ]
+    }
+  ]
+}
