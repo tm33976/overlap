@@ -26,6 +26,7 @@ export type Person = {
   role: string;
   companyId: string;
   technical: boolean;
+  status: "current" | "former" | "unverified";
   current: boolean;
   location: string | null;
   education: Education[];

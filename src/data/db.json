@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-12-05T23:03:21.012Z",
+  "generatedAt": "2026-12-05T23:22:42.453Z",
   "companies": [
     {
       "id": "agnikul-cosmos",
@@ -2701,10 +2701,9 @@
         "checkedAt": "2026-12-05T22:05:32.854Z"
       },
       "fit": {
-        "score": 3,
+        "score": 2,
         "reasons": [
-          "Engineering-led product (Fintech)",
-          "Technical co-founder still in the company (Vaibhav Kalpe)"
+          "Engineering-led product (Fintech)"
         ]
       },
       "recommendable": true,
@@ -4919,11 +4918,10 @@
         "checkedAt": "2026-12-05T22:05:26.683Z"
       },
       "fit": {
-        "score": 4,
+        "score": 3,
         "reasons": [
           "Engineering-led product (Fintech)",
-          "11 actively maintained public repos",
-          "Technical co-founder still in the company (Rohan Gupta)"
+          "11 actively maintained public repos"
         ]
       },
       "recommendable": true,
@@ -5717,6 +5715,7 @@
       "role": "Co-founder & CEO",
       "companyId": "sarvam-ai",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -5845,6 +5844,7 @@
       "role": "Co-founder",
       "companyId": "sarvam-ai",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -5973,6 +5973,7 @@
       "role": "Co-founder & CEO",
       "companyId": "composio",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -6074,6 +6075,7 @@
       "role": "Co-founder & CTO",
       "companyId": "composio",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -6179,6 +6181,7 @@
       "role": "Founder & CEO",
       "companyId": "bolna",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -6286,6 +6289,7 @@
       "role": "Founder & CTO",
       "companyId": "bolna",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -6395,6 +6399,7 @@
       "role": "Co-founder & CEO",
       "companyId": "smallest-ai",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": "San Francisco",
       "education": [
@@ -6506,6 +6511,7 @@
       "role": "Co-founder & CTO",
       "companyId": "smallest-ai",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -6601,6 +6607,7 @@
       "role": "Co-founder & CEO",
       "companyId": "gnani-ai",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -6702,6 +6709,7 @@
       "role": "Co-founder & CTO",
       "companyId": "gnani-ai",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": "Bengaluru",
       "education": [
@@ -6819,6 +6827,7 @@
       "role": "Co-founder & Chief Product and Engineering Officer",
       "companyId": "gnani-ai",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [],
@@ -6889,6 +6898,7 @@
       "role": "Co-founder & CEO",
       "companyId": "atomicwork",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [],
@@ -6992,6 +7002,7 @@
       "role": "Co-founder & CTO",
       "companyId": "atomicwork",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [],
@@ -7083,6 +7094,7 @@
       "role": "Co-founder & Chief Designer",
       "companyId": "atomicwork",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [],
@@ -7170,6 +7182,7 @@
       "role": "Co-founder & CEO",
       "companyId": "neysa",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -7298,6 +7311,7 @@
       "role": "Co-founder & CTO",
       "companyId": "neysa",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [],
@@ -7385,6 +7399,7 @@
       "role": "Co-founder & CEO",
       "companyId": "qure-ai",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -7501,6 +7516,7 @@
       "role": "Co-founder (former Head of R&D)",
       "companyId": "qure-ai",
       "technical": true,
+      "status": "former",
       "current": false,
       "location": null,
       "education": [
@@ -7619,6 +7635,7 @@
       "role": "Founder & CEO",
       "companyId": "eka-care",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -7720,6 +7737,7 @@
       "role": "Co-founder & COO",
       "companyId": "eka-care",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [],
@@ -7813,6 +7831,7 @@
       "role": "Co-founder, Managing Director & CEO",
       "companyId": "zepto",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -7927,6 +7946,7 @@
       "role": "Co-founder, Whole-time Director & President - Technology and Product",
       "companyId": "zepto",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -8031,6 +8051,7 @@
       "role": "Co-founder & CEO",
       "companyId": "rapido",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -8132,6 +8153,7 @@
       "role": "Co-founder",
       "companyId": "rapido",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": "Bengaluru",
       "education": [
@@ -8233,6 +8255,7 @@
       "role": "Co-founder",
       "companyId": "rapido",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -8306,6 +8329,7 @@
       "role": "Co-founder & CEO",
       "companyId": "pocket-fm",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -8407,6 +8431,7 @@
       "role": "Co-founder & CTO",
       "companyId": "pocket-fm",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -8514,6 +8539,7 @@
       "role": "Co-founder (oversees product strategy and technology)",
       "companyId": "pocket-fm",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -8599,6 +8625,7 @@
       "role": "Co-founder, Chairperson, Managing Director & CEO",
       "companyId": "kuku-fm",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -8698,6 +8725,7 @@
       "role": "Co-founder, Whole-time Director & COO",
       "companyId": "kuku-fm",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -8785,6 +8813,7 @@
       "role": "Co-founder, Whole-time Director & CTPO",
       "companyId": "kuku-fm",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -8882,6 +8911,7 @@
       "role": "Founder & CEO",
       "companyId": "ultrahuman",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -8995,6 +9025,7 @@
       "role": "Co-founder & CTO",
       "companyId": "ultrahuman",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -9102,6 +9133,7 @@
       "role": "Founder & CEO",
       "companyId": "apna",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -9224,6 +9256,7 @@
       "role": "Co-founder & CEO",
       "companyId": "spinny",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -9335,6 +9368,7 @@
       "role": "Co-founder & CTO",
       "companyId": "spinny",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": "Gurugram",
       "education": [
@@ -9432,6 +9466,7 @@
       "role": "Co-founder (heads operations)",
       "companyId": "spinny",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -9523,6 +9558,7 @@
       "role": "Former co-founder (now founder of Furnishka)",
       "companyId": "spinny",
       "technical": false,
+      "status": "former",
       "current": false,
       "location": null,
       "education": [
@@ -9614,6 +9650,7 @@
       "role": "Co-founder",
       "companyId": "scaler",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -9719,6 +9756,7 @@
       "role": "Co-founder",
       "companyId": "scaler",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -9818,6 +9856,7 @@
       "role": "Co-founder & CEO",
       "companyId": "newton-school",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -9928,6 +9967,7 @@
       "role": "Co-founder",
       "companyId": "newton-school",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": "Bengaluru",
       "education": [
@@ -10035,6 +10075,7 @@
       "role": "Co-founder & CEO",
       "companyId": "skyroot-aerospace",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -10140,6 +10181,7 @@
       "role": "Co-founder & COO",
       "companyId": "skyroot-aerospace",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -10245,6 +10287,7 @@
       "role": "Co-founder & CEO",
       "companyId": "agnikul-cosmos",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": "Chennai",
       "education": [
@@ -10383,6 +10426,7 @@
       "role": "Co-founder & COO",
       "companyId": "agnikul-cosmos",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": "Chennai",
       "education": [
@@ -10463,6 +10507,7 @@
       "role": "Co-founder & advisor (Professor of Aerospace Engineering, IIT Madras)",
       "companyId": "agnikul-cosmos",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": "Chennai",
       "education": [
@@ -10573,6 +10618,7 @@
       "role": "Founder & CEO",
       "companyId": "pixxel",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -10678,6 +10724,7 @@
       "role": "Co-founder & CTO",
       "companyId": "pixxel",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": "Bengaluru",
       "education": [
@@ -10777,6 +10824,7 @@
       "role": "Co-founder & CEO",
       "companyId": "digantara",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": "Bengaluru",
       "education": [
@@ -10865,6 +10913,7 @@
       "role": "Co-founder & COO",
       "companyId": "digantara",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": "Bengaluru",
       "education": [
@@ -10953,6 +11002,7 @@
       "role": "Co-founder & CTO",
       "companyId": "digantara",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": "Bengaluru",
       "education": [
@@ -11041,6 +11091,7 @@
       "role": "Co-founder & CEO",
       "companyId": "exponent-energy",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -11136,6 +11187,7 @@
       "role": "Co-founder (moved to advisory role, 2026)",
       "companyId": "exponent-energy",
       "technical": false,
+      "status": "former",
       "current": false,
       "location": null,
       "education": [
@@ -11242,6 +11294,7 @@
       "role": "Founder & CEO",
       "companyId": "euler-motors",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -11364,6 +11417,7 @@
       "role": "Co-founder (leads product design, technology & brand)",
       "companyId": "cynlr",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -11437,6 +11491,7 @@
       "role": "Co-founder (leads go-to-market, sales & investment)",
       "companyId": "cynlr",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": "United States",
       "education": [
@@ -11538,6 +11593,7 @@
       "role": "Co-founder & CEO",
       "companyId": "classplus",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -11633,6 +11689,7 @@
       "role": "Co-founder & COO",
       "companyId": "classplus",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -11728,6 +11785,7 @@
       "role": "Co-founder & CEO",
       "companyId": "seekho",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -11833,6 +11891,7 @@
       "role": "Co-founder & COO",
       "companyId": "seekho",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -11924,6 +11983,7 @@
       "role": "Co-founder & CTO",
       "companyId": "seekho",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -12015,6 +12075,7 @@
       "role": "Co-founder & CEO",
       "companyId": "postman",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -12116,6 +12177,7 @@
       "role": "Co-founder & Field CTO",
       "companyId": "postman",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -12226,6 +12288,7 @@
       "role": "Co-founder & Head of Product",
       "companyId": "postman",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -12329,6 +12392,7 @@
       "role": "Co-founder & CEO",
       "companyId": "browserstack",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": "Mumbai",
       "education": [
@@ -12430,6 +12494,7 @@
       "role": "Co-founder & CTO",
       "companyId": "browserstack",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": "Mumbai",
       "education": [
@@ -12525,6 +12590,7 @@
       "role": "Co-founder & CEO",
       "companyId": "hasura",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": "San Francisco",
       "education": [
@@ -12620,6 +12686,7 @@
       "role": "Co-founder",
       "companyId": "hasura",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -12715,6 +12782,7 @@
       "role": "Co-founder & CEO (also CEO of Kite)",
       "companyId": "appsmith",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -12816,6 +12884,7 @@
       "role": "Co-founder & CTO (also CTO of Kite)",
       "companyId": "appsmith",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": "Bengaluru",
       "education": [
@@ -12929,6 +12998,7 @@
       "role": "Co-founder & CPO",
       "companyId": "appsmith",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [],
@@ -13016,6 +13086,7 @@
       "role": "Founder & CEO",
       "companyId": "tooljet",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [],
@@ -13101,6 +13172,7 @@
       "role": "Co-founder & CTO",
       "companyId": "tooljet",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [],
@@ -13175,6 +13247,7 @@
       "role": "Co-founder & CEO",
       "companyId": "signoz",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": "Bengaluru",
       "education": [
@@ -13270,6 +13343,7 @@
       "role": "Co-founder & CTO",
       "companyId": "signoz",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -13365,6 +13439,7 @@
       "role": "Co-founder & CEO",
       "companyId": "plane",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [],
@@ -13443,6 +13518,7 @@
       "role": "Co-founder & COO",
       "companyId": "plane",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": "London, UK",
       "education": [
@@ -13534,6 +13610,7 @@
       "role": "Co-founder & Co-CEO",
       "companyId": "atlan",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -13645,6 +13722,7 @@
       "role": "Co-founder & Co-CEO",
       "companyId": "atlan",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -13756,6 +13834,7 @@
       "role": "Co-founder & CEO",
       "companyId": "rocketlane",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [],
@@ -13847,6 +13926,7 @@
       "role": "Co-founder & CPO",
       "companyId": "rocketlane",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [],
@@ -13934,6 +14014,7 @@
       "role": "Co-founder & CTO",
       "companyId": "rocketlane",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [],
@@ -14021,6 +14102,7 @@
       "role": "Co-founder & CEO",
       "companyId": "hevo-data",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -14122,6 +14204,7 @@
       "role": "Co-founder (former CTO)",
       "companyId": "hevo-data",
       "technical": true,
+      "status": "former",
       "current": false,
       "location": null,
       "education": [],
@@ -14209,6 +14292,7 @@
       "role": "Co-founder & CEO (also Chairperson)",
       "companyId": "razorpay",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -14304,6 +14388,7 @@
       "role": "Co-founder & Managing Director",
       "companyId": "razorpay",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -14399,6 +14484,7 @@
       "role": "Founder & CEO",
       "companyId": "zerodha",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": "Bengaluru",
       "education": [
@@ -14494,6 +14580,7 @@
       "role": "Co-founder & CFO",
       "companyId": "zerodha",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": "Bengaluru",
       "education": [],
@@ -14579,6 +14666,7 @@
       "role": "Founder (former CEO); now Head of WhatsApp at Meta",
       "companyId": "cred",
       "technical": false,
+      "status": "former",
       "current": false,
       "location": null,
       "education": [
@@ -14701,6 +14789,7 @@
       "role": "Co-founder & CEO",
       "companyId": "cashfree-payments",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -14802,6 +14891,7 @@
       "role": "Co-founder",
       "companyId": "cashfree-payments",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -14899,6 +14989,7 @@
       "role": "Founder & CEO",
       "companyId": "juspay",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -15006,6 +15097,7 @@
       "role": "Co-founder & COO",
       "companyId": "juspay",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -15101,6 +15193,7 @@
       "role": "Co-founder & former CTO; now Co-founder & CEO, Hyperface",
       "companyId": "juspay",
       "technical": true,
+      "status": "former",
       "current": false,
       "location": null,
       "education": [],
@@ -15160,6 +15253,7 @@
       "role": "Co-founder (former CEO); now CEO, Reserve Bank Innovation Hub",
       "companyId": "setu",
       "technical": false,
+      "status": "former",
       "current": false,
       "location": null,
       "education": [
@@ -15289,6 +15383,7 @@
       "role": "Co-founder (formerly Chief Evangelist); stepped back from day-to-day role Jun 2026",
       "companyId": "setu",
       "technical": false,
+      "status": "former",
       "current": false,
       "location": null,
       "education": [
@@ -15412,6 +15507,7 @@
       "role": "Co-founder & CEO (Founder & CEO, CASE Platforms)",
       "companyId": "smallcase",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -15507,6 +15603,7 @@
       "role": "Co-founder & Chief Product Officer",
       "companyId": "smallcase",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -15611,7 +15708,8 @@
       "role": "Co-founder & CTO",
       "companyId": "smallcase",
       "technical": true,
-      "current": true,
+      "status": "unverified",
+      "current": false,
       "location": null,
       "education": [
         {
@@ -15706,6 +15804,7 @@
       "role": "Co-founder & CEO",
       "companyId": "jar",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [],
@@ -15775,6 +15874,7 @@
       "role": "Co-founder & Chief Product Officer",
       "companyId": "jar",
       "technical": true,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -15870,6 +15970,7 @@
       "role": "Co-founder & CEO",
       "companyId": "khatabook",
       "technical": false,
+      "status": "current",
       "current": true,
       "location": null,
       "education": [
@@ -15971,7 +16072,8 @@
       "role": "Co-founder (original creator of the Khatabook app)",
       "companyId": "khatabook",
       "technical": true,
-      "current": true,
+      "status": "unverified",
+      "current": false,
       "location": null,
       "education": [],
       "experience": [],
@@ -16045,6 +16147,7 @@
       "role": "Co-founder (former)",
       "companyId": "khatabook",
       "technical": false,
+      "status": "former",
       "current": false,
       "location": null,
       "education": [
@@ -16138,6 +16241,7 @@
       "role": "Co-founder (former)",
       "companyId": "khatabook",
       "technical": false,
+      "status": "former",
       "current": false,
       "location": "Bengaluru",
       "education": [
@@ -16223,7 +16327,7 @@
     "companies": 46,
     "recommendable": 44,
     "people": 106,
-    "currentFounders": 96,
+    "currentFounders": 94,
     "facts": 610,
     "sources": 447,
     "withEducation": 88,

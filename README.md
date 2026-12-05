@@ -15,7 +15,7 @@ Built by Tushar Mishra for the Proofr founding engineer assignment, using [Mappe
 | Mapped screen | Overlap |
 | --- | --- |
 | Add your background | CV upload (PDF, DOCX, TXT or pasted text) parsed in the browser, two personal questions, then an editable "what we read" fact sheet |
-| Find the right people | 96 founders still running 44 startups, ranked by shared school, employer, hometown, stack and sector, each with the reason it ranks |
+| Find the right people | 94 founders confirmed still running 44 startups, ranked by shared school, employer, hometown, stack and sector, each with the reason it ranks |
 | Profile view | Experience, education, sourced facts, the company's GitHub footprint, and the evidence behind each email guess |
 | Review and send | A grounded email per founder with tone and length controls and an optional open-source AI rewrite. A live truth check flags anything not backed by a fact. Test sends go only to you |
 | Track outreach | Pipeline board (To send, Sent, Replied, Meeting, Closed), follow-up reminders, follow-up drafts, notes, timeline, CSV export |

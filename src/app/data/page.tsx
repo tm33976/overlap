@@ -45,7 +45,9 @@ function Founder({ p }: { p: Person }) {
       <td className="py-2.5 pr-3">
         <p className="font-medium text-ink">{p.name}</p>
         <p className="text-xs text-muted">{p.role}</p>
-        {!p.current && <span className="mt-1 inline-block rounded bg-amber-50 px-1.5 py-0.5 text-[11px] text-amber-800">No longer at company</span>}
+        {p.status !== "current" && (
+          <span className="mt-1 inline-block rounded bg-amber-50 px-1.5 py-0.5 text-[11px] text-amber-800">{p.status === "former" ? "No longer at company" : "Current role unconfirmed"}</span>
+        )}
       </td>
       <td className="py-2.5 pr-3 text-xs text-slate-600">
         {p.education.map((e) => (

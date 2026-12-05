@@ -119,7 +119,9 @@ export function ProfilePanel({
             <li>
               <p className="font-medium text-ink">{person.role}</p>
               <p className="text-[13px] text-slate-600">
-                {company.name} {company.founded ? `· since ${company.founded}` : ""} {!person.current && <Badge tone="amber">No longer at company</Badge>}
+                {company.name} {company.founded ? `· since ${company.founded}` : ""}{" "}
+                {person.status === "former" && <Badge tone="amber">No longer at company</Badge>}
+                {person.status === "unverified" && <Badge tone="amber">Current role unconfirmed</Badge>}
               </p>
             </li>
             {person.experience.map((x) => (

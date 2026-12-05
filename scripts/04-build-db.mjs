@@ -110,6 +110,9 @@ for (const r of research) {
       ? { place: f.hometown.place, state: resolvePlace(f.hometown.place).state, source: f.hometown.source }
       : null;
     const candidates = rankCandidates(f.name, emailDomain, evidence, priors, smtp.results ?? {}, published).slice(0, 5);
+    // Research records an unconfirmed role as null; such founders are shown
+    // but never recommended.
+    const status = f.currentlyAtCompany === true ? "current" : f.currentlyAtCompany === false ? "former" : "unverified";
     const person = {
       id: pid,
       name: f.name,
@@ -117,7 +120,8 @@ for (const r of research) {
       role: f.role,
       companyId: id,
       technical: Boolean(f.technical),
-      current: f.currentlyAtCompany !== false,
+      status,
+      current: status === "current",
       location: f.location ?? null,
       education,
       experience,
