@@ -23,6 +23,13 @@ const FIELD_SHORT: Record<string, string> = {
   "AI & ML": "AI/ML",
 };
 
+const ADJECTIVE_ED = new Set([
+  "distributed", "automated", "decentralized", "decentralised", "containerized", "containerised", "integrated", "embedded",
+  "federated", "personalized", "personalised", "unified", "encrypted", "connected", "simulated", "supervised", "unsupervised",
+  "animated", "augmented", "curated", "dedicated", "advanced", "gamified", "managed", "hosted", "accelerated", "optimized",
+  "optimised", "customized", "customised", "specialized", "specialised", "localized", "localised", "virtualized", "sandboxed",
+]);
+
 const GROUP_NOUN: Record<string, string> = { IIT: "IITian", NIT: "NITian", IIIT: "IIIT student", IIM: "IIM student", DU: "DU student" };
 
 const pick = <T,>(options: T[], variant: number): T => options[((variant % options.length) + options.length) % options.length];
@@ -113,10 +120,11 @@ function connectionLine(r: Reason, input: ComposeInput, year: number, facts: Fac
       if (!mine || !theirs) return null;
       facts.push({ id: "them-school", text: r.theirFact, origin: "them", source: r.source });
       const noun = GROUP_NOUN[mine.group ?? ""] ?? `${mine.group} ${you}`;
+      const where = studying(profile, year) ? `I'm at ${mine.school}` : `I studied at ${mine.school}`;
       return pick(
         [
-          `As a fellow ${noun} (I'm at ${mine.school}), I noticed you studied at ${theirs.school}.`,
-          `I noticed you studied at ${theirs.school}; I'm at ${mine.school}, so I hoped a note from a fellow ${noun} would be welcome.`,
+          `As a fellow ${noun} (${where}), I noticed you studied at ${theirs.school}.`,
+          `I noticed you studied at ${theirs.school}; ${where}, so I hoped a note from a fellow ${noun} would be welcome.`,
         ],
         variant,
       );
@@ -204,7 +212,10 @@ function credibilityLine(input: ComposeInput, facts: FactRef[]): string | null {
     const first = rawFirst.toLowerCase();
     // CV bullets open with a capitalised verb ("Architected …"); subtitles are
     // sentence-cased noun phrases and hyphenated adjectives ("Self-hosted") are not verbs.
-    if (/^(Built|Wrote|Made|Led|Ran|Won|Shipped)$/.test(rawFirst) || /^[A-Z][a-z]+ed$/.test(rawFirst)) {
+    // "Distributed rate limiter" is an adjective, "Automated the deploys" a verb.
+    const second = desc.split(/\s+/)[1] ?? "";
+    const adjective = ADJECTIVE_ED.has(first) && !/^(a|an|the|my|our|their|its|this|these|\d)/i.test(second);
+    if (/^(Built|Wrote|Made|Led|Ran|Won|Shipped)$/.test(rawFirst) || (/^[A-Z][a-z]+ed$/.test(rawFirst) && !adjective)) {
       return `Recently I worked on ${project.name}: I ${lowerFirst(desc)}.`;
     }
     const noun = /^(a|an|the)$/.test(first) ? lowerFirst(desc) : `${article(first)} ${lowerFirst(desc)}`;

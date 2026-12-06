@@ -54,6 +54,7 @@ describe("roles in time", () => {
               const text = `${e.subject}\n${e.body}`;
               const bad = text.match(/\ba (?!uni|use|eu|one)[aeiou]\w*|\ban (?![aeiou]|hour|MBA|M\.)[b-df-hj-np-tv-z]\w*| {2,}| [.,;:!?]|\bundefined\b|\bnull\b/gi);
               if (bad) problems.push(`${label} · ${person.name} · ${tone}/${length}/${variant}: ${[...new Set(bad)].join(" | ")}`);
+              if (label === "graduate" && /I'm at |student at|graduating in/.test(text)) problems.push(`graduate written as a student · ${person.name} · ${tone}/${length}/${variant}`);
             }
           }
         }
@@ -74,6 +75,17 @@ describe("roles in time", () => {
     expect(thanks.body).toMatch(/taking the time to talk/);
     expect(thanks.subject).toBe("Re: Hello");
     for (const f of [nudge, reply, thanks]) expect(truthCheck(`${f.subject}\n${f.body}`, profile, person, company)).toEqual([]);
+  });
+
+  it("reads a project subtitle starting with an -ed adjective as a noun phrase", () => {
+    const base = sampleProfile();
+    const profile = { ...base, projects: [{ name: "RateKeeper", description: "Distributed rate limiter in Go with Redis; 300+ GitHub stars.", tech: ["Go", "Redis"] }], achievements: [] };
+    const person = db.people.find((p) => p.name === "Karan Vaidya")!;
+    const company = db.companies.find((c) => c.id === person.companyId)!;
+    const match = rankPeople(profile, db).find((m) => m.personId === person.id)!;
+    const bodies = [0, 1, 2].map((variant) => composeEmail({ profile, person, company, match, tone: "warm", length: "standard", variant }, 2026.9).body);
+    expect(bodies.join("\n")).not.toMatch(/I distributed/);
+    expect(bodies.some((b) => b.includes("RateKeeper, a distributed rate limiter"))).toBe(true);
   });
 
   it("reads only listed skills, not the .js in framework names", () => {
