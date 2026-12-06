@@ -70,3 +70,13 @@ Conventions: USD unless stated otherwise. EUR prices are converted at the [ECB r
 - **Guessing order for startup founders:** {first}@, then {f}{last}@, then {first}.{last}@. In each study the top three patterns cover roughly 69–83% of addresses (Hunter 73.6%, Sendburg 82.7%, Sales.co 80.6%, Reachium 68.7%).
 - **Catch-all domains limit guess-and-verify.** In Hunter's sample of 2,572 addresses, 38% of domains accepted all mail ([Hunter](https://hunter.io/email-verification-guide/accept-all-catch-all/)). Mail Exchange found 18.1% of 779,784 B2B addresses were on catch-all domains, measured Oct–Nov 2026 ([Mail Exchange](https://mailexchange.com/reviews/emailable-review/)). An SMTP check alone cannot confirm these addresses.
 - No format statistics published by Apollo were found.
+
+## 5. Web search APIs (for exact-match address searches)
+
+| API | Price | Free allowance | Notes | Source · checked |
+| --- | --- | --- | --- | --- |
+| **Brave Search API** (Search plan) | $5 per 1,000 requests, prepaid | $5 credit every month (≈ 1,000 requests) | 50 requests/s; attribution required for the free credit | [Brave pricing](https://api-dashboard.search.brave.com/documentation/pricing) · 7 Dec 2026 |
+| **Serper** (Google results) | ≈ $1.00 down to $0.30 per 1,000 with volume | Trial credits | Third-party Google SERP API | [websearchapi.space, prices checked 14 Nov 2026](https://websearchapi.space/blog/google-custom-search-api-pricing) · 7 Dec 2026 |
+| **Google Custom Search JSON API** | $5 per 1,000 (existing customers only) | 100 queries/day | Closed to new customers; discontinued on 1 Jan 2027 | [Google developers](https://developers.google.com/custom-search/v1/overview) · 7 Dec 2026 |
+
+This sample used 292 queries for 94 founders (≈ 3.1 per founder), so about 3,100 queries per 1,000 founders: ≈ $15.50 on Brave (≈ $10.50 after the monthly credit) or ≈ $1–3 on Serper.

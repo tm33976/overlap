@@ -8,7 +8,7 @@ Tool: https://overlap-proofr-seven.vercel.app · Database with sources: https://
 
 - Overlap is a working cold-email tool for students and early-career engineers who want to work at Indian startups. You upload a CV, see founders ranked by what you genuinely share with them, open a sourced profile for each, review a short email built only from true facts, test-send it to yourself, and track replies and follow-ups.
 - I built the database myself: 46 Indian startups I would want to work at, with 106 founders (94 confirmed still in role). It holds 610 facts from 447 distinct sources, every one linked to its source. Open data could not do this job: Wikidata lists founders for only 7 of the 143 companies I checked.
-- The founder-email pipeline ran on the whole sample. It covers DNS for all 46 mail domains, about 400 public pages checked within robots.txt, founders' own websites, and pattern priors calibrated on published research and on what I observed. Running it this way costs $0 per 1,000 founders. With a self-hosted SMTP mailbox check it costs about $5, and about $6–8 with a paid verifier for catch-all domains. All-in SaaS finders cost $19–65.
+- I went after the founder emails that are not on any listing page. The pipeline layers DNS, the company's own pages, contacts inside DNS records, exact-match web searches that a script re-checks on the live page, and Gravatar mailbox confirmation. **39 of the 94 founders now have a confirmed address (10 verified, 29 published, each with a proof link), and 28 more fit a format proven for their company.** It cost $0 here; at scale it is about $15–30 per 1,000 founders including a search API, an SMTP check and a catch-all verifier, against $19–65 for SaaS finders that give no proof.
 - It is frugal by design. There are no API keys, no paid models and no server database, and the CV never leaves the browser. Open-source models (on-device via WebGPU, or local Ollama) are optional extras, not dependencies.
 
 ## 1. Approach
@@ -30,6 +30,8 @@ My version targets Indian startups instead of investment banks. The user is a st
 | Profile view | "Why this person" with your fact next to theirs, experience, education, sourced facts, the company's verified GitHub footprint, and the evidence behind the email address. |
 | Review and send | One email per founder with tone, length and wording controls and an optional open-source AI rewrite. A live truth check runs alongside a "facts used" panel. Test sends go only to you. |
 | Track outreach | A pipeline (To send → Sent → Replied → Meeting → Closed), automatic follow-up reminders, one-click follow-up drafts, notes, a timeline and CSV export. |
+
+**Design as part of the product.** A cold-email tool asks for trust, so it should look considered. I gave Overlap an editorial identity: ink and warm paper with one saffron accent, a serif display face with italic emphasis, and monospace labels for data. The landing page's hero is not a stock image. It is a live diagram of what the sample CV shares with its top founder, computed by the real engine at build time, and the page shows real numbers from the email pipeline. The app keeps the same language: a dark ink sidebar, serif page titles, and status colours that mean the same thing everywhere.
 
 **From a minimal brief to a product.** I read Mapped's flow screen by screen and turned each screen into a requirement. Then I turned the brief's constraints into design decisions instead of treating them as limits:
 
@@ -66,34 +68,45 @@ I also wanted a spread of stage and sector rather than only unicorns: AI (Sarvam
 
 ## 3. Email-finding method
 
-The goal is not to "find an email". It is to find the most likely address and **say honestly how sure we are**. The pipeline below ran on all 46 companies:
+Founder addresses are almost never on a listing page, so I treated this as the hard problem it is. The goal is the right address **together with the evidence that proves it**, and an honest label when there is none. The pipeline ran on all 94 founders still in role.
 
-1. **Find the real mail domain.** It is often not the website domain. Zepto mails from `zepto.com`, Jar from `changejar.in`, and Seekho from `seekhoapp.com`; I found these in privacy policies and press releases.
-2. **DNS.** MX records show who hosts the mail: 38 domains use Google Workspace, 7 Microsoft 365, and 1 a Barracuda gateway. All 46 accept mail. SPF and DMARC records are stored too.
-3. **Learn the address format from public evidence.** I checked about 400 public pages (contact, privacy, terms, `security.txt`), respecting robots.txt and throttled to one request per second per site. One India-specific source works well here: the IT Rules 2021 require many platforms to publish a **Grievance Officer's name and email**, which reveals the format (`asha.rao@` means `{first}.{last}`). I only record the format, the source page and a masked example such as `a***.r**@`, never the address itself.
-4. **Founders' own websites.** Two founders publish their work address themselves (at Composio and Razorpay, both `{first}@`). That is the strongest evidence there is, and it also sets the format for their co-founders.
-5. **Rank the candidates.** Each founder gets up to 12 pattern candidates, ranked by priors. The priors start from Hunter's study of 12M+ addresses (49.9% of companies use `{first}@`), skewed toward small companies, and are then blended with the formats observed in this sample. Result: `{first}@` 53%, `{first}.{last}@` 15%, `{f}{last}@` 9%.
-6. **Verify.**
-   - *Done:* syntax, MX, provider, SPF and DMARC. A live "check domain" button sits on every profile.
-   - *Scripted, needs a server:* an SMTP mailbox check that sends `RCPT TO` with no message. It first probes a nonsense address to detect catch-all domains, where a "yes" means nothing. Port 25 is blocked on home ISPs, on Vercel and on most clouds; OVHcloud and Contabo VPSs (about $4.50–4.75 a month) leave it open. The script refuses to run when the port is blocked.
-   - *For what SMTP can't settle:* catch-all domains (18–38% of domains in published samples) go to a paid verifier that handles catch-alls.
-   - *Ground truth:* bounces from real sends feed back into each domain's format.
-7. **Label the confidence in the UI:** Published, Verified, Likely, Pattern guess, Risky or Invalid, each with a tooltip.
+**Result on this sample** (best address per founder):
 
-**On this sample:** 2 addresses are published by the founder, 8 are "likely" (they match a format the company publishes), and 96 are pattern guesses waiting for the SMTP step. The format is known for 6 of 46 domains. I would rather show "pattern guess" honestly than call an unverified address "found".
+| Status | Founders | What it means |
+| --- | --- | --- |
+| Verified | 10 | An independent service confirms that exact mailbox exists (a Gravatar account, which requires verifying the address). |
+| Published | 29 | Printed on a public page: the founder's own site or blog, a talk, a paper, a government filing, an app-store listing, or the company's own DNS. A script re-fetched every page and found the exact address on it. |
+| Likely | 28 | Fits the format that company's other confirmed addresses prove. |
+| Ranked guess | 27 | The best calibrated pattern; no evidence yet. |
 
-**What I deliberately did not do.** I did not scrape LinkedIn (its terms forbid it). I did not harvest emails from GitHub commits, which GitHub's Acceptable Use Policy forbids using for unsolicited email. I did not decode addresses hidden behind obfuscation (8 domains); I treat obfuscation as "do not harvest". I did not use Google or Microsoft account-enumeration endpoints. And I emailed nobody.
+So **39 of 94 founders (41%) have a confirmed address, and 67 (71%) have a confirmed address or a proven company format.** With DNS and company pages alone, the first version had 2 published, 8 likely and 84 guesses. Formats are now known for 30 of 46 domains, up from 6. Every address in the app shows its status, the reason and a link to the proof.
 
-**Cost per 1,000 founders** (vendor prices checked 6 Dec 2026):
+**The layers, cheapest first:**
+
+1. **Find the real mail domain.** It is often not the website domain. Zepto mails from `zepto.com`, Jar from `changejar.in` and Seekho from `seekhoapp.com`; privacy policies and press releases say so.
+2. **DNS.** MX records show who hosts the mail (38 domains on Google Workspace, 7 on Microsoft 365, 1 behind a Barracuda gateway); all 46 accept mail. SPF and DMARC are stored too.
+3. **The company's own pages.** About 400 public pages (contact, privacy, terms, `security.txt`), within robots.txt and throttled to one request a second per site. An India-specific source helps: the IT Rules 2021 make many platforms publish a Grievance Officer's name and email, which reveals the format. I keep only the format and a masked example.
+4. **Addresses inside DNS records.** Companies publish contacts about themselves in DMARC (`rua`, `ruf`), TLS-RPT and SOA records, and registrars publish RDAP contacts. One co-founder's own address sits in his company's DMARC record.
+5. **Founders' own websites.** Two founders list their work address on their personal site.
+6. **Exact-match web search.** For every founder I searched their name with their company and "email", plus their top candidate addresses in quotes: 292 queries for 94 founders, run by research agents. Founders turn out to print their address in places no listing covers: their own blog posts ("write to me at…"), podcast show notes, arXiv author blocks, event pages, app-store developer contacts, slide decks, a university page, press-release contacts, and government records (IN-SPACe space authorisations, a USPTO trademark filing, company filings with the Ministry of Corporate Affairs through public mirrors). The agents reported 44 hits. **A script then re-fetched every page** (robots.txt permitting; PDFs parsed) **and kept only exact matches: 33 confirmed.** Aggregator listings that don't say where an address came from (3) count only as format hints. Seven could not be re-confirmed (the page blocked bots or hid the address) and are not used, and one was on another domain and was rejected. Forum and blog posts listing guessed permutations were rejected outright.
+7. **Independent mailbox confirmation.** Gravatar requires an owner to verify an address before attaching an avatar, so a hit on the public avatar URL (hash lookup with `d=404`) proves the mailbox existed and its owner used it: 446 lookups for the top five candidates of every founder, **10 matches**. keys.openpgp.org only lists addresses their owners confirmed: 270 lookups, no matches, which is unsurprising for founders.
+8. **Learn each company's format from every confirmed address.** A founder's own address counts twice, a named staff address once, an aggregator hint once, and the heaviest format wins. At Smallest.ai the founders use `{first}@` while some staff use `{first}.{last}@`, so the founders' format wins for their co-founders. This step made 28 more founders "likely".
+9. **Rank what is left.** Up to 12 candidates per founder, ranked by priors that start from Hunter's study of 12M+ addresses (49.9% of companies use `{first}@`) and are blended with the formats this sample showed: `{first}@` 66%, `{first}.{last}@` 14%. The top five are kept.
+10. **SMTP mailbox check.** `scripts/05-smtp-verify.mjs` sends `RCPT TO` with no message, after first probing a nonsense address to detect catch-all domains, where a "yes" means nothing. It refuses to run when outbound port 25 is blocked, which it is on my home ISP (JioFiber), on Vercel and on most clouds. OVHcloud and Contabo VPSs (about $4.50–4.75 a month) leave it open. Catch-all domains (18–38% of domains in published samples) would go to a catch-all-aware verifier, and bounces from real sends would feed back into each domain's format.
+
+**What I deliberately did not do.** I did not scrape LinkedIn (its terms forbid it). I did not harvest emails from GitHub commits, which GitHub's Acceptable Use Policy forbids using for unsolicited email. I did not decode addresses a site deliberately hides (Cloudflare email protection on 8 domains), even when a research agent had read one. I did not use Google or Microsoft account-enumeration tricks (login or password-reset probes), and I used no data brokers. I emailed nobody.
+
+**Cost per 1,000 founders** (vendor prices checked 6–7 Dec 2026):
 
 | Approach | Per 1,000 founders | How |
 | --- | --- | --- |
-| This pipeline, as run | $0 | DNS, public pages, founders' sites and GitHub are all free. Gives published, likely or guess. |
+| This pipeline, as run | $0 | DNS, public pages, founders' sites, Gravatar, OpenPGP and the re-check script are free; the searches ran through free tools. |
+| + web search through an API, at scale | ≈ $3–16 | About 3.1 queries per founder. Brave Search API is $5 per 1k requests with $5 free every month; Serper is about $1 per 1k. Google's Custom Search API is closed to new customers and ends on 1 Jan 2027. |
 | + own SMTP check | ≈ $5 (≈ $0.02 at volume) | One VPS month (OVHcloud VPS-1 at $4.54, or Contabo at about $4.75). About 3,500 probes take roughly 2.5 hours at 25 per minute, and one box can do about 1M probes a month. |
 | + verifier for catch-alls | ≈ $6–8 | About 300 unresolved addresses through a catch-all-aware verifier (Bouncer at $8 per 1k, $4 at volume) or Reoon ($1.19 per 1k). |
-| All-in SaaS finder | $19–65 | Icypeas $19 per 1k found, Hunter $24.50–49, Snov.io $39, Apollo $26–65 (unconfirmed). Catch-alls still need verifying. |
+| All-in SaaS finder | $19–65 | Icypeas $19 per 1k found, Hunter $24.50–49, Snov.io $39, Apollo $26–65 (unconfirmed). They bill per address found, give no proof, and catch-alls still need verifying. |
 
-The biggest real cost at scale is not verification but **research time**: identifying founders and their backgrounds. With model-assisted extraction and about two minutes of human review per company, 1,000 founders (roughly 400 companies) is about 13 hours of review.
+So the full stack, with search, SMTP and a verifier, lands at roughly **$15–30 per 1,000 founders**: at or below the cheapest SaaS finder, and every address comes with its evidence. The biggest real cost at scale is still **research time** for founder backgrounds. With model-assisted extraction and about two minutes of human review per company, 1,000 founders (roughly 400 companies) is about 13 hours.
 
 **Compliance.** Founder records are professional, public business information kept with sources. Outreach would be one-to-one, user-reviewed and relevant, with an easy opt-out. A removal contact is on the data page, which fits the spirit of India's DPDP Act (purpose limitation and the right to erasure).
 
@@ -137,13 +150,13 @@ Subjects follow Mapped's format ("IIT Bombay connection | CS student interested 
 
 ## 5. Tools and AI used
 
-- **Cursor with Claude (agentic coding).** I used it for architecture, implementation, refactoring and tests. I also ran parallel research agents (founder research in five batches, plus vendor pricing) under strict instructions: source every fact, use no LinkedIn, collect no personal data. I reviewed and spot-checked their outputs.
+- **Cursor with Claude (agentic coding).** I used it for architecture, implementation, refactoring and tests. I also ran parallel research agents (founder research in five batches, web searches for founder addresses in four batches, and vendor pricing) under strict instructions: source every fact, use no LinkedIn, collect no personal data, and report the exact page and snippet. I spot-checked their outputs, and for addresses a script re-checks every reported page, so nothing rests on an agent's word.
 - **Open-source models inside the product (optional).**
   - WebLLM runs Qwen2.5-1.5B or 0.5B (Apache-2.0) or Phi-4-mini (MIT) in the browser on WebGPU.
   - Ollama runs any local model (default `phi4-mini`).
   - They do two jobs: rewriting drafts, and filling gaps in CV extraction, where model output is only kept if the fact appears in the CV text.
   - Only permissively licensed models are offered, so "open source" holds.
-- **Free data tools and APIs:** Wikidata SPARQL, the Wikipedia API, the GitHub REST API, DNS, and Ethereal (a free SMTP test inbox).
+- **Free data tools and APIs:** Wikidata SPARQL, the Wikipedia API, the GitHub REST API, DNS, RDAP, Gravatar's public avatar endpoint, keys.openpgp.org, and Ethereal (a free SMTP test inbox).
 - **Free libraries:** unpdf and fflate (in-browser PDF and DOCX parsing), Nodemailer, Zustand, Vitest.
 - **No paid APIs, and no keys in the repository.** Optional SMTP and Ollama settings live in `.env.local`, which is git-ignored.
 
@@ -166,7 +179,8 @@ Vercel (free tier)
 
 Offline pipeline (Node 24 scripts, cached HTTP)
   seed → Wikidata check → research JSON → email intel (DNS + public pages + founders' sites)
-       → GitHub footprint → curation → src/data/db.json  (+ optional SMTP check on a VPS)
+       → GitHub footprint → DNS contacts, Gravatar, OpenPGP → web evidence (re-checked)
+       → curation → src/data/db.json  (+ optional SMTP check on a VPS)
 ```
 
 **Why this stack.**
@@ -187,18 +201,18 @@ Tests cover the parser (including a small-caps PDF regression), the ranking and 
 - The database is a static file, so there is no database server.
 - Test sends use Ethereal, which is free. Optionally, users can send from their own mailbox over SMTP.
 - No paid models: the default is rule-based, and the optional models run on the user's GPU or machine.
-- The only optional spend is a $4.54-a-month VPS for SMTP mailbox checks.
+- The only optional spends are a $4.54-a-month VPS for SMTP mailbox checks and, past Brave's free monthly credit, a search API at about $5 per 1,000 queries.
 
 **At scale (say 50,000 users and 5,000 founders, refreshed monthly):**
 
 - **Hosting** stays cheap because the heavy work runs in users' browsers. A static DB on a CDN plus light APIs fits in about $20–50 a month.
 - **Sending** happens from each user's own Gmail or Outlook via OAuth. The volume is theirs and costs us $0, which is also better for deliverability.
-- **Data refresh** for 5,000 founders costs about $30–40 in verification, model-assisted extraction (a self-hosted open model on a rented GPU for a few hours costs a few dollars), and about 13 hours of review per 1,000 new founders. That review time is the real cost line.
+- **Data refresh** for 5,000 founders costs about $50–100 in search and verification (only unconfirmed founders need searching again), model-assisted extraction (a self-hosted open model on a rented GPU for a few hours costs a few dollars), and about 13 hours of review per 1,000 new founders. That review time is the real cost line.
 - **A user database** (accounts, sync, shared opt-out list) on managed Postgres runs $0–25 a month at this size.
 
 ## 8. Limitations and trade-offs
 
-- **Most addresses are still pattern guesses.** The SMTP step is built but cannot run from my network or from Vercel (port 25). Catch-all domains need a paid verifier. I chose to label confidence honestly rather than overstate it.
+- **27 founders still have only a ranked guess.** They are mostly at companies whose founders keep a low public profile and whose format nothing confirms yet. The SMTP step is built but cannot run from my home network or from Vercel (port 25 is blocked), and catch-all domains would still need a paid verifier. "Published" also means "printed somewhere public", which can go stale; Gravatar confirms an address existed, not that it is read daily. I label each case honestly rather than overstate it.
 - **Depth over breadth.** 46 companies is small next to Mapped's 20,000 bankers. I chose 106 founders with sourced backgrounds over thousands of thin rows, because a match is only as good as the facts behind it. The pipeline is built to grow.
 - **Public data is uneven.** Hometowns are known for 21 of 106 founders, so some founders only match on stack or sector. Early-stage founders have thinner public trails than famous ones.
 - **CV parsing is rule-based.** It handles common Indian CV formats, including LaTeX small caps. It does not handle two-column layouts well, and scanned PDFs cannot be read (no OCR). The editable fact sheet and the optional AI gap-fill cover these cases.

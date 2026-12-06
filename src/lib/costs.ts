@@ -8,7 +8,12 @@ export const COSTS: CostRow[] = [
   {
     approach: "This pipeline, as run here",
     perThousand: "$0",
-    notes: "DNS, robots-aware page checks, founders' own sites, GitHub API and calibrated pattern ranking. Gives published / likely / guess, not mailbox-verified.",
+    notes: "DNS and DNS-published contacts, robots-aware page checks, founders' own sites, exact-match web search with a scripted re-check of every hit, Gravatar and OpenPGP lookups, calibrated ranking. Searches ran through free tools.",
+  },
+  {
+    approach: "+ web search through an API, at scale",
+    perThousand: "≈ $3–16",
+    notes: "About 3.1 queries per founder (292 for these 94). Brave Search API is $5 per 1k requests with $5 free every month (≈ 320 founders); Serper is about $1 per 1k. Google's Custom Search API is closed to new customers and ends on 1 Jan 2027.",
   },
   {
     approach: "+ own SMTP mailbox check",

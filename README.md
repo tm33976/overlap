@@ -16,9 +16,11 @@ Built by Tushar Mishra for the Proofr founding engineer assignment, using [Mappe
 | --- | --- |
 | Add your background | CV upload (PDF, DOCX, TXT or pasted text) parsed in the browser, two personal questions, then an editable "what we read" fact sheet |
 | Find the right people | 94 founders confirmed still running 44 startups, ranked by shared school, employer, hometown, stack and sector, each with the reason it ranks |
-| Profile view | Experience, education, sourced facts, the company's GitHub footprint, and the evidence behind each email guess |
+| Profile view | Experience, education, sourced facts, the company's GitHub footprint, and the address with its status and a link to the proof |
 | Review and send | A grounded email per founder with tone and length controls and an optional open-source AI rewrite. A live truth check flags anything not backed by a fact. Test sends go only to you |
 | Track outreach | Pipeline board (To send, Sent, Replied, Meeting, Closed), follow-up reminders, follow-up drafts, notes, timeline, CSV export |
+
+**Founder emails.** 39 of the 94 founders have a confirmed address: 10 verified (a Gravatar account on that exact address) and 29 published (printed on their own site, a talk, a paper, a government filing, an app listing or the company's DNS, and re-checked on the live page by a script). Another 28 fit a format proven for their company, and 27 are ranked guesses. See [the method](docs/METHODOLOGY.md#3-email-finding-method).
 
 ## Run it locally
 
@@ -55,14 +57,17 @@ node scripts/01-wikidata.mjs        # open-data check of the 143-company long-li
 node scripts/02-email-intel.mjs     # DNS MX/SPF/DMARC + robots-aware public pages -> address formats
 GITHUB_TOKEN=... node scripts/03-github.mjs   # verified GitHub orgs, languages, top repos (token optional)
 node scripts/03b-founder-sites.mjs  # addresses founders publish on their own sites
-node scripts/04-build-db.mjs        # merge research + intel + curation -> src/data/db.json
+node scripts/06-signals.mjs         # contacts in DMARC/TLS-RPT/SOA/RDAP, Gravatar + keys.openpgp.org lookups
+node scripts/07-web-evidence.mjs    # re-fetch every page the web search reported; keep exact matches only
 HELO_DOMAIN=... MAIL_FROM=... node scripts/05-smtp-verify.mjs   # optional, needs outbound port 25 (VPS)
+node scripts/04-build-db.mjs        # merge everything -> src/data/db.json
 ```
 
 Inputs:
 - `data/seed/longlist.json` and `data/seed/shortlist.json`: my picks and why
 - `data/research/*.json`: founder records with a source URL on every fact
 - `data/curation.json`: manual judgment calls (exclusions, a hand-verified GitHub org)
+- `data/raw/web-evidence-*.json`: what the web-search research reported (page, snippet, queries per founder); `07-web-evidence.mjs` decides what is used
 
 ## How it's built
 
@@ -85,6 +90,6 @@ scripts/             sourcing and email pipeline
 ## Safety during the assignment
 
 - The app cannot email a founder. With SMTP configured, the server ignores the requested recipient and sends to the owner's own inbox. Without it, mail goes to Ethereal, which never delivers. Every test send carries a banner naming the intended recipient.
-- Pattern-guessed addresses are labelled as guesses. The SMTP mailbox check sends no message (RCPT TO only, no DATA).
+- Every address carries its status and evidence; pattern guesses are labelled as guesses. The SMTP mailbox check sends no message (RCPT TO only, no DATA). Gravatar and OpenPGP lookups only ask whether a public record exists for an address.
 - No LinkedIn scraping. Pages disallowed by robots.txt are skipped. Addresses hidden behind obfuscation are treated as "do not harvest". GitHub commit emails are not used (GitHub's Acceptable Use Policy forbids using them for unsolicited email).
 - To correct or remove a founder record, email tm3390782@gmail.com.
