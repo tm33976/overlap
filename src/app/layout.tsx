@@ -1,10 +1,9 @@
 import type { Metadata, Viewport } from "next";
-import { Instrument_Serif, Inter, JetBrains_Mono } from "next/font/google";
+import { Instrument_Serif, Inter } from "next/font/google";
 import "./globals.css";
 
 const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
 const serif = Instrument_Serif({ variable: "--font-serif", subsets: ["latin"], weight: "400", style: ["normal", "italic"] });
-const mono = JetBrains_Mono({ variable: "--font-mono-face", subsets: ["latin"], weight: ["400", "500"] });
 
 export const metadata: Metadata = {
   title: { default: "Overlap: cold emails to Indian startup founders", template: "%s · Overlap" },
@@ -17,11 +16,11 @@ export const metadata: Metadata = {
   },
 };
 
-export const viewport: Viewport = { themeColor: "#0b0a09" };
+export const viewport: Viewport = { themeColor: "#2f62e0" };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${inter.variable} ${serif.variable} ${mono.variable} h-full`}>
+    <html lang="en" className={`${inter.variable} ${serif.variable} h-full`}>
       <body className="min-h-full font-sans">{children}</body>
     </html>
   );

@@ -67,7 +67,7 @@ export function TrackerView() {
           icon={<KanbanSquare className="size-5" />}
           title="Nothing to track yet"
           action={
-            <Link href="/app/people" className="inline-flex h-9 items-center rounded-lg bg-ink px-3.5 text-sm font-medium text-white hover:bg-night-700">
+            <Link href="/app/people" className="inline-flex h-9 items-center rounded-lg bg-brand-600 px-3.5 text-sm font-medium text-white hover:bg-brand-700">
               Write your first emails
             </Link>
           }
@@ -283,7 +283,7 @@ function Detail({ o, onClose }: { o: Outreach; onClose: () => void }) {
             </Button>
           )}
           {!o.sentAt && drafts[p.id] && (
-            <Link href={`/app/drafts?person=${p.id}`} className="inline-flex h-8 items-center rounded-lg bg-ink px-2.5 text-[13px] font-medium text-white hover:bg-night-700">
+            <Link href={`/app/drafts?person=${p.id}`} className="inline-flex h-8 items-center rounded-lg bg-brand-600 px-2.5 text-[13px] font-medium text-white hover:bg-brand-700">
               Open draft
             </Link>
           )}

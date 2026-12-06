@@ -24,8 +24,8 @@ export function Button({ variant = "secondary", size = "md", loading, icon, clas
         size === "sm" && "h-8 px-2.5 text-[13px]",
         size === "md" && "h-9 px-3.5 text-sm",
         size === "lg" && "h-11 px-5 text-[15px]",
-        variant === "primary" && "bg-ink text-white shadow-[0_1px_2px_rgb(22_18_14_/_0.35),inset_0_1px_0_rgb(255_255_255_/_0.12)] hover:bg-night-700",
-        variant === "secondary" && "border border-line bg-white text-ink shadow-[0_1px_2px_rgb(40_25_10_/_0.05)] hover:bg-slate-50",
+        variant === "primary" && "bg-brand-600 text-white shadow-[0_1px_2px_rgb(31_69_240_/_0.4),inset_0_1px_0_rgb(255_255_255_/_0.15)] hover:bg-brand-700",
+        variant === "secondary" && "border border-line bg-white text-ink shadow-[0_1px_2px_rgb(15_23_42_/_0.05)] hover:bg-slate-50",
         variant === "ghost" && "text-slate-600 hover:bg-slate-100 hover:text-ink",
         variant === "subtle" && "bg-brand-50 text-brand-700 hover:bg-brand-100",
         variant === "danger" && "border border-rose-200 bg-white text-rose-600 hover:bg-rose-50",
@@ -177,7 +177,7 @@ const STATUS_META: Record<CandidateStatus, { label: string; tone: keyof typeof B
   verified: { label: "Verified", tone: "green", help: "An independent check confirms this exact mailbox: a Gravatar account, an OpenPGP key, or a mail server that rejects made-up addresses." },
   likely: { label: "Likely", tone: "amber", help: "Matches the address format this company is known to use." },
   guess: { label: "Pattern guess", tone: "neutral", help: "Most common founder format; not yet confirmed." },
-  risky: { label: "Risky", tone: "amber", help: "Domain accepts every address, so it cannot be confirmed." },
+  risky: { label: "Risky", tone: "violet", help: "Domain accepts every address, so it cannot be confirmed." },
   invalid: { label: "Invalid", tone: "red", help: "Domain has no mail server or the mailbox was rejected." },
 };
 

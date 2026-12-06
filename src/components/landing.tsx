@@ -35,47 +35,39 @@ export function Venn({ you, them, shared, score }: VennData) {
     </span>
   );
   return (
-    <figure className="relative mx-auto w-full max-w-[560px]">
+    <figure className="relative mx-auto w-full max-w-[520px]">
       <div className="relative aspect-[5/4]">
         <svg viewBox="0 0 500 400" className="absolute inset-0 size-full" aria-hidden>
           <defs>
-            <radialGradient id="venn-fill" cx="50%" cy="35%" r="75%">
-              <stop offset="0" stopColor="#fff" stopOpacity="0.07" />
-              <stop offset="1" stopColor="#fff" stopOpacity="0.01" />
-            </radialGradient>
             <linearGradient id="venn-lens" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stopColor="#ff8a3d" stopOpacity="0.42" />
-              <stop offset="1" stopColor="#f26b16" stopOpacity="0.14" />
+              <stop offset="0" stopColor="#3560ff" stopOpacity="0.32" />
+              <stop offset="1" stopColor="#3560ff" stopOpacity="0.16" />
             </linearGradient>
             <clipPath id="venn-clip">
               <circle cx="175" cy="200" r="150" />
             </clipPath>
           </defs>
-          <circle cx="175" cy="200" r="150" fill="url(#venn-fill)" stroke="rgb(255 255 255 / 0.2)" />
-          <circle cx="325" cy="200" r="150" fill="url(#venn-fill)" stroke="rgb(255 255 255 / 0.2)" />
+          <circle cx="175" cy="200" r="150" fill="#eef3ff" fillOpacity="0.7" stroke="#b9ccff" />
+          <circle cx="325" cy="200" r="150" fill="#eef3ff" fillOpacity="0.7" stroke="#b9ccff" />
           <circle cx="325" cy="200" r="150" fill="url(#venn-lens)" clipPath="url(#venn-clip)" className="animate-pulse-soft" />
-          <path d="M250 70.1A150 150 0 0 1 250 329.9A150 150 0 0 1 250 70.1Z" fill="none" stroke="#ff8a3d" strokeOpacity="0.6" strokeWidth="1.2" />
-          <circle cx="175" cy="200" r="168" fill="none" stroke="rgb(255 255 255 / 0.06)" strokeDasharray="2 6" />
-          <circle cx="325" cy="200" r="168" fill="none" stroke="rgb(255 255 255 / 0.06)" strokeDasharray="2 6" />
+          <path d="M250 70.1A150 150 0 0 1 250 329.9A150 150 0 0 1 250 70.1Z" fill="none" stroke="#5b81ff" strokeWidth="1.2" />
         </svg>
 
         <div className="absolute top-0 left-0">
-          <p className="eyebrow text-night-400">{you.subtitle}</p>
-          <p className="mt-1 font-display text-2xl leading-none text-cream">{you.title}</p>
+          <p className="text-[11px] font-semibold tracking-wide text-muted uppercase">{you.subtitle}</p>
+          <p className="mt-0.5 font-display text-2xl leading-none text-ink">{you.title}</p>
         </div>
         <div className="absolute top-0 right-0 text-right">
-          <p className="eyebrow text-night-400">{them.subtitle}</p>
-          <p className="mt-1 font-display text-2xl leading-none text-cream">{them.title}</p>
+          <p className="text-[11px] font-semibold tracking-wide text-muted uppercase">{them.subtitle}</p>
+          <p className="mt-0.5 font-display text-2xl leading-none text-ink">{them.title}</p>
         </div>
 
-        {you.items.slice(0, 3).map((t, i) => label(t, LEFT[i], "text-[12px] text-night-300 md:text-[13px]"))}
-        {them.items.slice(0, 3).map((t, i) => label(t, RIGHT[i], "text-[12px] text-night-300 md:text-[13px]"))}
-        {shared.slice(0, 4).map((t, i) =>
-          label(t, LENS[i], "rounded-full border border-brand-400/40 bg-night-950/60 px-2.5 py-1 text-[12px] font-medium text-brand-200 shadow-[0_0_24px_-6px_rgb(242_107_22_/_0.7)] backdrop-blur-sm md:text-[13px]"),
-        )}
+        {you.items.slice(0, 3).map((t, i) => label(t, LEFT[i], "text-[12px] text-slate-600 md:text-[13px]"))}
+        {them.items.slice(0, 3).map((t, i) => label(t, RIGHT[i], "text-[12px] text-slate-600 md:text-[13px]"))}
+        {shared.slice(0, 4).map((t, i) => label(t, LENS[i], "rounded-full bg-brand-600 px-2.5 py-1 text-[12px] font-medium text-white shadow-[0_4px_12px_-4px_rgb(31_69_240_/_0.6)] md:text-[13px]"))}
 
-        <span className="absolute top-[93%] left-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full border border-white/10 bg-night-900/90 px-3 py-1.5 font-mono text-[11px] tracking-wider whitespace-nowrap text-night-300 uppercase">
-          Match <b className="font-medium text-brand-300">{score}</b>/100
+        <span className="absolute top-[93%] left-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full bg-brand-50 px-3 py-1 text-xs font-medium whitespace-nowrap text-brand-700 ring-1 ring-brand-100">
+          Match {score}/100
         </span>
       </div>
       <figcaption className="sr-only">
@@ -87,11 +79,11 @@ export function Venn({ you, them, shared, score }: VennData) {
 
 export function Marquee({ items }: { items: string[] }) {
   const row = (hidden: boolean) => (
-    <ul aria-hidden={hidden || undefined} className="flex shrink-0 items-center gap-10 pr-10">
+    <ul aria-hidden={hidden || undefined} className="flex shrink-0 items-center gap-8 pr-8">
       {items.map((name) => (
-        <li key={name} className="flex items-center gap-10 font-display text-[28px] whitespace-nowrap text-ink/80 italic">
+        <li key={name} className="flex items-center gap-8 font-display text-[26px] whitespace-nowrap text-slate-500">
           {name}
-          <span className="size-1.5 rounded-full bg-brand-500/70" />
+          <span className="size-1.5 rounded-full bg-brand-300" />
         </li>
       ))}
     </ul>
@@ -114,7 +106,7 @@ export function Highlighted({ text, terms }: { text: string; terms: string[] }) 
   const re = new RegExp(`(${list.map(escapeRe).join("|")})`, "g");
   return text.split(re).map((part, i) =>
     list.includes(part) ? (
-      <mark key={i} className="rounded-[3px] bg-brand-100/80 px-0.5 text-ink underline decoration-brand-400 decoration-[1.5px] underline-offset-[3px]">
+      <mark key={i} className="rounded-[3px] bg-brand-50 px-0.5 text-brand-800 underline decoration-brand-300 decoration-[1.5px] underline-offset-[3px]">
         {part}
       </mark>
     ) : (
@@ -125,31 +117,26 @@ export function Highlighted({ text, terms }: { text: string; terms: string[] }) 
 
 export function Faq({ items }: { items: readonly (readonly [string, ReactNode])[] }) {
   return (
-    <div className="divide-y divide-line border-y border-line">
+    <div className="divide-y divide-line rounded-2xl border border-line bg-white">
       {items.map(([q, a]) => (
-        <details key={q} className="group py-5">
-          <summary className="flex cursor-pointer list-none items-center justify-between gap-6 font-display text-[22px] leading-snug text-ink [&::-webkit-details-marker]:hidden">
+        <details key={q} className="group px-5 py-4">
+          <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-medium text-ink [&::-webkit-details-marker]:hidden">
             {q}
-            <span className="flex size-8 shrink-0 items-center justify-center rounded-full border border-line text-slate-500 transition-transform duration-300 group-open:rotate-45 group-open:border-brand-300 group-open:text-brand-600">
-              <Plus className="size-4" />
-            </span>
+            <Plus className="size-4 shrink-0 text-slate-400 transition-transform group-open:rotate-45" />
           </summary>
-          <div className="mt-3 max-w-2xl text-[15px] leading-relaxed text-slate-600">{a}</div>
+          <div className="mt-2 text-sm leading-relaxed text-slate-600">{a}</div>
         </details>
       ))}
     </div>
   );
 }
 
-export function SectionHead({ eyebrow, title, children, tone = "dark", className }: { eyebrow: string; title: ReactNode; children?: ReactNode; tone?: "dark" | "light"; className?: string }) {
+export function SectionHead({ eyebrow, title, children, align = "left", className }: { eyebrow?: string; title: ReactNode; children?: ReactNode; align?: "left" | "center"; className?: string }) {
   return (
-    <div className={cn("max-w-2xl", className)}>
-      <p className={cn("eyebrow flex items-center gap-3", tone === "dark" ? "text-brand-300" : "text-brand-700")}>
-        <span className={cn("h-px w-8", tone === "dark" ? "bg-brand-400/60" : "bg-brand-600/50")} />
-        {eyebrow}
-      </p>
-      <h2 className={cn("mt-5 font-display text-[44px] leading-[1.02] tracking-[-0.01em] md:text-[60px]", tone === "dark" ? "text-cream" : "text-ink")}>{title}</h2>
-      {children && <div className={cn("mt-5 text-[16px] leading-relaxed", tone === "dark" ? "text-night-300" : "text-slate-600")}>{children}</div>}
+    <div className={cn(align === "center" ? "mx-auto max-w-2xl text-center" : "max-w-2xl", className)}>
+      {eyebrow && <p className="text-[13px] font-semibold tracking-wide text-brand-600 uppercase">{eyebrow}</p>}
+      <h2 className={cn("font-display text-4xl tracking-tight text-ink md:text-5xl", eyebrow && "mt-3")}>{title}</h2>
+      {children && <div className="mt-4 text-[15px] leading-relaxed text-slate-600">{children}</div>}
     </div>
   );
 }
