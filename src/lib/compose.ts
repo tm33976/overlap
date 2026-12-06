@@ -315,14 +315,18 @@ function dedupe(facts: FactRef[]): FactRef[] {
   return facts.filter((f) => (seen.has(f.id) ? false : (seen.add(f.id), true)));
 }
 
-export function composeFollowUp(profile: Profile, person: Person, company: Company, subject: string, tone: Tone): { subject: string; body: string } {
+// nudge: no reply yet. reply: they wrote back. thanks: after the call.
+export type FollowUpKind = "nudge" | "reply" | "thanks";
+
+export function composeFollowUp(profile: Profile, person: Person, company: Company, subject: string, tone: Tone, kind: FollowUpKind = "nudge"): { subject: string; body: string } {
   const me = firstName(profile.name);
   const greeting = tone === "formal" ? `Dear ${person.firstName},` : `Hi ${person.firstName},`;
-  const body = [
-    greeting,
-    `Just bumping this up in case it got buried. I'd still love to talk about joining ${company.name}, even a 10-minute call would help.`,
-    tone === "formal" ? `Thank you,\n${profile.name}` : `Thanks,\n${me}`,
-  ].join("\n\n");
+  const line = {
+    nudge: `Just bumping this up in case it got buried. I'd still love to talk about joining ${company.name}, even a 10-minute call would help.`,
+    reply: `Thank you for getting back to me. I'd be glad to find a time that suits you; my schedule is flexible over the next two weeks, and I'm happy to share more about my work beforehand if that helps.`,
+    thanks: `Thank you for taking the time to talk. I enjoyed learning more about ${company.name}, and I'm happy to share anything else that would help.`,
+  }[kind];
+  const body = [greeting, line, tone === "formal" ? `Thank you,\n${profile.name}` : `Thanks,\n${me}`].join("\n\n");
   return { subject: subject.startsWith("Re:") ? subject : `Re: ${subject}`, body };
 }
 
@@ -361,8 +365,9 @@ export function truthCheck(rawText: string, profile: Profile, person: Person, co
   const knownLower = known.toLowerCase();
   const issues: TruthIssue[] = [];
   const seen = new Set<string>();
+  // One issue per term: a company flagged as a company is not flagged again as a name.
   const add = (i: TruthIssue) => {
-    const key = `${i.kind}:${i.text.toLowerCase()}`;
+    const key = i.text.toLowerCase();
     if (!seen.has(key)) {
       seen.add(key);
       issues.push(i);

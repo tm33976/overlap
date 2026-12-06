@@ -227,12 +227,14 @@ function Detail({ o, onClose }: { o: Outreach; onClose: () => void }) {
     return () => window.removeEventListener("keydown", onKey);
   }, [onClose]);
 
+  const followUp = o.stage === "sent" ? { kind: "nudge" as const, label: "Write follow-up" } : o.stage === "replied" ? { kind: "reply" as const, label: "Write reply" } : o.stage === "meeting" ? { kind: "thanks" as const, label: "Write thank-you" } : null;
   const writeFollowUp = (at: number) => {
+    if (!followUp) return;
     const original = drafts[p.id];
-    const f = composeFollowUp(profile, p, c, original?.subject ?? `Engineering at ${c.name}`, original?.tone ?? "warm");
+    const f = composeFollowUp(profile, p, c, original?.subject ?? `Engineering at ${c.name}`, original?.tone ?? "warm", followUp.kind);
     saveDraft({ personId: p.id, subject: f.subject, body: f.body, tone: original?.tone ?? "warm", length: "short", variant: 0, engine: "rules", factsUsed: [], status: "draft", edited: false, to: original?.to, createdAt: at, updatedAt: at });
-    addNote(p.id, "Follow-up drafted", at);
-    toast("Follow-up drafted. Review it before sending.", "success");
+    addNote(p.id, `${followUp.label.replace(/^Write /, "")} drafted`.replace(/^./, (ch) => ch.toUpperCase()), at);
+    toast("Draft ready. Review it before sending.", "success");
     router.push(`/app/drafts?person=${p.id}`);
   };
 
@@ -277,9 +279,9 @@ function Detail({ o, onClose }: { o: Outreach; onClose: () => void }) {
               They replied
             </Button>
           )}
-          {o.sentAt && (
+          {o.sentAt && followUp && (
             <Button size="sm" variant="subtle" icon={<MessageSquarePlus className="size-3.5" />} onClick={() => writeFollowUp(Date.now())}>
-              Write follow-up
+              {followUp.label}
             </Button>
           )}
           {!o.sentAt && drafts[p.id] && (

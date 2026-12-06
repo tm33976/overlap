@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import dbJson from "@/data/db.json";
-import { composeEmail, truthCheck } from "./compose";
+import { composeEmail, composeFollowUp, truthCheck } from "./compose";
 import { parseCv } from "./cv/parse";
 import { rankPeople } from "./match";
 import { isOngoing } from "./normalize";
@@ -61,6 +61,20 @@ describe("roles in time", () => {
     }
     expect(problems).toEqual([]);
   }, 60_000);
+
+  it("writes follow-ups that fit the stage", () => {
+    const profile = sampleProfile();
+    const person = db.people.find((p) => p.name === "Karan Vaidya")!;
+    const company = db.companies.find((c) => c.id === person.companyId)!;
+    const nudge = composeFollowUp(profile, person, company, "Hello", "warm", "nudge");
+    const reply = composeFollowUp(profile, person, company, "Hello", "warm", "reply");
+    const thanks = composeFollowUp(profile, person, company, "Re: Hello", "formal", "thanks");
+    expect(nudge.body).toMatch(/bumping/);
+    expect(reply.body).not.toMatch(/bumping|buried/);
+    expect(thanks.body).toMatch(/taking the time to talk/);
+    expect(thanks.subject).toBe("Re: Hello");
+    for (const f of [nudge, reply, thanks]) expect(truthCheck(`${f.subject}\n${f.body}`, profile, person, company)).toEqual([]);
+  });
 
   it("reads only listed skills, not the .js in framework names", () => {
     const cv = parseCv("Rohan Verma\nSKILLS\nFrameworks: React, Next.js, Node.js\nLanguages: Go, TypeScript\n", [], 2026);
