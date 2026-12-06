@@ -45,6 +45,36 @@ export type GithubInfo = {
   totalStars: number;
   languages: string[];
   topRepos: { name: string; url: string; stars: number; description: string | null; language: string | null }[];
+  starterIssues?: StarterIssue[];
+};
+
+// An open, unclaimed issue in the company's public repos that a candidate
+// could fix before writing.
+export type StarterIssue = {
+  repo: string;
+  number: number;
+  title: string;
+  url: string;
+  labels: string[];
+  goodFirst: boolean;
+  language: string | null;
+  comments: number;
+  updatedAt: string;
+  score: number;
+};
+
+// A pull request the user opened on a company's repo. "author" means GitHub
+// confirmed it was opened from the GitHub account on the user's profile.
+export type Contribution = {
+  companyId: string;
+  url: string;
+  repo: string;
+  number: number;
+  title: string;
+  state: "open" | "merged" | "closed";
+  verified: "author" | "exists";
+  author: string;
+  addedAt: number;
 };
 
 export type EmailIntel = {
@@ -123,6 +153,8 @@ export type Database = {
     providers: Record<string, number>;
     patternsFound: number;
     githubOrgs: number;
+    starterCompanies?: number;
+    starterIssues?: number;
     email?: EmailFunnel;
   };
   emailStats: {
@@ -172,6 +204,7 @@ export type Profile = {
   pitch: string;
   cvText: string;
   cvFileName: string | null;
+  contributions?: Contribution[];
 };
 
 export type ReasonKind =

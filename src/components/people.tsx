@@ -1,6 +1,6 @@
 "use client";
 
-import { Check, Mail, Search, SlidersHorizontal, Users } from "lucide-react";
+import { Check, Hammer, Mail, Search, SlidersHorizontal, Users } from "lucide-react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useMemo, useState } from "react";
 import { makeDraft } from "@/lib/drafts";
@@ -162,7 +162,7 @@ export function PeopleView() {
             </thead>
             <tbody>
               {rows.map(({ m, rank, p, c }) => (
-                <Row key={p.id} m={m} rank={rank} p={p} companyName={c.name} sector={SECTORS[c.sector]} selected={selected.includes(p.id)} drafted={Boolean(drafts[p.id])} onToggle={() => toggleSelected(p.id)} onOpen={() => open(p.id)} />
+                <Row key={p.id} m={m} rank={rank} p={p} companyName={c.name} sector={SECTORS[c.sector]} starters={c.github?.starterIssues?.length ?? 0} selected={selected.includes(p.id)} drafted={Boolean(drafts[p.id])} onToggle={() => toggleSelected(p.id)} onOpen={() => open(p.id)} />
               ))}
             </tbody>
           </table>
@@ -211,7 +211,7 @@ export function PeopleView() {
   );
 }
 
-function Row({ m, rank, p, companyName, sector, selected, drafted, onToggle, onOpen }: { m: Match; rank: number; p: Person; companyName: string; sector: string; selected: boolean; drafted: boolean; onToggle: () => void; onOpen: () => void }) {
+function Row({ m, rank, p, companyName, sector, starters, selected, drafted, onToggle, onOpen }: { m: Match; rank: number; p: Person; companyName: string; sector: string; starters: number; selected: boolean; drafted: boolean; onToggle: () => void; onOpen: () => void }) {
   const extra = m.reasons.filter((r) => PERSONAL.has(r.kind)).length - 1;
   return (
     <tr className={cn("group border-b border-line/70 transition-colors hover:bg-brand-50/40", selected && "bg-brand-50/60")}>
@@ -230,7 +230,14 @@ function Row({ m, rank, p, companyName, sector, selected, drafted, onToggle, onO
       </td>
       <td className="py-2.5">
         <span className="block font-medium text-ink">{companyName}</span>
-        <span className="block text-xs text-muted">{sector}</span>
+        <span className="block text-xs text-muted">
+          {sector}
+          {starters > 0 && (
+            <span className="ml-1.5 inline-flex items-center gap-0.5 text-brand-700" title="Open issues you could fix before writing (see Earn the intro in the profile)">
+              <Hammer className="size-3" /> {starters} open issue{starters === 1 ? "" : "s"}
+            </span>
+          )}
+        </span>
       </td>
       <td className="py-2.5">
         <span className="inline-flex items-center gap-1.5 text-[13px] text-slate-700">

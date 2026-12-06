@@ -9,6 +9,7 @@ Tool: https://overlap-proofr-seven.vercel.app · Database with sources: https://
 - Overlap is a working cold-email tool for students and early-career engineers who want to work at Indian startups. You upload a CV, see founders ranked by what you genuinely share with them, open a sourced profile for each, review a short email built only from true facts, test-send it to yourself, and track replies and follow-ups.
 - I built the database myself: 46 Indian startups I would want to work at, with 106 founders (94 confirmed still in role). It holds 610 facts from 447 distinct sources, every one linked to its source. Open data could not do this job: Wikidata lists founders for only 7 of the 143 companies I checked.
 - I went after the founder emails that are not on any listing page. The pipeline layers DNS, the company's own pages, contacts inside DNS records, exact-match web searches that a script re-checks on the live page, and Gravatar mailbox confirmation. **38 of the 94 founders now have a confirmed address (10 verified, 28 published, each with a proof link), and 32 more fit a format proven for their company.** It cost $0 here; at scale it is about $15–30 per 1,000 founders including a search API, an SMTP check and a catch-all verifier, against $19–65 for SaaS finders that give no proof.
+- One step beyond Mapped, **"Earn the intro"** turns a cold email into proof of work. For 11 companies it suggests open, unclaimed GitHub issues that match your skills. Once you paste your pull request link and GitHub confirms it is yours, the email cites it.
 - It is frugal by design. There are no API keys, no paid models and no server database, and the CV never leaves the browser. Open-source models (on-device via WebGPU, or local Ollama) are optional extras, not dependencies.
 
 ## 1. Approach
@@ -148,6 +149,10 @@ Subjects follow Mapped's format ("IIT Bombay connection | CS student interested 
 - The optional AI rewrite is told to use only the given facts. Its output is truth-checked and shown as a suggestion that the user can accept or discard.
 - A unit test generates every tone × length × wording variant for the top 15 matches (270 emails) and requires all of them to pass the truth check.
 
+**Earn the intro (beyond Mapped).** The best line in a cold email is proof of work done for that company. For the 11 recommendable companies whose verified GitHub org has them, the pipeline (`scripts/08-starter-issues.mjs`, public GitHub API) collects 66 open issues that nobody has claimed: unassigned, with no linked pull request, active in the last year, in non-archived repos. Labels such as "good first issue", "help wanted" and "documentation" rank first, then few comments, recent activity and repo popularity. Beginner labels alone were too rare to be useful: Appsmith has 4,679 open issues but only 3 labelled for beginners, and all were already taken.
+
+In the profile panel, the issues are re-ranked against the user's skills ("Go is on your CV", "Docs: no setup needed"), with a reminder to claim an issue before starting so nobody duplicates work. When the user pastes a pull request link, the app checks with GitHub's public API that it is a real pull request in that company's org, opened from the GitHub account on the user's profile; a pull request by anyone else is refused. Only then do that company's emails gain a line such as "my pull request "…" was merged into charts (link)", replacing the generic project line. The truth check treats the pull request as a fact. No key is needed, and nothing is written to GitHub.
+
 ## 5. Tools and AI used
 
 - **Cursor with Claude (agentic coding).** I used it for architecture, implementation, refactoring and tests. I also ran parallel research agents (founder research in five batches, web searches for founder addresses in four batches, and vendor pricing) under strict instructions: source every fact, use no LinkedIn, collect no personal data, and report the exact page and snippet. I spot-checked their outputs, and for addresses a script re-checks every reported page, so nothing rests on an agent's word.
@@ -180,7 +185,7 @@ Vercel (free tier)
 Offline pipeline (Node 24 scripts, cached HTTP)
   seed → Wikidata check → research JSON → email intel (DNS + public pages + founders' sites)
        → GitHub footprint → DNS contacts, Gravatar, OpenPGP → web evidence (re-checked)
-       → curation → src/data/db.json  (+ optional SMTP check on a VPS)
+       → starter issues (GitHub) → curation → src/data/db.json  (+ optional SMTP check on a VPS)
 ```
 
 **Why this stack.**
@@ -229,7 +234,7 @@ Tests cover the parser (including a small-caps PDF regression and degrees that l
 
 1. **Warm paths, not just cold emails.** Many "connections" are shared networks: an alumnus who now works at the company, or a co-founder's ex-colleague. A graph of school and employer overlaps can suggest "ask X for an intro" when that beats a cold email.
 2. **Timing signals.** New funding, a hiring post, a product launch, or an open-source release are the moments founders are most open to hearing from people. Rank and nudge by recency.
-3. **"Show, don't tell" attachments.** For engineers, the strongest cold email links to proof made for that company: a small PR to their open-source repo (34 companies here have public GitHub), a bug report, or a short teardown. Overlap already knows their repos and stack, so it can suggest a concrete starter task.
+3. **"Show, don't tell" attachments (built for engineers: Earn the intro, §4).** The next step is the same idea for other roles: a short teardown of the product for product candidates, or, for Proofr's finance audience, a one-page memo built from the company's own filings, both checked against the sourced record before an email cites them.
 4. **Reply assistant and meeting prep.** Once someone replies, help with the next message and a one-page brief on the founder and company, built from the same sourced record.
 5. **Outcome learning.** With opt-in outcome data, replace the hand weights with a model of reply likelihood, measured on replies and meetings per 10 sends, never on volume.
 

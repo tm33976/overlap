@@ -1,0 +1,1267 @@
+{
+  "checkedAt": "2026-12-06T22:25:31.448Z",
+  "since": "2025-12-06",
+  "companies": {
+    "Appsmith": {
+      "org": "appsmithorg",
+      "ok": true,
+      "total": 28,
+      "issues": [
+        {
+          "repo": "appsmithorg/appsmith",
+          "number": 39502,
+          "title": "[Bug] Message should not be required when sending Blocks",
+          "url": "https://github.com/appsmithorg/appsmith/issues/39502",
+          "labels": [
+            "Bug",
+            "High",
+            "Query Widgets & IDE Pod",
+            "Slack integration"
+          ],
+          "goodFirst": false,
+          "language": "TypeScript",
+          "comments": 1,
+          "updatedAt": "2026-11-30T10:17:09Z",
+          "score": 6.5
+        },
+        {
+          "repo": "appsmithorg/appsmith",
+          "number": 25101,
+          "title": "[Bug]: In the import modal, The left DS pane does not scroll completely, and ui is cut off",
+          "url": "https://github.com/appsmithorg/appsmith/issues/25101",
+          "labels": [
+            "Bug",
+            "Datasources",
+            "Production",
+            "Needs Triaging",
+            "Low effort"
+          ],
+          "goodFirst": false,
+          "language": "TypeScript",
+          "comments": 2,
+          "updatedAt": "2026-11-22T09:28:39Z",
+          "score": 6.5
+        },
+        {
+          "repo": "appsmithorg/appsmith-docs",
+          "number": 3087,
+          "title": "Document Button Group per-button Tooltip property (APP-16444)",
+          "url": "https://github.com/appsmithorg/appsmith-docs/issues/3087",
+          "labels": [
+            "Documentation",
+            "Button Group widget"
+          ],
+          "goodFirst": false,
+          "language": "MDX",
+          "comments": 0,
+          "updatedAt": "2026-11-10T15:42:42Z",
+          "score": 6.5
+        },
+        {
+          "repo": "appsmithorg/appsmith-docs",
+          "number": 2808,
+          "title": "[Docs]: Fix Folder Listing",
+          "url": "https://github.com/appsmithorg/appsmith-docs/issues/2808",
+          "labels": [
+            "Documentation",
+            "User Education Pod"
+          ],
+          "goodFirst": false,
+          "language": "MDX",
+          "comments": 1,
+          "updatedAt": "2026-10-29T23:40:55Z",
+          "score": 6.5
+        },
+        {
+          "repo": "appsmithorg/appsmith-docs",
+          "number": 3075,
+          "title": "[Docs]: Clarify Table selectedRowIndex vs triggeredRowIndex after filter/search",
+          "url": "https://github.com/appsmithorg/appsmith-docs/issues/3075",
+          "labels": [
+            "Documentation",
+            "User Education Pod"
+          ],
+          "goodFirst": false,
+          "language": "MDX",
+          "comments": 0,
+          "updatedAt": "2026-10-29T15:34:09Z",
+          "score": 6.5
+        },
+        {
+          "repo": "appsmithorg/appsmith",
+          "number": 38751,
+          "title": "[Bug]: Select Widget's first option is always seen as gray",
+          "url": "https://github.com/appsmithorg/appsmith/issues/38751",
+          "labels": [
+            "Bug",
+            "Select Widget",
+            "Widgets Product",
+            "Low",
+            "Production"
+          ],
+          "goodFirst": false,
+          "language": "TypeScript",
+          "comments": 2,
+          "updatedAt": "2026-10-22T07:20:24Z",
+          "score": 6.5
+        },
+        {
+          "repo": "appsmithorg/appsmith",
+          "number": 41403,
+          "title": "[Bug]: Unexpected onCheckChange action triggered after programmatic change of Default State property of Checkbox widget",
+          "url": "https://github.com/appsmithorg/appsmith/issues/41403",
+          "labels": [
+            "Bug",
+            "Widgets Product",
+            "High",
+            "Production",
+            "Checkbox Widget"
+          ],
+          "goodFirst": false,
+          "language": "TypeScript",
+          "comments": 1,
+          "updatedAt": "2026-10-22T07:20:23Z",
+          "score": 6.5
+        },
+        {
+          "repo": "appsmithorg/appsmith",
+          "number": 16713,
+          "title": "[Bug]: GraphQL: don't add quotes around binding as query param when user has already provided quotes",
+          "url": "https://github.com/appsmithorg/appsmith/issues/16713",
+          "labels": [
+            "Bug",
+            "Backend",
+            "Production",
+            "Needs Triaging",
+            "Low effort"
+          ],
+          "goodFirst": false,
+          "language": "TypeScript",
+          "comments": 1,
+          "updatedAt": "2026-09-13T16:15:36Z",
+          "score": 6
+        }
+      ]
+    },
+    "Atlan": {
+      "org": "atlanhq",
+      "ok": true,
+      "total": 3,
+      "issues": [
+        {
+          "repo": "atlanhq/agent-toolkit",
+          "number": 153,
+          "title": "[Connector] Set up and document VS Code",
+          "url": "https://github.com/atlanhq/agent-toolkit/issues/153",
+          "labels": [
+            "documentation",
+            "good first issue"
+          ],
+          "goodFirst": true,
+          "language": "Python",
+          "comments": 2,
+          "updatedAt": "2026-11-11T14:33:29Z",
+          "score": 7.32
+        },
+        {
+          "repo": "atlanhq/agent-toolkit",
+          "number": 257,
+          "title": "Tool errors come back with isError: false and break the tool's outputSchema",
+          "url": "https://github.com/atlanhq/agent-toolkit/issues/257",
+          "labels": [
+            "bug"
+          ],
+          "goodFirst": false,
+          "language": "Python",
+          "comments": 0,
+          "updatedAt": "2026-11-09T21:01:20Z",
+          "score": 5.32
+        },
+        {
+          "repo": "atlanhq/agent-toolkit",
+          "number": 51,
+          "title": "[FEATURE] Cloudflare Deployment Template",
+          "url": "https://github.com/atlanhq/agent-toolkit/issues/51",
+          "labels": [
+            "enhancement",
+            "P1"
+          ],
+          "goodFirst": false,
+          "language": "Python",
+          "comments": 3,
+          "updatedAt": "2026-10-03T21:29:07Z",
+          "score": 2.82
+        }
+      ]
+    },
+    "Bolna": {
+      "org": "bolna-ai",
+      "ok": true,
+      "total": 0,
+      "issues": []
+    },
+    "BrowserStack": {
+      "org": "browserstack",
+      "ok": true,
+      "total": 0,
+      "issues": []
+    },
+    "Cashfree Payments": {
+      "org": "cashfree",
+      "ok": true,
+      "total": 0,
+      "issues": []
+    },
+    "Classplus": {
+      "org": "XPrepOfficial",
+      "ok": false,
+      "issues": []
+    },
+    "Composio": {
+      "org": "ComposioHQ",
+      "ok": true,
+      "total": 11,
+      "issues": [
+        {
+          "repo": "ComposioHQ/composio",
+          "number": 5716,
+          "title": "[Bug]: toolkits.authorize() uses the retired POST /connected_accounts endpoint and fails for Composio-managed OAuth",
+          "url": "https://github.com/ComposioHQ/composio/issues/5716",
+          "labels": [
+            "bug"
+          ],
+          "goodFirst": false,
+          "language": "TypeScript",
+          "comments": 2,
+          "updatedAt": "2026-12-05T09:32:20Z",
+          "score": 6.5
+        },
+        {
+          "repo": "ComposioHQ/composio",
+          "number": 5589,
+          "title": "[Bug]: TAVILY_SEARCH is tagged createHint instead of readOnlyHint",
+          "url": "https://github.com/ComposioHQ/composio/issues/5589",
+          "labels": [
+            "bug",
+            "support"
+          ],
+          "goodFirst": false,
+          "language": "TypeScript",
+          "comments": 1,
+          "updatedAt": "2026-12-01T04:49:39Z",
+          "score": 6.5
+        },
+        {
+          "repo": "ComposioHQ/composio",
+          "number": 5601,
+          "title": "[Bug]: redact_sensitive_text / redactSensitiveText leave credentials unredacted (non-Bearer Authorization schemes, secret_key names, token=,",
+          "url": "https://github.com/ComposioHQ/composio/issues/5601",
+          "labels": [
+            "bug"
+          ],
+          "goodFirst": false,
+          "language": "TypeScript",
+          "comments": 1,
+          "updatedAt": "2026-12-01T04:46:18Z",
+          "score": 6.5
+        },
+        {
+          "repo": "ComposioHQ/composio",
+          "number": 5608,
+          "title": "[Bug]: Cloudflare DNS record tools fail with 9106 \"Authentication failed\" on OAuth connections; zone tools work and token has dns_records:ed",
+          "url": "https://github.com/ComposioHQ/composio/issues/5608",
+          "labels": [
+            "bug",
+            "cli",
+            "support",
+            "support: forward failed"
+          ],
+          "goodFirst": false,
+          "language": "TypeScript",
+          "comments": 0,
+          "updatedAt": "2026-11-29T05:12:39Z",
+          "score": 6.5
+        },
+        {
+          "repo": "ComposioHQ/composio",
+          "number": 5399,
+          "title": "[Bug]: A strict-mode tool with `anyOf` object branches sends `null` for an omitted optional parameter of the second branch",
+          "url": "https://github.com/ComposioHQ/composio/issues/5399",
+          "labels": [
+            "bug"
+          ],
+          "goodFirst": false,
+          "language": "TypeScript",
+          "comments": 2,
+          "updatedAt": "2026-11-15T14:00:44Z",
+          "score": 6.5
+        },
+        {
+          "repo": "ComposioHQ/composio",
+          "number": 5268,
+          "title": "[Bug]: Zoho Mail China managed OAuth: invalid client after sign-in and inconsistent cn/.cn suffix",
+          "url": "https://github.com/ComposioHQ/composio/issues/5268",
+          "labels": [
+            "bug",
+            "support"
+          ],
+          "goodFirst": false,
+          "language": "TypeScript",
+          "comments": 0,
+          "updatedAt": "2026-11-09T07:44:55Z",
+          "score": 6.5
+        },
+        {
+          "repo": "ComposioHQ/composio",
+          "number": 4869,
+          "title": "[Feature]: Support AgentID (agentid.com) OIDC SSO for verifiable agent identity in tool execution",
+          "url": "https://github.com/ComposioHQ/composio/issues/4869",
+          "labels": [
+            "enhancement",
+            "feature-request",
+            "support"
+          ],
+          "goodFirst": false,
+          "language": "TypeScript",
+          "comments": 0,
+          "updatedAt": "2026-10-22T12:47:52Z",
+          "score": 5.5
+        },
+        {
+          "repo": "ComposioHQ/composio",
+          "number": 3924,
+          "title": "[Feature]: Add OnlineMeetingTranscript.Read.All scope to Microsoft Teams integration",
+          "url": "https://github.com/ComposioHQ/composio/issues/3924",
+          "labels": [
+            "enhancement",
+            "feature-request",
+            "support"
+          ],
+          "goodFirst": false,
+          "language": "TypeScript",
+          "comments": 2,
+          "updatedAt": "2026-09-24T15:40:03Z",
+          "score": 5
+        }
+      ]
+    },
+    "CRED": {
+      "org": "CRED-CLUB",
+      "ok": true,
+      "total": 1,
+      "issues": [
+        {
+          "repo": "CRED-CLUB/neopop-web",
+          "number": 49,
+          "title": "None of the form controls like Buttons, Checkboxes etc are keyboard operable or have basic accessibility",
+          "url": "https://github.com/CRED-CLUB/neopop-web/issues/49",
+          "labels": [
+            "bug"
+          ],
+          "goodFirst": false,
+          "language": "TypeScript",
+          "comments": 2,
+          "updatedAt": "2026-05-22T17:41:55Z",
+          "score": 5.01
+        }
+      ]
+    },
+    "Eka Care": {
+      "org": "eka-care",
+      "ok": true,
+      "total": 3,
+      "issues": [
+        {
+          "repo": "eka-care/pagedjs",
+          "number": 4,
+          "title": "A fixed-height box spilling past the page bottom prints cut off (outside tables)",
+          "url": "https://github.com/eka-care/pagedjs/issues/4",
+          "labels": [
+            "bug"
+          ],
+          "goodFirst": false,
+          "language": "HTML",
+          "comments": 0,
+          "updatedAt": "2026-10-03T12:06:38Z",
+          "score": 4
+        },
+        {
+          "repo": "eka-care/pagedjs",
+          "number": 3,
+          "title": "An image (or other unbreakable item) taller than a page is clipped at the page bottom",
+          "url": "https://github.com/eka-care/pagedjs/issues/3",
+          "labels": [
+            "enhancement"
+          ],
+          "goodFirst": false,
+          "language": "HTML",
+          "comments": 0,
+          "updatedAt": "2026-10-03T12:44:21Z",
+          "score": 3
+        },
+        {
+          "repo": "eka-care/pagedjs",
+          "number": 2,
+          "title": "Repeat <tfoot> on continued pages (opt-in?), and decide on <caption>",
+          "url": "https://github.com/eka-care/pagedjs/issues/2",
+          "labels": [
+            "enhancement"
+          ],
+          "goodFirst": false,
+          "language": "HTML",
+          "comments": 0,
+          "updatedAt": "2026-10-03T12:44:18Z",
+          "score": 3
+        }
+      ]
+    },
+    "Euler Motors": {
+      "org": "eulermotor",
+      "ok": true,
+      "total": 0,
+      "issues": []
+    },
+    "Exponent Energy": {
+      "org": "exponentenergy",
+      "ok": true,
+      "total": 0,
+      "issues": []
+    },
+    "Gnani.ai": {
+      "org": "gnaniai",
+      "ok": true,
+      "total": 0,
+      "issues": []
+    },
+    "Hasura": {
+      "org": "hasura",
+      "ok": true,
+      "total": 2,
+      "issues": [
+        {
+          "repo": "hasura/graphql-engine",
+          "number": 1917,
+          "title": "provide install-manifests (docker-compose) with Traefik and SSL",
+          "url": "https://github.com/hasura/graphql-engine/issues/1917",
+          "labels": [
+            "help wanted",
+            "c/community"
+          ],
+          "goodFirst": false,
+          "language": "TypeScript",
+          "comments": 3,
+          "updatedAt": "2026-10-20T20:07:24Z",
+          "score": 6.5
+        },
+        {
+          "repo": "hasura/graphql-engine",
+          "number": 4578,
+          "title": "Actions Codegens - Community Contributions wanted!",
+          "url": "https://github.com/hasura/graphql-engine/issues/4578",
+          "labels": [
+            "help wanted",
+            "c/community",
+            "c/actions"
+          ],
+          "goodFirst": false,
+          "language": "TypeScript",
+          "comments": 2,
+          "updatedAt": "2026-04-13T19:54:34Z",
+          "score": 6.5
+        }
+      ]
+    },
+    "Hevo Data": {
+      "org": "hevoio",
+      "ok": true,
+      "total": 0,
+      "issues": []
+    },
+    "Juspay": {
+      "org": "juspay",
+      "ok": true,
+      "total": 38,
+      "issues": [
+        {
+          "repo": "juspay/kolu",
+          "number": 2451,
+          "title": "Remote terminals lose ssh-agent forwarding — ssh-add -l and git push fail with \"No such file or directory\"",
+          "url": "https://github.com/juspay/kolu/issues/2451",
+          "labels": [
+            "bug"
+          ],
+          "goodFirst": false,
+          "language": "TypeScript",
+          "comments": 1,
+          "updatedAt": "2026-11-29T14:52:22Z",
+          "score": 5.46
+        },
+        {
+          "repo": "juspay/kolu",
+          "number": 2362,
+          "title": "Viewing a terminal resizes it, agents reprint everything, and kolu streams every byte to every viewer",
+          "url": "https://github.com/juspay/kolu/issues/2362",
+          "labels": [
+            "bug",
+            "performance"
+          ],
+          "goodFirst": false,
+          "language": "TypeScript",
+          "comments": 1,
+          "updatedAt": "2026-11-27T07:08:38Z",
+          "score": 5.46
+        },
+        {
+          "repo": "juspay/kolu",
+          "number": 2386,
+          "title": "padi runs one `gh pr view` per terminal every 30 s, all at once — and each one stalls it",
+          "url": "https://github.com/juspay/kolu/issues/2386",
+          "labels": [
+            "bug",
+            "performance"
+          ],
+          "goodFirst": false,
+          "language": "TypeScript",
+          "comments": 0,
+          "updatedAt": "2026-11-16T16:20:20Z",
+          "score": 5.46
+        },
+        {
+          "repo": "juspay/blend-design-system",
+          "number": 1884,
+          "title": "[hooks] Two non-coordinating scroll-lock systems; dropdown lock leaks unscoped CSS into ShadowRoots forever",
+          "url": "https://github.com/juspay/blend-design-system/issues/1884",
+          "labels": [
+            "audit",
+            "bug",
+            "severity: high"
+          ],
+          "goodFirst": false,
+          "language": "TypeScript",
+          "comments": 1,
+          "updatedAt": "2026-11-29T08:50:01Z",
+          "score": 5.17
+        },
+        {
+          "repo": "juspay/blend-design-system",
+          "number": 1890,
+          "title": "[i18n] Hardcoded en-IN/en-US formatting bypasses formatterCache; check-i18n only scans lib/components",
+          "url": "https://github.com/juspay/blend-design-system/issues/1890",
+          "labels": [
+            "audit",
+            "bug",
+            "severity: medium"
+          ],
+          "goodFirst": false,
+          "language": "TypeScript",
+          "comments": 0,
+          "updatedAt": "2026-11-27T11:07:18Z",
+          "score": 5.17
+        },
+        {
+          "repo": "juspay/blend-design-system",
+          "number": 1888,
+          "title": "[components] DrawerV2 is a tokenless vaul re-export: cannot be themed, drops its forwarded ref, has zero tests",
+          "url": "https://github.com/juspay/blend-design-system/issues/1888",
+          "labels": [
+            "audit",
+            "bug",
+            "severity: high"
+          ],
+          "goodFirst": false,
+          "language": "TypeScript",
+          "comments": 0,
+          "updatedAt": "2026-11-27T11:07:14Z",
+          "score": 5.17
+        },
+        {
+          "repo": "juspay/blend-design-system",
+          "number": 1883,
+          "title": "[primitives] State styles re-emit defaults, incomplete blocklists, truthiness drops zero values, missing ref, dead selectors",
+          "url": "https://github.com/juspay/blend-design-system/issues/1883",
+          "labels": [
+            "audit",
+            "bug",
+            "severity: high"
+          ],
+          "goodFirst": false,
+          "language": "TypeScript",
+          "comments": 0,
+          "updatedAt": "2026-11-27T11:07:05Z",
+          "score": 5.17
+        },
+        {
+          "repo": "juspay/blend-design-system",
+          "number": 1882,
+          "title": "[tokens] node.ts missing 5 V2 factories; V2_RESOLVERS missing 10 slots and wires TOPBARV2/SIDEBARV2 to V1 light-only factories",
+          "url": "https://github.com/juspay/blend-design-system/issues/1882",
+          "labels": [
+            "audit",
+            "bug",
+            "severity: high"
+          ],
+          "goodFirst": false,
+          "language": "TypeScript",
+          "comments": 0,
+          "updatedAt": "2026-11-27T11:07:02Z",
+          "score": 5.17
+        }
+      ]
+    },
+    "Khatabook": {
+      "org": "khatabook",
+      "ok": false,
+      "issues": []
+    },
+    "Newton School": {
+      "org": "Newton-School",
+      "ok": true,
+      "total": 40,
+      "issues": [
+        {
+          "repo": "Newton-School/systems-simulator",
+          "number": 70,
+          "title": "T-027: Implement `useLiveVisualization` React hook",
+          "url": "https://github.com/Newton-School/systems-simulator/issues/70",
+          "labels": [
+            "enhancement",
+            "good first issue",
+            "size/s",
+            "area/frontend"
+          ],
+          "goodFirst": true,
+          "language": "TypeScript",
+          "comments": 2,
+          "updatedAt": "2026-09-30T12:41:51Z",
+          "score": 6
+        },
+        {
+          "repo": "Newton-School/systems-simulator",
+          "number": 89,
+          "title": "T-046: Add TopologyJSON import/export controls beyond current Save/Open flow",
+          "url": "https://github.com/Newton-School/systems-simulator/issues/89",
+          "labels": [
+            "enhancement",
+            "good first issue",
+            "size/s",
+            "area/frontend"
+          ],
+          "goodFirst": true,
+          "language": "TypeScript",
+          "comments": 0,
+          "updatedAt": "2026-04-22T09:54:03Z",
+          "score": 5.5
+        },
+        {
+          "repo": "Newton-School/systems-simulator",
+          "number": 67,
+          "title": "T-024: Implement scenario composer",
+          "url": "https://github.com/Newton-School/systems-simulator/issues/67",
+          "labels": [
+            "enhancement",
+            "good first issue",
+            "size/s",
+            "area/frontend"
+          ],
+          "goodFirst": true,
+          "language": "TypeScript",
+          "comments": 0,
+          "updatedAt": "2026-03-10T06:51:03Z",
+          "score": 5.5
+        },
+        {
+          "repo": "Newton-School/systems-simulator",
+          "number": 85,
+          "title": "T-042: Add `dsds compare` and `dsds cost` and `dsds lint` commands",
+          "url": "https://github.com/Newton-School/systems-simulator/issues/85",
+          "labels": [
+            "enhancement",
+            "good first issue",
+            "size/s",
+            "area/cli"
+          ],
+          "goodFirst": true,
+          "language": "TypeScript",
+          "comments": 0,
+          "updatedAt": "2026-02-23T14:00:45Z",
+          "score": 5.5
+        },
+        {
+          "repo": "Newton-School/judge0",
+          "number": 55,
+          "title": "call_callback swallows every callback failure silently",
+          "url": "https://github.com/Newton-School/judge0/issues/55",
+          "labels": [
+            "bug"
+          ],
+          "goodFirst": false,
+          "language": "HTML",
+          "comments": 0,
+          "updatedAt": "2026-10-19T08:43:21Z",
+          "score": 4.85
+        },
+        {
+          "repo": "Newton-School/watchtower",
+          "number": 190,
+          "title": "Router intent override + waitForRepoChoice re-classifies same reply forever, livelocking jobs for 2h+",
+          "url": "https://github.com/Newton-School/watchtower/issues/190",
+          "labels": [
+            "bug"
+          ],
+          "goodFirst": false,
+          "language": "TypeScript",
+          "comments": 2,
+          "updatedAt": "2026-11-22T19:02:55Z",
+          "score": 4.8
+        },
+        {
+          "repo": "Newton-School/watchtower",
+          "number": 782,
+          "title": "A lookup lists a reply file it never wrote, and the thread gets a \"didn't attach\" warning next to the CSV that did attach",
+          "url": "https://github.com/Newton-School/watchtower/issues/782",
+          "labels": [
+            "bug"
+          ],
+          "goodFirst": false,
+          "language": "TypeScript",
+          "comments": 0,
+          "updatedAt": "2026-11-22T19:02:19Z",
+          "score": 4.8
+        },
+        {
+          "repo": "Newton-School/watchtower",
+          "number": 781,
+          "title": "A lookup handed off after a human wait reads the job-start thread snapshot and misses the replies posted meanwhile",
+          "url": "https://github.com/Newton-School/watchtower/issues/781",
+          "labels": [
+            "bug"
+          ],
+          "goodFirst": false,
+          "language": "TypeScript",
+          "comments": 0,
+          "updatedAt": "2026-11-22T19:02:18Z",
+          "score": 4.8
+        }
+      ]
+    },
+    "Pixxel": {
+      "org": "pixxelhq",
+      "ok": true,
+      "total": 0,
+      "issues": []
+    },
+    "Plane": {
+      "org": "makeplane",
+      "ok": true,
+      "total": 0,
+      "issues": []
+    },
+    "Pocket FM": {
+      "org": "pocketfm",
+      "ok": false,
+      "issues": []
+    },
+    "Postman": {
+      "org": "postmanlabs",
+      "ok": true,
+      "total": 17,
+      "issues": [
+        {
+          "repo": "postmanlabs/postman-code-generators",
+          "number": 155,
+          "title": "add pure Java generator",
+          "url": "https://github.com/postmanlabs/postman-code-generators/issues/155",
+          "labels": [
+            "good first issue",
+            "feature",
+            "new-language-support",
+            "codegen"
+          ],
+          "goodFirst": true,
+          "language": "JavaScript",
+          "comments": 4,
+          "updatedAt": "2026-10-04T16:37:35Z",
+          "score": 6.51
+        },
+        {
+          "repo": "postmanlabs/postman-app-support",
+          "number": 14422,
+          "title": "[Postman CLI] pm.execution.runRequest in a local-file run ignores the local collection (empty body; lookup failure is non-fatal)",
+          "url": "https://github.com/postmanlabs/postman-app-support/issues/14422",
+          "labels": [
+            "bug",
+            "local-files",
+            "product/api-client"
+          ],
+          "goodFirst": false,
+          "language": null,
+          "comments": 2,
+          "updatedAt": "2026-11-30T05:06:48Z",
+          "score": 6.39
+        },
+        {
+          "repo": "postmanlabs/postman-app-support",
+          "number": 9811,
+          "title": "Postman uses the wrong OAuth code under certain conditions",
+          "url": "https://github.com/postmanlabs/postman-app-support/issues/9811",
+          "labels": [
+            "bug",
+            "Auth",
+            "OAuth2",
+            "product/runtime"
+          ],
+          "goodFirst": false,
+          "language": null,
+          "comments": 2,
+          "updatedAt": "2026-11-29T07:35:02Z",
+          "score": 6.39
+        },
+        {
+          "repo": "postmanlabs/postman-app-support",
+          "number": 11920,
+          "title": "Collection API not returning expected JSON",
+          "url": "https://github.com/postmanlabs/postman-app-support/issues/11920",
+          "labels": [
+            "bug",
+            "product/postman-api",
+            "product/integrations"
+          ],
+          "goodFirst": false,
+          "language": null,
+          "comments": 2,
+          "updatedAt": "2026-03-10T08:36:13Z",
+          "score": 5.39
+        },
+        {
+          "repo": "postmanlabs/postman-app-support",
+          "number": 11514,
+          "title": "Postman URL encoding for variables doesn't work",
+          "url": "https://github.com/postmanlabs/postman-app-support/issues/11514",
+          "labels": [
+            "bug",
+            "product/runtime"
+          ],
+          "goodFirst": false,
+          "language": null,
+          "comments": 1,
+          "updatedAt": "2026-02-04T17:19:50Z",
+          "score": 5.39
+        },
+        {
+          "repo": "postmanlabs/postman-app-support",
+          "number": 7113,
+          "title": "Mac app: AppleScript support for new Postman window on current desktop",
+          "url": "https://github.com/postmanlabs/postman-app-support/issues/7113",
+          "labels": [
+            "bug",
+            "platform/macOS",
+            "product/desktop-foundation",
+            "version/8",
+            "version/6"
+          ],
+          "goodFirst": false,
+          "language": null,
+          "comments": 1,
+          "updatedAt": "2026-01-14T14:59:32Z",
+          "score": 5.39
+        },
+        {
+          "repo": "postmanlabs/postman-app-support",
+          "number": 13626,
+          "title": "I can't use postman it keep flickering every time i open it",
+          "url": "https://github.com/postmanlabs/postman-app-support/issues/13626",
+          "labels": [
+            "bug",
+            "component/electron"
+          ],
+          "goodFirst": false,
+          "language": null,
+          "comments": 1,
+          "updatedAt": "2025-12-14T21:10:23Z",
+          "score": 5.39
+        },
+        {
+          "repo": "postmanlabs/postman-app-support",
+          "number": 11197,
+          "title": "Menu bar on Postman for Linux with Dark Mode",
+          "url": "https://github.com/postmanlabs/postman-app-support/issues/11197",
+          "labels": [
+            "bug",
+            "platform/linux",
+            "product/desktop-foundation",
+            "version/9",
+            "component/electron"
+          ],
+          "goodFirst": false,
+          "language": null,
+          "comments": 21,
+          "updatedAt": "2026-10-23T02:07:25Z",
+          "score": 4.89
+        }
+      ]
+    },
+    "Qure.ai": {
+      "org": "qureai",
+      "ok": true,
+      "total": 0,
+      "issues": []
+    },
+    "Rapido": {
+      "org": "roppenlabs",
+      "ok": false,
+      "issues": []
+    },
+    "Razorpay": {
+      "org": "razorpay",
+      "ok": true,
+      "total": 2,
+      "issues": [
+        {
+          "repo": "razorpay/slashdocs",
+          "number": 224,
+          "title": "Add LDAP auth, configurable self-hosting, and independently deployable MCP",
+          "url": "https://github.com/razorpay/slashdocs/issues/224",
+          "labels": [
+            "enhancement"
+          ],
+          "goodFirst": false,
+          "language": "TypeScript",
+          "comments": 0,
+          "updatedAt": "2026-10-19T12:09:14Z",
+          "score": 4.82
+        },
+        {
+          "repo": "razorpay/blade",
+          "number": 979,
+          "title": "Add as={ReactRouterLink} property for the Link component",
+          "url": "https://github.com/razorpay/blade/issues/979",
+          "labels": [
+            "enhancement",
+            ":thinking: Needs discussion",
+            "P1"
+          ],
+          "goodFirst": false,
+          "language": "TypeScript",
+          "comments": 11,
+          "updatedAt": "2025-12-17T16:30:26Z",
+          "score": 2.41
+        }
+      ]
+    },
+    "Sarvam AI": {
+      "org": "sarvamai",
+      "ok": true,
+      "total": 0,
+      "issues": []
+    },
+    "Scaler": {
+      "org": "scaleracademy",
+      "ok": true,
+      "total": 0,
+      "issues": []
+    },
+    "Setu": {
+      "org": "SetuHQ",
+      "ok": true,
+      "total": 0,
+      "issues": []
+    },
+    "SigNoz": {
+      "org": "SigNoz",
+      "ok": true,
+      "total": 44,
+      "issues": [
+        {
+          "repo": "SigNoz/charts",
+          "number": 596,
+          "title": "Enable prometheus target allocator in k8s-infra",
+          "url": "https://github.com/SigNoz/charts/issues/596",
+          "labels": [
+            "enhancement",
+            "good first issue",
+            "chart:k8s-infra"
+          ],
+          "goodFirst": true,
+          "language": "Go Template",
+          "comments": 1,
+          "updatedAt": "2026-10-02T20:03:18Z",
+          "score": 7.09
+        },
+        {
+          "repo": "SigNoz/signoz",
+          "number": 2143,
+          "title": "[operate] Docs for using Google Cloud Storage, Azure Blob Storage for long term storage",
+          "url": "https://github.com/SigNoz/signoz/issues/2143",
+          "labels": [
+            "documentation",
+            "retention",
+            "operate"
+          ],
+          "goodFirst": false,
+          "language": "TypeScript",
+          "comments": 1,
+          "updatedAt": "2026-08-20T18:03:41Z",
+          "score": 7
+        },
+        {
+          "repo": "SigNoz/signoz",
+          "number": 4080,
+          "title": "[documentation] Clearly mention list of issues supported in Formula in Query Builder",
+          "url": "https://github.com/SigNoz/signoz/issues/4080",
+          "labels": [
+            "documentation"
+          ],
+          "goodFirst": false,
+          "language": "TypeScript",
+          "comments": 1,
+          "updatedAt": "2026-04-28T09:05:46Z",
+          "score": 6.5
+        },
+        {
+          "repo": "SigNoz/foundry",
+          "number": 65,
+          "title": "[distribution] distribute via npm",
+          "url": "https://github.com/SigNoz/foundry/issues/65",
+          "labels": [
+            "enhancement",
+            "help wanted",
+            "distribution"
+          ],
+          "goodFirst": false,
+          "language": "Go",
+          "comments": 2,
+          "updatedAt": "2026-11-18T18:34:45Z",
+          "score": 6.45
+        },
+        {
+          "repo": "SigNoz/foundry",
+          "number": 235,
+          "title": "[distribution] Provide sane default install method",
+          "url": "https://github.com/SigNoz/foundry/issues/235",
+          "labels": [
+            "enhancement",
+            "help wanted",
+            "distribution"
+          ],
+          "goodFirst": false,
+          "language": "Go",
+          "comments": 1,
+          "updatedAt": "2026-11-17T17:23:00Z",
+          "score": 6.45
+        },
+        {
+          "repo": "SigNoz/foundry",
+          "number": 85,
+          "title": "[casting] Easypanel Template",
+          "url": "https://github.com/SigNoz/foundry/issues/85",
+          "labels": [
+            "enhancement",
+            "help wanted",
+            "casting"
+          ],
+          "goodFirst": false,
+          "language": "Go",
+          "comments": 1,
+          "updatedAt": "2026-11-16T01:02:26Z",
+          "score": 6.45
+        },
+        {
+          "repo": "SigNoz/foundry",
+          "number": 147,
+          "title": "[documentation] migration guide for zookeeper to clickhousekeeper and sqlite to postgresql",
+          "url": "https://github.com/SigNoz/foundry/issues/147",
+          "labels": [
+            "documentation",
+            "enhancement"
+          ],
+          "goodFirst": false,
+          "language": "Go",
+          "comments": 0,
+          "updatedAt": "2026-07-21T15:19:57Z",
+          "score": 5.95
+        },
+        {
+          "repo": "SigNoz/signoz",
+          "number": 13504,
+          "title": "[install] Default ClickHouse 25.12.5 is end of life and affected by critical RCE CVE-2026-116366 with no patch",
+          "url": "https://github.com/SigNoz/signoz/issues/13504",
+          "labels": [
+            "enhancement",
+            "install"
+          ],
+          "goodFirst": false,
+          "language": "TypeScript",
+          "comments": 2,
+          "updatedAt": "2026-11-18T11:08:48Z",
+          "score": 5.5
+        }
+      ]
+    },
+    "smallcase": {
+      "org": "smallcase",
+      "ok": true,
+      "total": 0,
+      "issues": []
+    },
+    "Spinny": {
+      "org": "Spinny-com",
+      "ok": false,
+      "issues": []
+    },
+    "ToolJet": {
+      "org": "ToolJet",
+      "ok": true,
+      "total": 66,
+      "issues": [
+        {
+          "repo": "ToolJet/ToolJet",
+          "number": 19159,
+          "title": "[docs]: Clarify inconsistent branching instructions in README",
+          "url": "https://github.com/ToolJet/ToolJet/issues/19159",
+          "labels": [
+            "documentation",
+            "platform"
+          ],
+          "goodFirst": false,
+          "language": "HTML",
+          "comments": 1,
+          "updatedAt": "2026-11-26T06:34:13Z",
+          "score": 7.5
+        },
+        {
+          "repo": "ToolJet/ToolJet",
+          "number": 18610,
+          "title": "AddNewPagePopup reads homePageId into appId and fails to exclude the current app from the app selector",
+          "url": "https://github.com/ToolJet/ToolJet/issues/18610",
+          "labels": [
+            "bug",
+            "appbuilder",
+            "page"
+          ],
+          "goodFirst": false,
+          "language": "HTML",
+          "comments": 1,
+          "updatedAt": "2026-12-04T10:11:23Z",
+          "score": 6.5
+        },
+        {
+          "repo": "ToolJet/ToolJet",
+          "number": 12682,
+          "title": "Parameter values do not get updated in Run Query Event when opened more than 1 time.",
+          "url": "https://github.com/ToolJet/ToolJet/issues/12682",
+          "labels": [
+            "bug",
+            "roadmap",
+            "appbuilder",
+            "query"
+          ],
+          "goodFirst": false,
+          "language": "HTML",
+          "comments": 2,
+          "updatedAt": "2026-11-06T10:07:57Z",
+          "score": 6.5
+        },
+        {
+          "repo": "ToolJet/ToolJet",
+          "number": 18414,
+          "title": "Header navigation dropdowns are clipped beyond the left edge of the viewport",
+          "url": "https://github.com/ToolJet/ToolJet/issues/18414",
+          "labels": [
+            "bug",
+            "platform"
+          ],
+          "goodFirst": false,
+          "language": "HTML",
+          "comments": 2,
+          "updatedAt": "2026-10-19T05:39:17Z",
+          "score": 6.5
+        },
+        {
+          "repo": "ToolJet/ToolJet",
+          "number": 18304,
+          "title": "New users who sign up with email on the website are not logged in when they reach the app",
+          "url": "https://github.com/ToolJet/ToolJet/issues/18304",
+          "labels": [
+            "bug",
+            "platform",
+            "website"
+          ],
+          "goodFirst": false,
+          "language": "HTML",
+          "comments": 2,
+          "updatedAt": "2026-10-14T18:37:36Z",
+          "score": 6.5
+        },
+        {
+          "repo": "ToolJet/ToolJet",
+          "number": 11701,
+          "title": "The boolean data type should accept only complete words of true or false values",
+          "url": "https://github.com/ToolJet/ToolJet/issues/11701",
+          "labels": [
+            "bug",
+            "platform",
+            "database"
+          ],
+          "goodFirst": false,
+          "language": "HTML",
+          "comments": 1,
+          "updatedAt": "2026-10-12T11:01:03Z",
+          "score": 6.5
+        },
+        {
+          "repo": "ToolJet/ToolJet",
+          "number": 10256,
+          "title": "Unable to retrieve default value for text input dynamically using the \"selectedRowId\" of the table.",
+          "url": "https://github.com/ToolJet/ToolJet/issues/10256",
+          "labels": [
+            "bug",
+            "appbuilder",
+            "components",
+            "Table"
+          ],
+          "goodFirst": false,
+          "language": "HTML",
+          "comments": 1,
+          "updatedAt": "2026-10-12T10:26:54Z",
+          "score": 6.5
+        },
+        {
+          "repo": "ToolJet/ToolJet",
+          "number": 9405,
+          "title": "Update `editable`  icon in table column manager when controlled by other components",
+          "url": "https://github.com/ToolJet/ToolJet/issues/9405",
+          "labels": [
+            "bug",
+            "roadmap",
+            "appbuilder",
+            "components",
+            "Table"
+          ],
+          "goodFirst": false,
+          "language": "HTML",
+          "comments": 0,
+          "updatedAt": "2026-10-12T10:02:43Z",
+          "score": 6.5
+        }
+      ]
+    },
+    "Ultrahuman": {
+      "org": "Ultrahuman-tech",
+      "ok": true,
+      "total": 0,
+      "issues": []
+    },
+    "Zepto": {
+      "org": "zeptonow",
+      "ok": true,
+      "total": 0,
+      "issues": []
+    },
+    "Zerodha": {
+      "org": "zerodha",
+      "ok": true,
+      "total": 0,
+      "issues": []
+    }
+  }
+}

@@ -6,6 +6,7 @@ import { useEffect, useState } from "react";
 import { SECTORS } from "@/lib/normalize";
 import { PATTERNS } from "@/lib/email/patterns";
 import type { Company, Match, Person } from "@/lib/types";
+import { EarnTheIntro } from "./earn-intro";
 import { Avatar, Badge, Button, EmailStatus, SourceLink, cn } from "./ui";
 
 type VerifyResult = { provider: string; mx: string[]; spf: boolean; dmarc: string | null; checks: { name: string; ok: boolean | null; detail: string }[]; checkedAt: string };
@@ -113,6 +114,8 @@ export function ProfilePanel({
             </ul>
           </Section>
         )}
+
+        <EarnTheIntro company={company} />
 
         <Section title="Experience" icon={<Briefcase className="size-3.5" />}>
           <ul className="space-y-2.5 text-sm">

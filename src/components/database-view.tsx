@@ -158,6 +158,15 @@ function CompanyRow({ c, people }: { c: Company; people: Person[] }) {
                 {c.github.activeRepos} active repos · {c.github.totalStars.toLocaleString("en-IN")} stars
                 <br />
                 {c.github.languages.join(", ")}
+                {(c.github.starterIssues?.length ?? 0) > 0 && (
+                  <>
+                    <br />
+                    <span className="font-medium text-ink">{c.github.starterIssues!.length} open starter issues</span>, e.g.{" "}
+                    <a href={c.github.starterIssues![0].url} target="_blank" rel="noreferrer" className="underline decoration-slate-300 hover:text-brand-600">
+                      {c.github.starterIssues![0].repo}#{c.github.starterIssues![0].number}
+                    </a>
+                  </>
+                )}
               </p>
             ) : (
               <p className="mt-1 text-muted">No verified public GitHub org.</p>

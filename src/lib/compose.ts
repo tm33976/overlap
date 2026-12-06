@@ -252,6 +252,19 @@ function askLine(input: ComposeInput): string {
   return `${want} ${request}`;
 }
 
+// A pull request on the company's own repo is the strongest proof there is,
+// so it replaces the project line.
+function contributionLine(input: ComposeInput, facts: FactRef[]): string | null {
+  const c = input.profile.contributions?.find((x) => x.companyId === input.company.id);
+  if (!c) return null;
+  facts.push({ id: "you-contribution", text: `Pull request ${c.repo}#${c.number}: ${c.title}`, origin: "you", source: c.url });
+  const repo = c.repo.split("/")[1] ?? c.repo;
+  const what = c.title ? `"${trimEnd(c.title)}"` : `#${c.number}`;
+  if (c.state === "merged") return `I've already contributed to ${input.company.name}: my pull request ${what} was merged into ${repo} (${c.url}).`;
+  if (c.state === "open") return `Before writing, I opened a pull request on ${repo}: ${what} (${c.url}).`;
+  return `Earlier I opened a pull request on ${repo}: ${what} (${c.url}).`;
+}
+
 function signOff(profile: Profile, tone: Tone, signature?: string): string {
   if (signature?.trim()) return signature.trim();
   const close = tone === "formal" ? "Thank you for your time," : tone === "direct" ? "Thanks," : "Thanks so much,";
@@ -273,7 +286,7 @@ export function composeEmail(input: ComposeInput, year = 2026): Composed {
   const lines = chosen.map((r) => connectionLine(r, input, year, facts)).filter(Boolean) as string[];
   const who = whoLine(profile, year, facts);
   const pitch = profile.pitch?.trim() ? trimEnd(profile.pitch) + "." : "";
-  const cred = length === "standard" || !lines.length ? credibilityLine(input, facts) : null;
+  const cred = contributionLine(input, facts) ?? (length === "standard" || !lines.length ? credibilityLine(input, facts) : null);
 
   const paragraphs = [
     greeting,
@@ -356,6 +369,7 @@ const COMMON = new Set(
 export function knownTexts(profile: Profile, person: Person, company: Company): string {
   return [
     profile.name, profile.headline, profile.pitch, profile.hometown, profile.activities, profile.cvText,
+    ...(profile.contributions ?? []).map((c) => `${c.repo} ${c.number} ${c.title}`),
     ...profile.education.map((e) => `${e.school} ${e.degree} ${e.field} ${e.startYear} ${e.endYear}`),
     ...profile.experience.map((e) => `${e.company} ${e.role} ${e.period}`),
     ...profile.projects.map((p) => `${p.name} ${p.description} ${p.tech.join(" ")}`),

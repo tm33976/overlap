@@ -1,4 +1,4 @@
-import { ArrowRight, ArrowUpRight, BadgeCheck, BellRing, Cpu, Database as DatabaseIcon, KanbanSquare, Lock, Mail, ShieldCheck, Upload, Users, type LucideIcon } from "lucide-react";
+import { ArrowRight, ArrowUpRight, BadgeCheck, BellRing, Cpu, Database as DatabaseIcon, Hammer, KanbanSquare, Lock, Mail, ShieldCheck, Upload, Users, type LucideIcon } from "lucide-react";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { EmailFunnelView, evidenceExamples } from "@/components/email-funnel";
@@ -10,6 +10,7 @@ import { COSTS } from "@/lib/costs";
 import { rankPeople } from "@/lib/match";
 import { SECTORS } from "@/lib/normalize";
 import { sampleProfile } from "@/lib/sample-profile";
+import { rankStarters } from "@/lib/starters";
 import type { Database, Reason } from "@/lib/types";
 
 const db = dbJson as unknown as Database;
@@ -69,7 +70,11 @@ function landing() {
     ...sharedReasons.filter((r) => r.kind === "stack").flatMap((r) => chip(r).split(" + ")),
   ].filter(Boolean);
 
-  return { profile, rows, total: matches.length, venn, email, person, company, terms };
+  const starterMatch = matches.find((m) => companies.get(people.get(m.personId)!.companyId)?.github?.starterIssues?.length);
+  const starterCompany = starterMatch ? companies.get(people.get(starterMatch.personId)!.companyId)! : null;
+  const starters = starterCompany ? { company: starterCompany, issues: rankStarters(profile, starterCompany).slice(0, 3) } : null;
+
+  return { profile, rows, total: matches.length, venn, email, person, company, terms, starters };
 }
 
 const FAQ = [
@@ -87,7 +92,7 @@ const FAQ = [
 ] as const;
 
 export default function Home() {
-  const { profile, rows, total, venn, email, person, company, terms } = landing();
+  const { profile, rows, total, venn, email, person, company, terms, starters } = landing();
   const funnel = db.stats.email;
   const sectors = Object.entries(db.companies.reduce<Record<string, number>>((acc, c) => ((acc[c.sector] = (acc[c.sector] ?? 0) + 1), acc), {})).sort((a, b) => b[1] - a[1]);
   const names = db.companies
@@ -307,6 +312,58 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {starters && (
+        <section id="earn" className="scroll-mt-6 border-b border-line py-20">
+          <div className="mx-auto grid max-w-6xl items-center gap-10 px-5 md:grid-cols-[1fr_1.1fr] md:px-8">
+            <SectionHead eyebrow="Beyond cold email" title="Earn the intro before you ask for one.">
+              <p>
+                Founders answer people who have already helped. For {db.stats.starterCompanies} of these companies, Overlap finds open, unclaimed issues in their public GitHub that match your skills. Ship a fix, paste the pull request link, and your email cites it, but only after GitHub confirms the pull request is in their repo and was opened from your account.
+              </p>
+              <ul className="mt-6 space-y-2 text-sm text-slate-700">
+                {[`${db.stats.starterIssues} open issues, refreshed from GitHub's public API`, "Ranked by your stack, beginner and docs labels, and recent activity", "A reminder to claim the issue first, so you never step on a maintainer"].map((t) => (
+                  <li key={t} className="flex gap-2">
+                    <BadgeCheck className="mt-0.5 size-4 shrink-0 text-emerald-600" /> {t}
+                  </li>
+                ))}
+              </ul>
+            </SectionHead>
+            <div className="card overflow-hidden">
+              <div className="flex items-center justify-between gap-2 border-b border-line px-5 py-3">
+                <p className="flex items-center gap-1.5 text-sm font-semibold text-ink">
+                  <Hammer className="size-4 text-brand-600" /> Earn the intro · {starters.company.name}
+                </p>
+                <span className="rounded-lg bg-brand-50 px-2.5 py-1 text-xs font-medium text-brand-700">Live data for the sample CV</span>
+              </div>
+              <ul className="divide-y divide-line">
+                {starters.issues.map(({ issue, fitsStack, docs, skill }) => (
+                  <li key={issue.url} className="px-5 py-3">
+                    <a href={issue.url} target="_blank" rel="noreferrer" className="text-sm font-medium text-ink hover:text-brand-700">
+                      {issue.title}
+                    </a>
+                    <p className="mt-0.5 text-xs text-muted">
+                      {issue.repo}#{issue.number} · {issue.comments} comment{issue.comments === 1 ? "" : "s"}
+                    </p>
+                    <div className="mt-1.5 flex flex-wrap gap-1">
+                      {fitsStack && <span className="rounded-md bg-emerald-50 px-1.5 py-0.5 text-[11px] font-medium text-emerald-700 ring-1 ring-emerald-100 ring-inset">{skill} is on your CV</span>}
+                      {docs && <span className="rounded-md bg-brand-50 px-1.5 py-0.5 text-[11px] font-medium text-brand-700 ring-1 ring-brand-100 ring-inset">Docs: no setup needed</span>}
+                      {issue.labels.slice(0, 2).map((l) => (
+                        <span key={l} className="rounded-md bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">
+                          {l}
+                        </span>
+                      ))}
+                    </div>
+                  </li>
+                ))}
+              </ul>
+              <div className="border-t border-line bg-slate-50 px-5 py-3 text-xs text-slate-600">
+                <p className="font-medium text-slate-500">Once GitHub confirms your pull request, the email adds a line like:</p>
+                <p className="mt-1 italic">&ldquo;Before writing, I opened a pull request on {starters.issues[0]?.issue.repo.split("/")[1]}: &hellip; (link)&rdquo;</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
 
       {funnel && (
         <section id="emails" className="scroll-mt-6 py-20">

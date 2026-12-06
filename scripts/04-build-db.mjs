@@ -30,6 +30,7 @@ const curation = await readJson("data/curation.json", {});
 const founderSites = (await readJson("data/raw/founder-sites.json", { published: {} })).published;
 const signals = await readJson("data/raw/signals.json", { founderHits: [], formatEvidence: [], gravatarChecked: 0, gravatarHits: 0, openpgpChecked: 0, openpgpHits: 0 });
 const web = await readJson("data/raw/web-evidence.json", { hits: [], formatEvidence: [], foundersSearched: 0, queries: 0 });
+const starters = await readJson("data/raw/starter-issues.json", { companies: {} });
 
 const research = [];
 for (const file of (await readdir("data/research")).sort()) {
@@ -231,6 +232,7 @@ for (const r of research) {
             .filter((t) => t.stars > 0)
             .slice(0, 3)
             .map(({ name, url, stars, description, language }) => ({ name, url, stars, description, language })),
+          starterIssues: starters.companies?.[r.name]?.issues ?? [],
         }
       : null,
     emailIntel: {
@@ -332,6 +334,8 @@ const db = {
     providers,
     patternsFound: companies.filter((c) => c.emailIntel.pattern).length,
     githubOrgs: companies.filter((c) => c.github).length,
+    starterCompanies: companies.filter((c) => c.recommendable && c.github?.starterIssues?.length).length,
+    starterIssues: companies.filter((c) => c.recommendable).reduce((s, c) => s + (c.github?.starterIssues?.length ?? 0), 0),
     email: emailFunnel,
   },
   emailStats: { priors, observed, statusCounts },

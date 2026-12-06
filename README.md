@@ -20,6 +20,8 @@ Built by Tushar Mishra for the Proofr founding engineer assignment, using [Mappe
 | Review and send | A grounded email per founder with tone and length controls and an optional open-source AI rewrite. A live truth check flags anything not backed by a fact. Test sends go only to you |
 | Track outreach | Pipeline board (To send, Sent, Replied, Meeting, Closed), follow-up reminders, follow-up drafts, notes, timeline, CSV export |
 
+**Earn the intro.** For 11 companies, the profile shows open, unclaimed issues in the company's public GitHub that match your skills. Fix one, paste the pull request link, and once GitHub confirms it is in their org and opened from your account, emails to that company cite it.
+
 **Founder emails.** 38 of the 94 founders have a confirmed address: 10 verified (a Gravatar account on that exact address) and 28 published (printed on their own site, a talk, a paper, a government filing or the company's DNS, and re-checked by a script on a live page that names them). Another 32 fit a format proven for their company, and 24 are ranked guesses. See [the method](docs/METHODOLOGY.md#3-email-finding-method).
 
 ## Run it locally
@@ -59,6 +61,7 @@ GITHUB_TOKEN=... node scripts/03-github.mjs   # verified GitHub orgs, languages,
 node scripts/03b-founder-sites.mjs  # addresses founders publish on their own sites
 node scripts/06-signals.mjs         # contacts in DMARC/TLS-RPT/SOA/RDAP, Gravatar + keys.openpgp.org lookups
 node scripts/07-web-evidence.mjs    # re-fetch every page the web search reported; keep exact matches only
+GITHUB_TOKEN=... node scripts/08-starter-issues.mjs   # open, unclaimed issues in each verified org (token optional)
 HELO_DOMAIN=... MAIL_FROM=... node scripts/05-smtp-verify.mjs   # optional, needs outbound port 25 (VPS)
 node scripts/04-build-db.mjs        # merge everything -> src/data/db.json
 ```
