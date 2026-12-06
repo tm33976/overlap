@@ -9,8 +9,7 @@
     "start": "next start",
     "lint": "eslint",
     "test": "vitest run",
-    "db:build": "node scripts/04-build-db.mjs",
-    "docs:docx": "node scripts/make-docx.mjs"
+    "db:build": "node scripts/04-build-db.mjs"
   },
   "dependencies": {
     "@mlc-ai/web-llm": "^0.2.89",
@@ -30,7 +29,6 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "babel-plugin-react-compiler": "1.0.0",
-    "docx": "^9.16.2",
     "eslint": "^10",
     "eslint-config-next": "16.5.0",
     "tailwindcss": "4.3.3",

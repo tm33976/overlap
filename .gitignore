@@ -45,4 +45,8 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-.vercel
+# local only: agent notes written by `next dev`, and the Google Doc export of docs/METHODOLOGY.md
+AGENTS.md
+/docs/*.docx
+/scripts/make-docx.mjs
+/scripts/check-docx.mjs

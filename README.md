@@ -86,7 +86,7 @@ src/lib/compose.ts   grounded email composer, follow-ups, truth check
 src/lib/email/       address patterns, candidate ranking, confidence statuses
 src/lib/ai/          WebLLM engine, Ollama client, prompts (rewrite + extraction)
 src/components/      onboarding, people, profile panel, drafts, tracker, settings
-src/app/data/        public, server-rendered database explorer
+src/app/app/data/    database explorer: every company, founder, fact and source
 scripts/             sourcing and email pipeline
 ```
 
