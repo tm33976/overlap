@@ -19,7 +19,7 @@ export function SiteHeader({ tone = "light" }: { tone?: "light" | "dark" }) {
         <Link href="/#emails" className={cn(link, "max-md:hidden")}>
           Finding emails
         </Link>
-        <Link href="/data" className={link}>
+        <Link href="/app/data" className={link}>
           Database
         </Link>
         <a href={REPO_URL} className={cn(link, "max-sm:hidden")} target="_blank" rel="noreferrer">
@@ -42,7 +42,7 @@ export function SiteFooter() {
           <span>Built by Tushar Mishra for the Proofr founding engineer assignment. Not affiliated with Mapped.</span>
         </div>
         <nav className="flex gap-4" aria-label="Footer">
-          <Link href="/data" className="hover:text-ink">
+          <Link href="/app/data" className="hover:text-ink">
             Database
           </Link>
           <Link href="/app" className="hover:text-ink">

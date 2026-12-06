@@ -113,7 +113,7 @@ export default function Home() {
             <Link href="/app" className="inline-flex h-12 items-center gap-2 rounded-xl bg-brand-600 px-6 text-[15px] font-medium text-white shadow-[0_8px_24px_rgb(24_53_196_/_0.45)] hover:bg-brand-700">
               Try it with your CV <ArrowRight className="size-4" />
             </Link>
-            <Link href="/data" className="inline-flex h-12 items-center gap-2 rounded-xl bg-white/90 px-6 text-[15px] font-medium text-brand-800 hover:bg-white">
+            <Link href="/app/data" className="inline-flex h-12 items-center gap-2 rounded-xl bg-white/90 px-6 text-[15px] font-medium text-brand-800 hover:bg-white">
               See the database
             </Link>
           </div>
@@ -404,7 +404,7 @@ export default function Home() {
                 </span>
               ))}
             </div>
-            <Link href="/data" className="mt-6 inline-flex items-center gap-1.5 text-sm font-medium text-brand-700 hover:underline">
+            <Link href="/app/data" className="mt-6 inline-flex items-center gap-1.5 text-sm font-medium text-brand-700 hover:underline">
               Browse every record and source <ArrowRight className="size-4" />
             </Link>
           </div>

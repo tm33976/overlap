@@ -12,6 +12,10 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  // One database page, inside the app shell; old links to /data keep working.
+  async redirects() {
+    return [{ source: "/data", destination: "/app/data", permanent: false }];
+  },
   async headers() {
     return [
       {
