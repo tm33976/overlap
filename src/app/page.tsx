@@ -304,7 +304,7 @@ export default function Home() {
                 <p className="mt-2 font-display text-[40px] leading-none">
                   {COSTS[0].perThousand} <span className="text-[22px] text-night-400">here</span>
                 </p>
-                <p className="mt-1.5 text-[13px] text-night-400">≈ $5 with a VPS for SMTP checks · $19–65 with SaaS finders</p>
+                <p className="mt-1.5 text-[13px] leading-relaxed text-night-400">≈ $15–30 at scale with a search API, SMTP checks and a catch-all verifier. SaaS finders: $19–65, with no proof.</p>
               </div>
             </div>
             <EmailFunnelView funnel={funnel} examples={evidenceExamples(db)} className="mt-14" />
