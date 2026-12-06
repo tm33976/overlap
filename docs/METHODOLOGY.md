@@ -2,7 +2,7 @@
 
 **Proofr founding full-stack engineer assignment · Tushar Mishra · December 2026**
 
-Tool: https://overlap-proofr-seven.vercel.app · Database with sources: https://overlap-proofr-seven.vercel.app/data · Code: https://github.com/tm33976/overlap
+Tool: https://overlap-proofr-seven.vercel.app · Database with sources: https://overlap-proofr-seven.vercel.app/app/data · Code: https://github.com/tm33976/overlap
 
 **In short**
 

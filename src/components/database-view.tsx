@@ -206,7 +206,7 @@ function CompanyRow({ c, people }: { c: Company; people: Person[] }) {
 
 export function databaseSummary(): string {
   const s = db.stats;
-  return `${s.companies} Indian startups I would want to work at as an engineer, ${s.people} founders, ${s.facts} facts from ${s.sources} distinct sources. Built for the Proofr assignment from public, primary sources. Generated ${new Date(db.generatedAt).toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" })}.`;
+  return `${s.companies} Indian startups I would want to work at as an engineer, ${s.people} founders, ${s.facts} facts from ${s.sources} distinct sources. Built for the Proofr assignment from public, primary sources. Generated ${new Date(db.generatedAt).toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Kolkata" })}.`;
 }
 
 export function DatabaseView() {
