@@ -101,7 +101,7 @@ function connectionLine(r: Reason, input: ComposeInput, year: number, facts: Fac
       return pick(
         [
           `I noticed you also studied at ${school.school}${when}, so I hoped a note from a fellow ${you} would be welcome.`,
-          `We share ${school.school}: you studied there${when}, and I'm a ${you} too.`,
+          `We share ${school.school}: you studied there${when}, and I'm ${article(you)} ${you} too.`,
           `As a fellow ${school.school} ${you}, I wanted to reach out to you directly.`,
         ],
         variant,

@@ -35,6 +35,8 @@ function list(items: string[]): string {
   return `${items.slice(0, -1).join(", ")} and ${items[items.length - 1]}`;
 }
 
+const withArticle = (noun: string) => `${/^[aeiou]/i.test(noun) ? "an" : "a"} ${noun}`;
+
 export function reasonsFor(profile: Profile, person: Person, company: Company): Reason[] {
   const reasons: Reason[] = [];
 
@@ -82,7 +84,7 @@ export function reasonsFor(profile: Profile, person: Person, company: Company): 
       reasons.push({
         kind: "worked-there",
         label: `Worked at ${company.name}`,
-        detail: `You were ${job.role ? `a ${job.role}` : "on the team"} at ${company.name}.`,
+        detail: `You were ${job.role ? withArticle(job.role) : "on the team"} at ${company.name}.`,
         weight: WEIGHTS.workedThere,
         userFact: `${job.role ?? "Worked"} at ${job.company}`,
         theirFact: `${person.role} at ${company.name}`,
@@ -94,7 +96,7 @@ export function reasonsFor(profile: Profile, person: Person, company: Company): 
       reasons.push({
         kind: "company",
         label: `Both ex-${job.company}`,
-        detail: `You were ${job.role ? `${/^[aeiou]/i.test(job.role) ? "an" : "a"} ${job.role} at` : "at"} ${job.company}; they worked there${theirs.role ? ` as ${theirs.role}` : ""} before ${company.name}.`,
+        detail: `You were ${job.role ? `${withArticle(job.role)} at` : "at"} ${job.company}; they worked there${theirs.role ? ` as ${theirs.role}` : ""} before ${company.name}.`,
         weight: WEIGHTS.company,
         userFact: `${job.role ?? "Worked"} at ${job.company}`,
         theirFact: `${theirs.role ?? "Worked"} at ${theirs.company}`,

@@ -35,6 +35,33 @@ describe("roles in time", () => {
     expect(truthCheck(`${email.subject}\n${email.body}`, profile, person, company)).toEqual([]);
   }, 30_000);
 
+  it("writes clean English for students and graduates in every variant", () => {
+    const student = sampleProfile();
+    const graduate = {
+      ...student,
+      education: student.education.map((e) => ({ ...e, endYear: 2026 })),
+      experience: student.experience.map((x) => ({ ...x, period: "May 2025 - Jul 2025" })),
+    };
+    const problems: string[] = [];
+    for (const [label, profile] of [["student", student], ["graduate", graduate]] as const) {
+      for (const m of rankPeople(profile, db).slice(0, 12)) {
+        const person = db.people.find((p) => p.id === m.personId)!;
+        const company = db.companies.find((c) => c.id === person.companyId)!;
+        for (const tone of ["warm", "direct", "formal"] as const) {
+          for (const length of ["short", "standard"] as const) {
+            for (const variant of [0, 1, 2]) {
+              const e = composeEmail({ profile, person, company, match: m, tone, length, variant }, 2026.9);
+              const text = `${e.subject}\n${e.body}`;
+              const bad = text.match(/\ba (?!uni|use|eu|one)[aeiou]\w*|\ban (?![aeiou]|hour|MBA|M\.)[b-df-hj-np-tv-z]\w*| {2,}| [.,;:!?]|\bundefined\b|\bnull\b/gi);
+              if (bad) problems.push(`${label} · ${person.name} · ${tone}/${length}/${variant}: ${[...new Set(bad)].join(" | ")}`);
+            }
+          }
+        }
+      }
+    }
+    expect(problems).toEqual([]);
+  }, 60_000);
+
   it("reads only listed skills, not the .js in framework names", () => {
     const cv = parseCv("Rohan Verma\nSKILLS\nFrameworks: React, Next.js, Node.js\nLanguages: Go, TypeScript\n", [], 2026);
     expect(cv.skills).not.toContain("JavaScript");
