@@ -1,4 +1,4 @@
-import { SECTORS, SECTOR_PHRASE, findKnownCompanies, findSchools, findSectors } from "./normalize";
+import { SECTORS, SECTOR_PHRASE, findKnownCompanies, findSchools, findSectors, isOngoing } from "./normalize";
 import type { Company, FactRef, Length, Match, Person, Profile, Reason, Tone } from "./types";
 
 export type Composed = { subject: string; body: string; factsUsed: FactRef[] };
@@ -36,9 +36,14 @@ export function studying(profile: Profile, year: number): boolean {
   return Boolean(e?.endYear && e.endYear + 0.5 >= year);
 }
 
+function currentJob(profile: Profile, year: number) {
+  const job = profile.experience[0];
+  return job && isOngoing(job.period, year) ? job : null;
+}
+
 export function identity(profile: Profile, year: number, { withSchool = true } = {}): string {
   const e = profile.education.find((x) => x.schoolId) ?? profile.education[0];
-  if (e && (studying(profile, year) || !profile.experience.length)) {
+  if (e && (studying(profile, year) || !currentJob(profile, year))) {
     const field = e.field ? FIELD_SHORT[e.field] ?? e.field : null;
     const school = withSchool ? e.school.replace(/\s*\(.*\)$/, "") : "";
     return [school, field, studying(profile, year) ? "student" : "grad"].filter(Boolean).join(" ");
@@ -56,10 +61,20 @@ function whoLine(profile: Profile, year: number, facts: FactRef[]): string {
     facts.push({ id: "you-edu", text: `${what || "Student"} at ${e.school}${e.endYear ? `, class of ${e.endYear}` : ""}`, origin: "you" });
     return `I'm ${me}, ${what ? `${article(what)} ${what} student` : "a student"} at ${e.school}${e.endYear ? `, graduating in ${e.endYear}` : ""}.`;
   }
-  const job = profile.experience[0];
+  const job = currentJob(profile, year);
   if (job?.role) {
     facts.push({ id: "you-job", text: `${job.role} at ${job.company}`, origin: "you" });
     return `I'm ${me}, ${article(job.role)} ${job.role} at ${job.company}.`;
+  }
+  if (e) {
+    const what = [e.degree, e.field].filter(Boolean).join(" ");
+    facts.push({ id: "you-edu", text: `${what || "Graduate"} at ${e.school}${e.endYear ? `, class of ${e.endYear}` : ""}`, origin: "you" });
+    return `I'm ${me}, ${what ? `${article(what)} ${what} graduate` : "a graduate"} from ${e.school}${e.endYear ? ` (class of ${e.endYear})` : ""}.`;
+  }
+  const past = profile.experience[0];
+  if (past?.role) {
+    facts.push({ id: "you-job", text: `${past.role} at ${past.company}`, origin: "you" });
+    return `I'm ${me}; most recently I was ${article(past.role)} ${past.role} at ${past.company}.`;
   }
   if (profile.headline) {
     facts.push({ id: "you-headline", text: profile.headline, origin: "you" });

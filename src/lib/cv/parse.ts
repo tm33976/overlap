@@ -3,6 +3,7 @@ import {
   companyDisplay,
   companyKey,
   findSchools,
+  isOngoing,
   findSectors,
   findSkills,
   resolvePlace,
@@ -110,6 +111,8 @@ function findLinks(text: string, extra: string[]): Profile["links"] {
   const all = [...extra, ...(withoutEmails.match(/(https?:\/\/)?(www\.)?[a-z0-9.-]+\.[a-z]{2,}(\/[^\s|,;)]*)?/gi) ?? [])];
   const links: Profile["links"] = {};
   for (const raw of all) {
+    // Degrees such as "B.Tech" or "M.Sc" look like domains (.tech is a real TLD).
+    if (!/^(https?:\/\/|www\.)/i.test(raw) && raw.split(".")[0].length < 2) continue;
     const url = raw.startsWith("http") ? raw : `https://${raw}`;
     if (/linkedin\.com\/in\//i.test(url) && !links.linkedin) links.linkedin = url.replace(/\/$/, "");
     else if (/github\.com\/[a-z0-9-]+\/?$/i.test(url) && !links.github) links.github = url.replace(/\/$/, "");
@@ -312,7 +315,8 @@ function parseInterests(lines: string[]): string[] {
 export function headlineFrom(edu: ProfileEducation[], exp: ProfileExperience[], year: number): string {
   const e = edu.find((x) => x.schoolId) ?? edu[0];
   const studying = e?.endYear && e.endYear + 0.5 >= year;
-  if (e && (studying || !exp.length)) {
+  const working = exp.length > 0 && isOngoing(exp[0].period, year);
+  if (e && (studying || !working)) {
     const what = [e.degree, e.field].filter(Boolean).join(" ") || "student";
     return `${studying ? "" : "Graduate, "}${what}${studying ? " student" : ""} at ${e.school}${e.endYear ? ` (class of ${e.endYear})` : ""}`.replace(/^Graduate, student/, "Graduate");
   }

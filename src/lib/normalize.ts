@@ -206,6 +206,24 @@ export function companyDisplay(name: string): string {
   return name.trim();
 }
 
+// ---------------------------------------------------------------- roles
+
+const MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"];
+
+// Whether a CV role is still going on at `year` (fractional: 2026.9 = late
+// 2026). "May 2025 - Jul 2025" has ended; "Jun 2026 - Present" has not. A
+// role without an end date cannot be dated, so it counts as current.
+export function isOngoing(period: string | null, year: number): boolean {
+  if (!period) return true;
+  const parts = period.trim().split(/\s*(?:[-–—]|\bto\b)\s*/i);
+  const end = parts.length > 1 ? parts[parts.length - 1] : "";
+  if (!end || /present|current|now|ongoing|till date|today/i.test(end)) return true;
+  const y = Number(end.match(/\b(19|20)\d{2}\b/)?.[0] ?? (end.match(/'(\d{2})\b/) ? `20${end.match(/'(\d{2})\b/)![1]}` : 0));
+  if (!y) return true;
+  const m = MONTHS.findIndex((name) => end.toLowerCase().includes(name));
+  return y + (m >= 0 ? (m + 1) / 12 : 1) > year;
+}
+
 // ---------------------------------------------------------------- skills
 
 // [name, category, pattern safe anywhere in a CV, extra aliases that are only
@@ -213,8 +231,8 @@ export function companyDisplay(name: string): string {
 type SkillDef = [name: string, category: string, re: RegExp, loose?: RegExp];
 
 const SKILLS: SkillDef[] = [
-  ["JavaScript", "language", /\b(javascript|es6)\b/i, /\bjs\b/i],
-  ["TypeScript", "language", /\btypescript\b/i, /\bts\b/i],
+  ["JavaScript", "language", /\b(javascript|es6)\b/i, /(?<!\.)\bjs\b/i],
+  ["TypeScript", "language", /\btypescript\b/i, /(?<!\.)\bts\b/i],
   ["Python", "language", /\bpython\b/i],
   ["Java", "language", /\bjava\b(?!script)/i],
   ["Go", "language", /\b(golang|go lang)\b/i, /(^|[\s,(/|•])go(?=[\s,)/|•]|$)/i],

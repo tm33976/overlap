@@ -13,7 +13,6 @@ import { fetchCached, readJson, statusCached, writeJson } from "./lib/net.mjs";
 import { isRoleAddress, matchPatterns } from "../src/lib/email/patterns.ts";
 
 const db = await readJson("src/data/db.json");
-const companies = new Map(db.companies.map((c) => [c.id, c]));
 const people = db.people.filter((p) => p.current);
 
 const mailtos = (record) =>

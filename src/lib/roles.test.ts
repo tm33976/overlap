@@ -1,0 +1,43 @@
+import { describe, expect, it } from "vitest";
+import dbJson from "@/data/db.json";
+import { composeEmail, truthCheck } from "./compose";
+import { parseCv } from "./cv/parse";
+import { rankPeople } from "./match";
+import { isOngoing } from "./normalize";
+import { sampleProfile } from "./sample-profile";
+import type { Database } from "./types";
+
+const db = dbJson as unknown as Database;
+
+describe("roles in time", () => {
+  it("knows when a CV role has ended", () => {
+    expect(isOngoing("May 2025 - Jul 2025", 2026.9)).toBe(false);
+    expect(isOngoing("Jun 2026 - Present", 2026.9)).toBe(true);
+    expect(isOngoing("2024 - 2025", 2026.9)).toBe(false);
+    expect(isOngoing("Oct 2026 – Mar 2027", 2026.9)).toBe(true);
+    expect(isOngoing(null, 2026.9)).toBe(true);
+  });
+
+  it("introduces a graduate by degree, not by an internship that ended", () => {
+    const base = sampleProfile();
+    const profile = {
+      ...base,
+      education: base.education.map((e) => ({ ...e, endYear: 2026 })),
+      experience: base.experience.map((x) => ({ ...x, period: "May 2025 - Jul 2025" })),
+    };
+    const match = rankPeople(profile, db)[0];
+    const person = db.people.find((p) => p.id === match.personId)!;
+    const company = db.companies.find((c) => c.id === person.companyId)!;
+    const email = composeEmail({ profile, person, company, match, tone: "warm", length: "standard", variant: 0 }, 2026.9);
+    expect(email.body).toMatch(/I'm Aarav, a B\.Tech Computer Science graduate from IIT Bombay \(class of 2026\)\./);
+    expect(email.body).not.toMatch(/I'm Aarav, a Software Engineering Intern/);
+    expect(email.subject).not.toMatch(/\bintern\b/i);
+    expect(truthCheck(`${email.subject}\n${email.body}`, profile, person, company)).toEqual([]);
+  }, 30_000);
+
+  it("reads only listed skills, not the .js in framework names", () => {
+    const cv = parseCv("Rohan Verma\nSKILLS\nFrameworks: React, Next.js, Node.js\nLanguages: Go, TypeScript\n", [], 2026);
+    expect(cv.skills).not.toContain("JavaScript");
+    expect(cv.skills).toEqual(expect.arrayContaining(["React", "Next.js", "Node.js", "Go", "TypeScript"]));
+  });
+});

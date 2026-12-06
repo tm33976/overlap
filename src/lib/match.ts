@@ -94,7 +94,7 @@ export function reasonsFor(profile: Profile, person: Person, company: Company): 
       reasons.push({
         kind: "company",
         label: `Both ex-${job.company}`,
-        detail: `You were ${job.role ? `a ${job.role}` : "at"} ${job.company}; they worked there${theirs.role ? ` as ${theirs.role}` : ""} before ${company.name}.`,
+        detail: `You were ${job.role ? `${/^[aeiou]/i.test(job.role) ? "an" : "a"} ${job.role} at` : "at"} ${job.company}; they worked there${theirs.role ? ` as ${theirs.role}` : ""} before ${company.name}.`,
         weight: WEIGHTS.company,
         userFact: `${job.role ?? "Worked"} at ${job.company}`,
         theirFact: `${theirs.role ?? "Worked"} at ${theirs.company}`,

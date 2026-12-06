@@ -43,6 +43,13 @@ describe("parseCv on the sample CV", () => {
     expect(prose.skills).not.toContain("Excel");
     expect(prose.skills).not.toContain("REST APIs");
   });
+
+  it("does not read degrees as websites", () => {
+    const degreesOnly = parseCv("Rohan Verma\nrohan@example.com | github.com/rohan-v\nEDUCATION\nIIT Roorkee\nB.Tech, Computer Science | 2022 - 2026\nM.Sc. exchange term\n", [], 2026);
+    expect(degreesOnly.links.portfolio).toBeUndefined();
+    const withSite = parseCv("Rohan Verma\nrohan.dev | B.Tech, IIT Roorkee\n", [], 2026);
+    expect(withSite.links.portfolio).toBe("https://rohan.dev");
+  });
 });
 
 describe("text helpers", () => {

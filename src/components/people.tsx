@@ -12,10 +12,11 @@ import { PageHeader } from "./app-shell";
 import { ProfilePanel } from "./profile-panel";
 import { Avatar, Badge, Button, EmailStatus, EmptyState, Input, ScoreBar, Segmented, cn } from "./ui";
 
-type ConnectionFilter = "all" | "alumni" | "colleague" | "hometown" | "stack";
+type ConnectionFilter = "all" | "alumni" | "group" | "colleague" | "hometown" | "stack";
 
 const CONNECTION_KINDS: Record<Exclude<ConnectionFilter, "all">, string[]> = {
-  alumni: ["school", "school-group"],
+  alumni: ["school"],
+  group: ["school", "school-group"],
   colleague: ["company", "worked-there"],
   hometown: ["hometown"],
   stack: ["stack", "oss"],
@@ -125,6 +126,7 @@ export function PeopleView() {
         <select value={connection} onChange={(e) => setConnection(e.target.value as ConnectionFilter)} aria-label="Connection" className="h-9 rounded-lg border border-line bg-white px-2.5 text-[13px] text-ink">
           <option value="all">Any connection</option>
           <option value="alumni">Same school</option>
+          <option value="group">Same school group (IITs, NITs…)</option>
           <option value="colleague">Same past company</option>
           <option value="hometown">Same hometown</option>
           <option value="stack">Same tech stack</option>
