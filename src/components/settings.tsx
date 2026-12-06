@@ -102,6 +102,8 @@ export function SettingsView() {
                 <Icon className="size-5 text-brand-600" />
                 <p className="mt-2 text-sm font-medium text-ink">{title}</p>
                 <p className="mt-1 text-xs text-muted">{body}</p>
+                {id === "webllm" && loading && <p className="mt-2 text-xs font-medium text-brand-700">Downloading… {progress ? Math.round(progress.p * 100) : 0}%</p>}
+                {id === "webllm" && !loading && webllmReady(settings.webllmModel) && <p className="mt-2 text-xs font-medium text-emerald-700">Loaded on this device</p>}
               </button>
             ))}
           </div>
@@ -124,15 +126,16 @@ export function SettingsView() {
               <Button variant="primary" size="sm" loading={loading} onClick={loadModel} disabled={webllmReady(settings.webllmModel)}>
                 {webllmReady(settings.webllmModel) ? "Loaded" : "Download and load"}
               </Button>
-              {progress && loading && (
-                <span className="flex flex-1 items-center gap-2 text-xs text-muted">
-                  <span className="h-1.5 w-40 overflow-hidden rounded-full bg-slate-100">
-                    <span className="block h-full bg-brand-500" style={{ width: `${Math.round(progress.p * 100)}%` }} />
-                  </span>
-                  <span className="truncate">{progress.text}</span>
-                </span>
-              )}
+              {progress && loading && <span className="text-xs font-medium text-ink tabular-nums">{Math.round(progress.p * 100)}%</span>}
             </div>
+            {progress && loading && (
+              <div className="min-w-0 space-y-1.5">
+                <div className="h-1.5 w-full overflow-hidden rounded-full bg-slate-100">
+                  <div className="h-full rounded-full bg-brand-500 transition-[width] duration-300" style={{ width: `${Math.round(progress.p * 100)}%` }} />
+                </div>
+                <p className="line-clamp-2 text-xs break-words text-muted">{progress.text}</p>
+              </div>
+            )}
             {gpu && <p className="text-xs text-rose-600">{gpu}</p>}
           </div>
 

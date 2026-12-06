@@ -14,7 +14,7 @@ const NAV = [
   { href: "/app/people", label: "People", icon: Users },
   { href: "/app/drafts", label: "Drafts", icon: Mail },
   { href: "/app/tracker", label: "Tracker", icon: KanbanSquare },
-  { href: "/data", label: "Data", icon: Database },
+  { href: "/app/data", label: "Data", icon: Database },
   { href: "/app/settings", label: "Settings", icon: Settings },
 ] as const;
 
@@ -105,9 +105,10 @@ export function PageSkeleton() {
 export function AppShell({ children }: { children: ReactNode }) {
   const hydrated = useHydrated();
   return (
-    <div className="flex h-dvh bg-canvas max-md:flex-col">
+    <div className="flex h-dvh overflow-hidden bg-canvas max-md:flex-col">
       <Sidebar />
-      <main className="min-w-0 flex-1 overflow-y-auto max-md:pb-16">{hydrated ? <Suspense fallback={<PageSkeleton />}>{children}</Suspense> : <PageSkeleton />}</main>
+      {/* relative: absolutely positioned descendants (sr-only inputs) must stay inside this scroller, or they make the whole window scroll. */}
+      <main className="relative min-w-0 flex-1 overflow-x-hidden overflow-y-auto max-md:pb-16">{hydrated ? <Suspense fallback={<PageSkeleton />}>{children}</Suspense> : <PageSkeleton />}</main>
       <Toaster />
     </div>
   );
