@@ -132,6 +132,11 @@ function CompanyRow({ c, people }: { c: Company; people: Person[] }) {
               <br />
               {c.emailIntel.pagesChecked} public pages checked{c.emailIntel.obfuscatedPages ? `, ${c.emailIntel.obfuscatedPages} with hidden addresses (skipped)` : ""}
             </p>
+            {c.emailIntel.altDomains && (
+              <p className="mt-1.5 text-slate-600">
+                Also uses <span className="font-mono text-[12px]">{c.emailIntel.altDomains.domains.join(", ")}</span>: {c.emailIntel.altDomains.why}
+              </p>
+            )}
             {(c.emailIntel.formatSources?.length ?? 0) > 0 ? (
               <p className="mt-1.5 text-slate-600">
                 Format from:{" "}
@@ -275,7 +280,7 @@ export function DatabaseView() {
                 .map(([k, v]) => `${v} ${k}`)
                 .join(", ")}. All ${s.domainsAcceptingMail} accept mail.`,
               "Checked about 400 public pages on company sites (contact, privacy, grievance-officer notices, security.txt), obeying robots.txt. A named address reveals the format. Addresses a site deliberately hides were skipped.",
-              `Searched the open web for each founder's exact candidate addresses: ${method("web")?.checked ?? 0} founders, ${method("web")?.found ?? 0} with an address printed in a talk, paper, filing, app listing or their own blog. A script re-fetched every page and kept only exact matches.`,
+              `Searched the open web for each founder's exact candidate addresses: ${method("web")?.checked ?? 0} founders, ${method("web")?.found ?? 0} with an address printed in a talk, paper, filing, app listing or their own blog. A script re-fetched every page and kept an address only if it appears exactly on a page that names the founder.`,
               `Looked for addresses companies publish in their own DNS (DMARC, TLS-RPT, SOA) and checked founders' personal sites.`,
               `Asked Gravatar and keys.openpgp.org about the top candidates. Both only list addresses their owners verified, so a hit confirms the mailbox: ${method("gravatar")?.found ?? 0} of ${method("gravatar")?.checked ?? 0} Gravatar lookups matched.`,
               `Learned each domain's format from every confirmed address (a founder's own counts double), then ranked the rest with priors calibrated on what was observed: {first}@ ${Math.round(db.emailStats.priors.first * 100)}%, {first}.{last}@ ${Math.round(db.emailStats.priors["first.last"] * 100)}%.`,

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-06T21:00:13.955Z",
+  "checkedAt": "2026-12-06T21:25:11.495Z",
   "batches": 4,
   "foundersSearched": 94,
   "queries": 292,
@@ -10,10 +10,10 @@
       "address": "soham@composio.dev",
       "url": "https://composio.dev/content/ai-agent-integration-platforms-ipaas-zapier-agent-native",
       "host": "composio.dev",
-      "sourceLabel": "Composio's own site",
+      "sourceLabel": "Composio's own site, without naming the founder",
       "snippet": "say 'hi from the composio quickstart' to soham@composio.dev",
-      "recheck": "found",
-      "use": "published"
+      "recheck": "unnamed",
+      "use": "corroboration"
     },
     {
       "personId": "soham-ganatra-composio",
@@ -109,10 +109,10 @@
       "address": "prateek@pocketfm.com",
       "url": "https://play.google.com/store/apps/details?hl=en&id=com.radio.pocketfm",
       "host": "play.google.com",
-      "sourceLabel": "play.google.com",
+      "sourceLabel": "Google Play developer contact, without naming the founder",
       "snippet": "About the developer Pocket FM Corp prateek@pocketfm.com",
-      "recheck": "found",
-      "use": "published"
+      "recheck": "unnamed",
+      "use": "corroboration"
     },
     {
       "personId": "mohit-gupta-spinny",
@@ -120,10 +120,10 @@
       "address": "mohit@spinny.com",
       "url": "https://www.companydetails.in/company/spinny-capital-private-limited",
       "host": "companydetails.in",
-      "sourceLabel": "MCA company filing (via companydetails.in)",
+      "sourceLabel": "MCA company filing (via companydetails.in), without naming the founder",
       "snippet": "The registered Email address of SPINNY CAPITAL PRIVATE LIMITED is mohit@spinny.com",
-      "recheck": "found",
-      "use": "published"
+      "recheck": "unnamed",
+      "use": "corroboration"
     },
     {
       "personId": "nishant-chandra-newton-school",
@@ -142,7 +142,7 @@
       "address": "pawan@skyroot.in",
       "url": "https://www.inspace.gov.in/sys_attachment.do?sys_id=9edfb79487451250d66165350cbb3529",
       "host": "inspace.gov.in",
-      "sourceLabel": "inspace.gov.in",
+      "sourceLabel": "IN-SPACe filing (India's space regulator)",
       "snippet": "Details of the Key Management … Pawan Kumar Chandana Co-Founder and CEO pawan@skyroot.in",
       "recheck": "found",
       "use": "published"
@@ -153,7 +153,7 @@
       "address": "srinath@agnikul.in",
       "url": "https://www.inspace.gov.in/sys_attachment.do?sys_id=9edfb79487451250d66165350cbb3529",
       "host": "inspace.gov.in",
-      "sourceLabel": "inspace.gov.in",
+      "sourceLabel": "IN-SPACe filing (India's space regulator)",
       "snippet": "Details of the Key Management Srinath Ravichandran Co-Founder & CEO srinath@agnikul.in",
       "recheck": "found",
       "use": "published"
@@ -164,7 +164,7 @@
       "address": "moin@agnikul.in",
       "url": "https://www.inspace.gov.in/sys_attachment.do?sys_id=9edfb79487451250d66165350cbb3529",
       "host": "inspace.gov.in",
-      "sourceLabel": "inspace.gov.in",
+      "sourceLabel": "IN-SPACe filing (India's space regulator)",
       "snippet": "Business Contact Syed Peer Mohamed Shah Khadri Co-Founder & COO moin@agnikul.in www.agnikul.in",
       "recheck": "found",
       "use": "published"
@@ -186,10 +186,10 @@
       "address": "kshitij@pixxel.co.in",
       "url": "https://fcc.report/ELS/pixxel-space-technologies-inc-2/0886-EX-CN-2019",
       "host": "fcc.report",
-      "sourceLabel": "fcc.report",
+      "sourceLabel": "FCC filing",
       "snippet": "Signature (Authorized person filing form): Kshitij Khandelwal … Contact Information E-Mail Address: kshitij@pixxel.co.in",
       "recheck": "fetch-failed",
-      "use": "rejected"
+      "use": "unconfirmed"
     },
     {
       "personId": "anirudh-sharma-digantara",
@@ -199,6 +199,39 @@
       "host": "innospace-masters.de",
       "sourceLabel": "innospace-masters.de",
       "snippet": "Digantara Anirudh Sharma anirudh.sharma@digantara.co.in digantara.co.in",
+      "recheck": "found",
+      "use": "published"
+    },
+    {
+      "personId": "lal-chand-bisu-kuku-fm",
+      "founder": "Lal Chand Bisu",
+      "address": "lcbisu@kukufm.com",
+      "url": "https://ewsdata.rightsindevelopment.org/projects/47954-kuku-fm/",
+      "host": "ewsdata.rightsindevelopment.org",
+      "sourceLabel": "ewsdata.rightsindevelopment.org",
+      "snippet": "Kuku FM Lal Chand Bisu Chief Executive Officer … lcbisu@kukufm.com 91springboard, Godrej & Boyce",
+      "recheck": "found",
+      "use": "published"
+    },
+    {
+      "personId": "abhimanyu-saxena-scaler",
+      "founder": "Abhimanyu Saxena",
+      "address": "abhimanyu@interviewbit.com",
+      "url": "https://www.indiafilings.com/search/interviewbit-technologies-private-limited-cin-U80902PN2019PTC183880",
+      "host": "indiafilings.com",
+      "sourceLabel": "MCA company filing (via indiafilings.com)",
+      "snippet": "Email Id | abhimanyu@interviewbit.com … Directors / Signatory Details … ANSHUMAN SINGH … ABHIMANYU SAXENA",
+      "recheck": "found",
+      "use": "published"
+    },
+    {
+      "personId": "awais-ahmed-pixxel",
+      "founder": "Awais Ahmed",
+      "address": "awais@pixxel.co.in",
+      "url": "https://www.inspace.gov.in/sys_attachment.do?sys_id=48f6bc5087f8de50d66165350cbb353e&sysparm_viewer_id=792313e387e1b550de76a8660cbb357e&sysparm_viewer_table=kb_knowledge",
+      "host": "inspace.gov.in",
+      "sourceLabel": "IN-SPACe filing (India's space regulator)",
+      "snippet": "Details of the Key Management Awais Ahmed Director awais@pixxel.co.in www.pixxel.space",
       "recheck": "found",
       "use": "published"
     },
@@ -252,7 +285,7 @@
       "address": "keertay@seekhoapp.com",
       "url": "https://apps.apple.com/ie/app/seekho-short-learning-videos/id6670752585",
       "host": "apps.apple.com",
-      "sourceLabel": "apps.apple.com",
+      "sourceLabel": "App Store developer contact",
       "snippet": "Keyaro Edutech Private Limited has identified itself as a trader for this app [...] Email keertay@seekhoapp.com",
       "recheck": "found",
       "use": "published"
@@ -296,10 +329,10 @@
       "address": "tanmai@hasura.io",
       "url": "https://www.slideshare.net/slideshow/hasura-20-webinar/243902146",
       "host": "slideshare.net",
-      "sourceLabel": "slideshare.net",
+      "sourceLabel": "slideshare.net, without naming the founder",
       "snippet": "Get In Touch [...] Hasura Discord: hasura.io/discord - Email: tanmai@hasura.io - Twitter: twitter.com/tanmaigo",
-      "recheck": "found",
-      "use": "published"
+      "recheck": "unnamed",
+      "use": "corroboration"
     },
     {
       "personId": "rajoshi-ghosh-hasura",
@@ -384,10 +417,10 @@
       "address": "vamsi@plane.so",
       "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.plane.so",
       "host": "play.google.com",
-      "sourceLabel": "play.google.com",
+      "sourceLabel": "Google Play developer contact, without naming the founder",
       "snippet": "Support email support@plane.so About the developer Plane Software, Inc. vamsi@plane.so",
-      "recheck": "found",
-      "use": "published"
+      "recheck": "unnamed",
+      "use": "corroboration"
     },
     {
       "personId": "prukalpa-sankar-atlan",
@@ -428,10 +461,10 @@
       "address": "harshil@razorpay.com",
       "url": "https://ttabvue.uspto.gov/ttabvue/v?pnam=Razorpay+Inc.++",
       "host": "ttabvue.uspto.gov",
-      "sourceLabel": "ttabvue.uspto.gov",
+      "sourceLabel": "USPTO trademark filing, without naming the founder",
       "snippet": "Defendant | Name: Razorpay Inc. | Correspondence: ... Palo Alto, CA 94306-1719 ..., harshil@razorpay.com | Mark: RAZORPAY",
-      "recheck": "found",
-      "use": "published"
+      "recheck": "unnamed",
+      "use": "corroboration"
     },
     {
       "personId": "shashank-kumar-razorpay",
@@ -537,16 +570,6 @@
       "used": true
     },
     {
-      "domain": "kukufm.com",
-      "address": "lcbisu@kukufm.com",
-      "personName": "Lal Chand Bisu",
-      "patterns": [],
-      "url": "https://ewsdata.rightsindevelopment.org/projects/47954-kuku-fm/",
-      "host": "ewsdata.rightsindevelopment.org",
-      "recheck": "no-pattern",
-      "used": false
-    },
-    {
       "domain": "scaler.com",
       "address": "pankaj.jha@scaler.com",
       "personName": "Pankaj Jha",
@@ -571,18 +594,6 @@
       "used": true
     },
     {
-      "domain": "interviewbit.com",
-      "address": "abhimanyu@interviewbit.com",
-      "personName": "Abhimanyu Saxena",
-      "patterns": [
-        "first"
-      ],
-      "url": "https://www.indiafilings.com/search/interviewbit-technologies-private-limited-cin-U80902PN2019PTC183880",
-      "host": "indiafilings.com",
-      "recheck": "found",
-      "used": true
-    },
-    {
       "domain": "skyroot.in",
       "address": "sireesh@skyroot.in",
       "personName": "Sireesh Pallikonda",
@@ -590,18 +601,6 @@
         "first"
       ],
       "url": "https://www.inspace.gov.in/sys_attachment.do?sys_id=9edfb79487451250d66165350cbb3529",
-      "host": "inspace.gov.in",
-      "recheck": "found",
-      "used": true
-    },
-    {
-      "domain": "pixxel.co.in",
-      "address": "awais@pixxel.co.in",
-      "personName": "Awais Ahmed",
-      "patterns": [
-        "first"
-      ],
-      "url": "https://www.inspace.gov.in/sys_attachment.do?sys_id=48f6bc5087f8de50d66165350cbb353e&sysparm_viewer_id=792313e387e1b550de76a8660cbb357e&sysparm_viewer_table=kb_knowledge",
       "host": "inspace.gov.in",
       "recheck": "found",
       "used": true
@@ -710,10 +709,10 @@
     }
   ],
   "counts": {
-    "reported": 44,
-    "published": 33,
-    "corroboration": 3,
-    "unconfirmed": 7,
-    "rejected": 1
+    "reported": 47,
+    "published": 30,
+    "corroboration": 9,
+    "unconfirmed": 8,
+    "rejected": 0
   }
 }

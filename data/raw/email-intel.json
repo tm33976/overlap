@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T22:14:20.886Z",
+  "generatedAt": "2026-12-06T21:25:06.024Z",
   "domains": {
     "sarvam.ai": {
       "version": 4,
@@ -2366,6 +2366,49 @@
       "robotsFound": false,
       "robotsBlocked": [],
       "pagesFetched": [],
+      "obfuscatedPages": 0,
+      "roleAddresses": [],
+      "patternEvidence": [],
+      "inferredPattern": null,
+      "patternSupport": 0,
+      "patternBasis": null
+    },
+    "pixxel.co.in": {
+      "version": 4,
+      "checkedAt": "2026-12-06T21:25:05.802Z",
+      "mx": [
+        "aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com"
+      ],
+      "provider": "Google Workspace",
+      "acceptsMail": true,
+      "spf": true,
+      "dmarc": "quarantine",
+      "robotsFound": true,
+      "robotsBlocked": [],
+      "pagesFetched": [
+        "https://pixxel.co.in/",
+        "https://pixxel.co.in/contact",
+        "https://pixxel.co.in/contact-us",
+        "https://pixxel.co.in/about",
+        "https://pixxel.co.in/about-us",
+        "https://pixxel.co.in/company",
+        "https://pixxel.co.in/team",
+        "https://pixxel.co.in/privacy",
+        "https://pixxel.co.in/privacy-policy",
+        "https://pixxel.co.in/terms",
+        "https://pixxel.co.in/terms-of-service",
+        "https://pixxel.co.in/terms-and-conditions",
+        "https://pixxel.co.in/grievance",
+        "https://pixxel.co.in/grievance-redressal",
+        "https://pixxel.co.in/legal",
+        "https://pixxel.co.in/careers",
+        "https://pixxel.co.in/security",
+        "https://pixxel.co.in/.well-known/security.txt"
+      ],
       "obfuscatedPages": 0,
       "roleAddresses": [],
       "patternEvidence": [],

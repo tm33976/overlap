@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-12-06T21:00:34.829Z",
+  "generatedAt": "2026-12-06T21:26:08.638Z",
   "companies": [
     {
       "id": "agnikul-cosmos",
@@ -40,14 +40,15 @@
         "evidence": [],
         "formatSources": [
           {
-            "label": "inspace.gov.in",
+            "label": "IN-SPACe filing (India's space regulator)",
             "url": "https://www.inspace.gov.in/sys_attachment.do?sys_id=9edfb79487451250d66165350cbb3529"
           },
           {
-            "label": "inspace.gov.in",
+            "label": "IN-SPACe filing (India's space regulator)",
             "url": "https://www.inspace.gov.in/sys_attachment.do?sys_id=9edfb79487451250d66165350cbb3529"
           }
         ],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "vendor_relations@agnikul.in",
@@ -151,6 +152,7 @@
         "patternSupport": 0,
         "evidence": [],
         "formatSources": [],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "support@apna.co",
@@ -310,6 +312,7 @@
             "url": "https://www.buzzsprout.com/190346/episode_players/12386392-243-nikhil-nandagopal-cares-deeply-about-the-problems-we-solve?client_source=large_player&referrer=https%3A%2F%2Fwww.buzzsprout.com%2F190346.js%3Fartist%3D"
           }
         ],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "sales@appsmith.com",
@@ -472,6 +475,7 @@
         "patternSupport": 0,
         "evidence": [],
         "formatSources": [],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "privacy@atlan.com",
@@ -577,6 +581,7 @@
         "patternSupport": 0,
         "evidence": [],
         "formatSources": [],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "hello@atomicwork.com",
@@ -733,6 +738,7 @@
         "patternSupport": 0,
         "evidence": [],
         "formatSources": [],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "hello@bolna.ai",
@@ -894,6 +900,7 @@
             "url": "https://www.vcnewsdaily.com/BrowserStack/venture-funding.php"
           }
         ],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "press@browserstack.com",
@@ -1039,6 +1046,7 @@
         "patternSupport": 0,
         "evidence": [],
         "formatSources": [],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "care@cashfree.com",
@@ -1150,6 +1158,7 @@
             "url": "https://stars.substack.com/p/mukul-rastogi-of-classplus"
           }
         ],
+        "altDomains": null,
         "roleAddresses": [],
         "pagesChecked": 0,
         "robotsBlocked": 0,
@@ -1290,10 +1299,11 @@
             "url": "https://kvaidya.com/"
           },
           {
-            "label": "Composio's own site",
+            "label": "Composio's own site, without naming the founder",
             "url": "https://composio.dev/content/ai-agent-integration-platforms-ipaas-zapier-agent-native"
           }
         ],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "support@composio.dev",
@@ -1446,6 +1456,7 @@
         "patternSupport": 0,
         "evidence": [],
         "formatSources": [],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "security@cred.club",
@@ -1543,6 +1554,7 @@
             "url": "https://luma.com/5zqmpjom"
           }
         ],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "contact@cynlr.com",
@@ -1653,6 +1665,7 @@
             "url": "https://innospace-masters.de/space-mission-assurance-platform/"
           }
         ],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "info@digantara.co.in",
@@ -1806,6 +1819,7 @@
             "url": "https://www.issuewire.com/goibibo-ex-cofounders-backed-eka-care-first-healthcare-platform-to-integrate-covid-vaccination-booking-1702744256753950"
           }
         ],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "contact@eka.care",
@@ -1925,6 +1939,7 @@
             "url": "https://www.insiderbiz.in/company/CUBE26-AUTOMOTIVE-RESEARCH-PRIVATE-LIMITED"
           }
         ],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "customercare@eulermotors.com",
@@ -2034,6 +2049,7 @@
             "url": "https://www.companydetails.in/company/exponent-energy-private-limited"
           }
         ],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "grievances@exponent.energy",
@@ -2149,6 +2165,7 @@
         "patternSupport": 0,
         "evidence": [],
         "formatSources": [],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "hello@gnani.ai",
@@ -2296,10 +2313,11 @@
         "evidence": [],
         "formatSources": [
           {
-            "label": "slideshare.net",
+            "label": "slideshare.net, without naming the founder",
             "url": "https://www.slideshare.net/slideshow/hasura-20-webinar/243902146"
           }
         ],
+        "altDomains": null,
         "roleAddresses": [],
         "pagesChecked": 8,
         "robotsBlocked": 0,
@@ -2442,6 +2460,7 @@
         "patternSupport": 0,
         "evidence": [],
         "formatSources": [],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "privacy@hevodata.com",
@@ -2551,6 +2570,7 @@
         "patternSupport": 0,
         "evidence": [],
         "formatSources": [],
+        "altDomains": null,
         "roleAddresses": [],
         "pagesChecked": 0,
         "robotsBlocked": 0,
@@ -2682,6 +2702,7 @@
             "url": "https://juspay.io/privacy-policy"
           }
         ],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "biz@juspay.in",
@@ -2789,6 +2810,7 @@
         "patternSupport": 0,
         "evidence": [],
         "formatSources": [],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "feedback@khatabook.com",
@@ -2890,6 +2912,7 @@
         "patternSupport": 0,
         "evidence": [],
         "formatSources": [],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "support@kukufm.com",
@@ -3043,6 +3066,7 @@
             "url": "https://www.tofler.in/incanus-technologies-private-limited/company/U80100KA2018PTC115606"
           }
         ],
+        "altDomains": null,
         "roleAddresses": [],
         "pagesChecked": 10,
         "robotsBlocked": 0,
@@ -3145,6 +3169,7 @@
             "url": "https://neysa.ai/press-release/neysa-raises-20-million-in-seed-funding-to-accelerate-generative-ai-adoption-for-enterprises/"
           }
         ],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "support@neysa.ai",
@@ -3243,7 +3268,7 @@
       "name": "Pixxel",
       "website": "https://www.pixxel.space",
       "domain": "pixxel.space",
-      "emailDomain": "pixxel.space",
+      "emailDomain": "pixxel.co.in",
       "oneLiner": "Builds and operates hyperspectral Earth-observation satellites plus Aurora analytics software; also manufactures satellites for others.",
       "sector": "deeptech",
       "sectors": [
@@ -3293,26 +3318,39 @@
         ]
       },
       "emailIntel": {
-        "domain": "pixxel.space",
+        "domain": "pixxel.co.in",
         "provider": "Google Workspace",
         "mx": [
-          "smtp.google.com"
+          "aspmx.l.google.com",
+          "alt2.aspmx.l.google.com",
+          "alt1.aspmx.l.google.com"
         ],
         "acceptsMail": true,
         "spf": true,
-        "dmarc": "reject",
-        "pattern": null,
-        "patternBasis": null,
-        "patternSupport": 0,
+        "dmarc": "quarantine",
+        "pattern": "first",
+        "patternBasis": "published",
+        "patternSupport": 1,
         "evidence": [],
-        "formatSources": [],
+        "formatSources": [
+          {
+            "label": "IN-SPACe filing (India's space regulator)",
+            "url": "https://www.inspace.gov.in/sys_attachment.do?sys_id=48f6bc5087f8de50d66165350cbb353e&sysparm_viewer_id=792313e387e1b550de76a8660cbb357e&sysparm_viewer_table=kb_knowledge"
+          }
+        ],
+        "altDomains": {
+          "domains": [
+            "pixxel.space"
+          ],
+          "why": "The website domain. The founders' own addresses (an IN-SPACe filing, an FCC filing) use pixxel.co.in, so that is the mail domain used for them; both run on Google Workspace."
+        },
         "roleAddresses": [],
-        "pagesChecked": 6,
+        "pagesChecked": 18,
         "robotsBlocked": 0,
-        "obfuscatedPages": 2,
+        "obfuscatedPages": 0,
         "catchAll": null,
         "smtpChecked": false,
-        "checkedAt": "2026-12-05T22:06:02.659Z"
+        "checkedAt": "2026-12-06T21:25:05.802Z"
       },
       "fit": {
         "score": 4,
@@ -3441,10 +3479,11 @@
         "evidence": [],
         "formatSources": [
           {
-            "label": "play.google.com",
+            "label": "Google Play developer contact, without naming the founder",
             "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.plane.so"
           }
         ],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "support@plane.so",
@@ -3565,14 +3604,15 @@
         "evidence": [],
         "formatSources": [
           {
-            "label": "play.google.com",
-            "url": "https://play.google.com/store/apps/details?hl=en&id=com.radio.pocketfm"
-          },
-          {
             "label": "vcnewsdaily.com listing (source not stated)",
             "url": "https://www.vcnewsdaily.com/Pocket%20FM/venture-funding.php"
+          },
+          {
+            "label": "Google Play developer contact, without naming the founder",
+            "url": "https://play.google.com/store/apps/details?hl=en&id=com.radio.pocketfm"
           }
         ],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "privacy@pocketfm.com",
@@ -3728,6 +3768,7 @@
             "url": "https://gravatar.com/abhijit074056a05e"
           }
         ],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "info@postman.com",
@@ -3836,6 +3877,7 @@
             "url": "https://www.vcnewsdaily.com/Qure.ai/venture-funding.php"
           }
         ],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "partner@qure.ai",
@@ -3968,6 +4010,7 @@
             "url": "https://www.indiafilings.com/search/roppen-transportation-services-private-limited-cin-U60231TG2015PTC097115"
           }
         ],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "nodalofficer@rapido.bike",
@@ -4122,6 +4165,7 @@
             "url": "https://gravatar.com/supershashank"
           }
         ],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "dpo@razorpay.com",
@@ -4219,6 +4263,7 @@
             "url": "https://www.ssn.edu.in/wp-content/uploads/2025/03/5.4.1_Alumni-Contribution-List.pdf"
           }
         ],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "care@rocketlane.com",
@@ -4347,6 +4392,7 @@
         "patternSupport": 0,
         "evidence": [],
         "formatSources": [],
+        "altDomains": null,
         "roleAddresses": [],
         "pagesChecked": 8,
         "robotsBlocked": 0,
@@ -4494,6 +4540,12 @@
             "url": "https://fp.scaler.com/terms"
           }
         ],
+        "altDomains": {
+          "domains": [
+            "interviewbit.com"
+          ],
+          "why": "Scaler's legal entity is InterviewBit Technologies; its company filing lists a founder at interviewbit.com, which still has Google Workspace MX."
+        },
         "roleAddresses": [
           {
             "email": "support@scaler.com",
@@ -4604,10 +4656,11 @@
         "evidence": [],
         "formatSources": [
           {
-            "label": "apps.apple.com",
+            "label": "App Store developer contact",
             "url": "https://apps.apple.com/ie/app/seekho-short-learning-videos/id6670752585"
           }
         ],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "support@seekhoapp.com",
@@ -4715,6 +4768,7 @@
         "patternSupport": 0,
         "evidence": [],
         "formatSources": [],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "sales@setu.co",
@@ -4863,6 +4917,7 @@
             "url": "https://signoz.io/legal/privacy/"
           }
         ],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "hello@signoz.io",
@@ -4957,7 +5012,7 @@
         "evidence": [],
         "formatSources": [
           {
-            "label": "inspace.gov.in",
+            "label": "IN-SPACe filing (India's space regulator)",
             "url": "https://www.inspace.gov.in/sys_attachment.do?sys_id=9edfb79487451250d66165350cbb3529"
           },
           {
@@ -4965,6 +5020,7 @@
             "url": "https://www.inspace.gov.in/sys_attachment.do?sys_id=9edfb79487451250d66165350cbb3529"
           }
         ],
+        "altDomains": null,
         "roleAddresses": [],
         "pagesChecked": 5,
         "robotsBlocked": 0,
@@ -5110,6 +5166,7 @@
             "url": "https://gravatar.com/anugrah575199717"
           }
         ],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "support@smallcase.com",
@@ -5225,6 +5282,7 @@
             "url": "https://arxiv.org/html/2604.03279"
           }
         ],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "legal@smallest.ai",
@@ -5380,10 +5438,11 @@
         "evidence": [],
         "formatSources": [
           {
-            "label": "MCA company filing (via companydetails.in)",
+            "label": "MCA company filing (via companydetails.in), without naming the founder",
             "url": "https://www.companydetails.in/company/spinny-capital-private-limited"
           }
         ],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "contact@spinny.com",
@@ -5525,6 +5584,7 @@
             "url": "https://gravatar.com/shubham9cc59a8fbe"
           }
         ],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "hello@tooljet.com",
@@ -5650,6 +5710,7 @@
         "patternSupport": 0,
         "evidence": [],
         "formatSources": [],
+        "altDomains": null,
         "roleAddresses": [
           {
             "email": "support@ultrahuman.com",
@@ -5771,6 +5832,7 @@
         "patternSupport": 0,
         "evidence": [],
         "formatSources": [],
+        "altDomains": null,
         "roleAddresses": [],
         "pagesChecked": 17,
         "robotsBlocked": 0,
@@ -5912,6 +5974,7 @@
             "url": "https://gravatar.com/nithinkamath1"
           }
         ],
+        "altDomains": null,
         "roleAddresses": [],
         "pagesChecked": 3,
         "robotsBlocked": 0,
@@ -6051,21 +6114,21 @@
           {
             "address": "pratyush@sarvam.ai",
             "pattern": "first",
-            "confidence": 0.684,
+            "confidence": 0.689,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "pratyush.kumar@sarvam.ai",
             "pattern": "first.last",
-            "confidence": 0.156,
+            "confidence": 0.153,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
           {
             "address": "pkumar@sarvam.ai",
             "pattern": "flast",
-            "confidence": 0.044,
+            "confidence": 0.043,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -6087,7 +6150,7 @@
         "best": {
           "address": "pratyush@sarvam.ai",
           "pattern": "first",
-          "confidence": 0.684,
+          "confidence": 0.689,
           "status": "guess",
           "why": "Common founder format {first}"
         }
@@ -6180,21 +6243,21 @@
           {
             "address": "vivek@sarvam.ai",
             "pattern": "first",
-            "confidence": 0.684,
+            "confidence": 0.689,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "vivek.raghavan@sarvam.ai",
             "pattern": "first.last",
-            "confidence": 0.156,
+            "confidence": 0.153,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
           {
             "address": "vraghavan@sarvam.ai",
             "pattern": "flast",
-            "confidence": 0.044,
+            "confidence": 0.043,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -6216,7 +6279,7 @@
         "best": {
           "address": "vivek@sarvam.ai",
           "pattern": "first",
-          "confidence": 0.684,
+          "confidence": 0.689,
           "status": "guess",
           "why": "Common founder format {first}"
         }
@@ -6280,20 +6343,19 @@
       "email": {
         "candidates": [
           {
-            "address": "soham@composio.dev",
-            "pattern": "first",
-            "confidence": 0.95,
-            "status": "published",
-            "why": "Published on Composio's own site",
-            "source": "https://composio.dev/content/ai-agent-integration-platforms-ipaas-zapier-agent-native"
-          },
-          {
             "address": "soham.g@composio.dev",
             "pattern": "other",
             "confidence": 0.95,
             "status": "published",
             "why": "Published on dev.to",
             "source": "https://dev.to/sohamganatra"
+          },
+          {
+            "address": "soham@composio.dev",
+            "pattern": "first",
+            "confidence": 0.85,
+            "status": "likely",
+            "why": "Matches the format published on composio.dev"
           },
           {
             "address": "soham.ganatra@composio.dev",
@@ -6312,18 +6374,18 @@
           {
             "address": "ganatra@composio.dev",
             "pattern": "last",
-            "confidence": 0.011,
+            "confidence": 0.012,
             "status": "guess",
             "why": "Common founder format {last}"
           }
         ],
         "best": {
-          "address": "soham@composio.dev",
-          "pattern": "first",
+          "address": "soham.g@composio.dev",
+          "pattern": "other",
           "confidence": 0.95,
           "status": "published",
-          "why": "Published on Composio's own site",
-          "source": "https://composio.dev/content/ai-agent-integration-platforms-ipaas-zapier-agent-native"
+          "why": "Published on dev.to",
+          "source": "https://dev.to/sohamganatra"
         }
       }
     },
@@ -6413,14 +6475,14 @@
           {
             "address": "vaidya@composio.dev",
             "pattern": "last",
-            "confidence": 0.011,
+            "confidence": 0.012,
             "status": "guess",
             "why": "Common founder format {last}"
           },
           {
             "address": "karanvaidya@composio.dev",
             "pattern": "firstlast",
-            "confidence": 0.009,
+            "confidence": 0.01,
             "status": "guess",
             "why": "Common founder format {first}{last}"
           }
@@ -6501,21 +6563,21 @@
           {
             "address": "maitreya@bolna.ai",
             "pattern": "first",
-            "confidence": 0.684,
+            "confidence": 0.689,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "maitreya.wagh@bolna.ai",
             "pattern": "first.last",
-            "confidence": 0.156,
+            "confidence": 0.153,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
           {
             "address": "mwagh@bolna.ai",
             "pattern": "flast",
-            "confidence": 0.044,
+            "confidence": 0.043,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -6537,7 +6599,7 @@
         "best": {
           "address": "maitreya@bolna.ai",
           "pattern": "first",
-          "confidence": 0.684,
+          "confidence": 0.689,
           "status": "guess",
           "why": "Common founder format {first}"
         }
@@ -6611,21 +6673,21 @@
           {
             "address": "prateek@bolna.ai",
             "pattern": "first",
-            "confidence": 0.684,
+            "confidence": 0.689,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "prateek.sachan@bolna.ai",
             "pattern": "first.last",
-            "confidence": 0.156,
+            "confidence": 0.153,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
           {
             "address": "psachan@bolna.ai",
             "pattern": "flast",
-            "confidence": 0.044,
+            "confidence": 0.043,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -6647,7 +6709,7 @@
         "best": {
           "address": "prateek@bolna.ai",
           "pattern": "first",
-          "confidence": 0.684,
+          "confidence": 0.689,
           "status": "guess",
           "why": "Common founder format {first}"
         }
@@ -6745,14 +6807,14 @@
           {
             "address": "kamath@smallest.ai",
             "pattern": "last",
-            "confidence": 0.011,
+            "confidence": 0.012,
             "status": "guess",
             "why": "Common founder format {last}"
           },
           {
             "address": "sudarshankamath@smallest.ai",
             "pattern": "firstlast",
-            "confidence": 0.009,
+            "confidence": 0.01,
             "status": "guess",
             "why": "Common founder format {first}{last}"
           }
@@ -6843,14 +6905,14 @@
           {
             "address": "mandloi@smallest.ai",
             "pattern": "last",
-            "confidence": 0.011,
+            "confidence": 0.012,
             "status": "guess",
             "why": "Common founder format {last}"
           },
           {
             "address": "akshatmandloi@smallest.ai",
             "pattern": "firstlast",
-            "confidence": 0.009,
+            "confidence": 0.01,
             "status": "guess",
             "why": "Common founder format {first}{last}"
           }
@@ -6925,21 +6987,21 @@
           {
             "address": "ganesh@gnani.ai",
             "pattern": "first",
-            "confidence": 0.684,
+            "confidence": 0.689,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "ganesh.gopalan@gnani.ai",
             "pattern": "first.last",
-            "confidence": 0.156,
+            "confidence": 0.153,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
           {
             "address": "ggopalan@gnani.ai",
             "pattern": "flast",
-            "confidence": 0.044,
+            "confidence": 0.043,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -6961,7 +7023,7 @@
         "best": {
           "address": "ganesh@gnani.ai",
           "pattern": "first",
-          "confidence": 0.684,
+          "confidence": 0.689,
           "status": "guess",
           "why": "Common founder format {first}"
         }
@@ -7043,21 +7105,21 @@
           {
             "address": "ananth@gnani.ai",
             "pattern": "first",
-            "confidence": 0.684,
+            "confidence": 0.689,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "ananth.nagaraj@gnani.ai",
             "pattern": "first.last",
-            "confidence": 0.156,
+            "confidence": 0.153,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
           {
             "address": "anagaraj@gnani.ai",
             "pattern": "flast",
-            "confidence": 0.044,
+            "confidence": 0.043,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -7079,7 +7141,7 @@
         "best": {
           "address": "ananth@gnani.ai",
           "pattern": "first",
-          "confidence": 0.684,
+          "confidence": 0.689,
           "status": "guess",
           "why": "Common founder format {first}"
         }
@@ -7114,21 +7176,21 @@
           {
             "address": "bharath@gnani.ai",
             "pattern": "first",
-            "confidence": 0.684,
+            "confidence": 0.689,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "bharath.shankar@gnani.ai",
             "pattern": "first.last",
-            "confidence": 0.156,
+            "confidence": 0.153,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
           {
             "address": "bshankar@gnani.ai",
             "pattern": "flast",
-            "confidence": 0.044,
+            "confidence": 0.043,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -7150,7 +7212,7 @@
         "best": {
           "address": "bharath@gnani.ai",
           "pattern": "first",
-          "confidence": 0.684,
+          "confidence": 0.689,
           "status": "guess",
           "why": "Common founder format {first}"
         }
@@ -7218,21 +7280,21 @@
           {
             "address": "vijay@atomicwork.com",
             "pattern": "first",
-            "confidence": 0.684,
+            "confidence": 0.689,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "vijay.rayapati@atomicwork.com",
             "pattern": "first.last",
-            "confidence": 0.156,
+            "confidence": 0.153,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
           {
             "address": "vrayapati@atomicwork.com",
             "pattern": "flast",
-            "confidence": 0.044,
+            "confidence": 0.043,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -7254,7 +7316,7 @@
         "best": {
           "address": "vijay@atomicwork.com",
           "pattern": "first",
-          "confidence": 0.684,
+          "confidence": 0.689,
           "status": "guess",
           "why": "Common founder format {first}"
         }
@@ -7310,21 +7372,21 @@
           {
             "address": "kiran@atomicwork.com",
             "pattern": "first",
-            "confidence": 0.684,
+            "confidence": 0.689,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "kiran.darisi@atomicwork.com",
             "pattern": "first.last",
-            "confidence": 0.156,
+            "confidence": 0.153,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
           {
             "address": "kdarisi@atomicwork.com",
             "pattern": "flast",
-            "confidence": 0.044,
+            "confidence": 0.043,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -7346,7 +7408,7 @@
         "best": {
           "address": "kiran@atomicwork.com",
           "pattern": "first",
-          "confidence": 0.684,
+          "confidence": 0.689,
           "status": "guess",
           "why": "Common founder format {first}"
         }
@@ -7398,21 +7460,21 @@
           {
             "address": "parsuram@atomicwork.com",
             "pattern": "first",
-            "confidence": 0.684,
+            "confidence": 0.689,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "parsuram.vijayasankar@atomicwork.com",
             "pattern": "first.last",
-            "confidence": 0.156,
+            "confidence": 0.153,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
           {
             "address": "pvijayasankar@atomicwork.com",
             "pattern": "flast",
-            "confidence": 0.044,
+            "confidence": 0.043,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -7434,7 +7496,7 @@
         "best": {
           "address": "parsuram@atomicwork.com",
           "pattern": "first",
-          "confidence": 0.684,
+          "confidence": 0.689,
           "status": "guess",
           "why": "Common founder format {first}"
         }
@@ -7741,7 +7803,7 @@
           {
             "address": "prashant.warier@qure.ai",
             "pattern": "first.last",
-            "confidence": 0.138,
+            "confidence": 0.137,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
@@ -7755,7 +7817,7 @@
           {
             "address": "warier@qure.ai",
             "pattern": "last",
-            "confidence": 0.021,
+            "confidence": 0.022,
             "status": "guess",
             "why": "Common founder format {last}"
           },
@@ -7860,7 +7922,7 @@
           {
             "address": "pooja.rao@qure.ai",
             "pattern": "first.last",
-            "confidence": 0.138,
+            "confidence": 0.137,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
@@ -7874,7 +7936,7 @@
           {
             "address": "rao@qure.ai",
             "pattern": "last",
-            "confidence": 0.021,
+            "confidence": 0.022,
             "status": "guess",
             "why": "Common founder format {last}"
           },
@@ -7962,7 +8024,7 @@
           {
             "address": "vikalp.sahni@eka.care",
             "pattern": "first.last",
-            "confidence": 0.138,
+            "confidence": 0.137,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
@@ -7976,7 +8038,7 @@
           {
             "address": "sahni@eka.care",
             "pattern": "last",
-            "confidence": 0.021,
+            "confidence": 0.022,
             "status": "guess",
             "why": "Common founder format {last}"
           },
@@ -8057,7 +8119,7 @@
           {
             "address": "deepak.tuli@eka.care",
             "pattern": "first.last",
-            "confidence": 0.138,
+            "confidence": 0.137,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
@@ -8071,7 +8133,7 @@
           {
             "address": "tuli@eka.care",
             "pattern": "last",
-            "confidence": 0.021,
+            "confidence": 0.022,
             "status": "guess",
             "why": "Common founder format {last}"
           },
@@ -8166,21 +8228,21 @@
           {
             "address": "aadit@zepto.com",
             "pattern": "first",
-            "confidence": 0.684,
+            "confidence": 0.689,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "aadit.palicha@zepto.com",
             "pattern": "first.last",
-            "confidence": 0.156,
+            "confidence": 0.153,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
           {
             "address": "apalicha@zepto.com",
             "pattern": "flast",
-            "confidence": 0.044,
+            "confidence": 0.043,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -8202,7 +8264,7 @@
         "best": {
           "address": "aadit@zepto.com",
           "pattern": "first",
-          "confidence": 0.684,
+          "confidence": 0.689,
           "status": "guess",
           "why": "Common founder format {first}"
         }
@@ -8271,21 +8333,21 @@
           {
             "address": "kaivalya@zepto.com",
             "pattern": "first",
-            "confidence": 0.684,
+            "confidence": 0.689,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "kaivalya.vohra@zepto.com",
             "pattern": "first.last",
-            "confidence": 0.156,
+            "confidence": 0.153,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
           {
             "address": "kvohra@zepto.com",
             "pattern": "flast",
-            "confidence": 0.044,
+            "confidence": 0.043,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -8307,7 +8369,7 @@
         "best": {
           "address": "kaivalya@zepto.com",
           "pattern": "first",
-          "confidence": 0.684,
+          "confidence": 0.689,
           "status": "guess",
           "why": "Common founder format {first}"
         }
@@ -8381,7 +8443,7 @@
           {
             "address": "aravind.sanka@rapido.bike",
             "pattern": "first.last",
-            "confidence": 0.138,
+            "confidence": 0.137,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
@@ -8395,7 +8457,7 @@
           {
             "address": "sanka@rapido.bike",
             "pattern": "last",
-            "confidence": 0.021,
+            "confidence": 0.022,
             "status": "guess",
             "why": "Common founder format {last}"
           },
@@ -8484,7 +8546,7 @@
           {
             "address": "pavan.guntupalli@rapido.bike",
             "pattern": "first.last",
-            "confidence": 0.138,
+            "confidence": 0.137,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
@@ -8498,7 +8560,7 @@
           {
             "address": "guntupalli@rapido.bike",
             "pattern": "last",
-            "confidence": 0.021,
+            "confidence": 0.022,
             "status": "guess",
             "why": "Common founder format {last}"
           },
@@ -8674,14 +8736,14 @@
           {
             "address": "nayak@pocketfm.com",
             "pattern": "last",
-            "confidence": 0.011,
+            "confidence": 0.012,
             "status": "guess",
             "why": "Common founder format {last}"
           },
           {
             "address": "rohannayak@pocketfm.com",
             "pattern": "firstlast",
-            "confidence": 0.009,
+            "confidence": 0.01,
             "status": "guess",
             "why": "Common founder format {first}{last}"
           }
@@ -8761,10 +8823,9 @@
           {
             "address": "prateek@pocketfm.com",
             "pattern": "first",
-            "confidence": 0.95,
-            "status": "published",
-            "why": "Published on play.google.com",
-            "source": "https://play.google.com/store/apps/details?hl=en&id=com.radio.pocketfm"
+            "confidence": 0.85,
+            "status": "likely",
+            "why": "Matches the format published on pocketfm.com"
           },
           {
             "address": "prateek.dixit@pocketfm.com",
@@ -8783,14 +8844,14 @@
           {
             "address": "dixit@pocketfm.com",
             "pattern": "last",
-            "confidence": 0.011,
+            "confidence": 0.012,
             "status": "guess",
             "why": "Common founder format {last}"
           },
           {
             "address": "prateekdixit@pocketfm.com",
             "pattern": "firstlast",
-            "confidence": 0.009,
+            "confidence": 0.01,
             "status": "guess",
             "why": "Common founder format {first}{last}"
           }
@@ -8798,10 +8859,9 @@
         "best": {
           "address": "prateek@pocketfm.com",
           "pattern": "first",
-          "confidence": 0.95,
-          "status": "published",
-          "why": "Published on play.google.com",
-          "source": "https://play.google.com/store/apps/details?hl=en&id=com.radio.pocketfm"
+          "confidence": 0.85,
+          "status": "likely",
+          "why": "Matches the format published on pocketfm.com"
         }
       }
     },
@@ -8947,23 +9007,31 @@
       "email": {
         "candidates": [
           {
+            "address": "lcbisu@kukufm.com",
+            "pattern": "other",
+            "confidence": 0.95,
+            "status": "published",
+            "why": "Published on ewsdata.rightsindevelopment.org",
+            "source": "https://ewsdata.rightsindevelopment.org/projects/47954-kuku-fm/"
+          },
+          {
             "address": "lal@kukufm.com",
             "pattern": "first",
-            "confidence": 0.684,
+            "confidence": 0.689,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "lal.bisu@kukufm.com",
             "pattern": "first.last",
-            "confidence": 0.156,
+            "confidence": 0.153,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
           {
             "address": "lbisu@kukufm.com",
             "pattern": "flast",
-            "confidence": 0.044,
+            "confidence": 0.043,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -8973,21 +9041,15 @@
             "confidence": 0.024,
             "status": "guess",
             "why": "Common founder format {last}"
-          },
-          {
-            "address": "lalbisu@kukufm.com",
-            "pattern": "firstlast",
-            "confidence": 0.02,
-            "status": "guess",
-            "why": "Common founder format {first}{last}"
           }
         ],
         "best": {
-          "address": "lal@kukufm.com",
-          "pattern": "first",
-          "confidence": 0.684,
-          "status": "guess",
-          "why": "Common founder format {first}"
+          "address": "lcbisu@kukufm.com",
+          "pattern": "other",
+          "confidence": 0.95,
+          "status": "published",
+          "why": "Published on ewsdata.rightsindevelopment.org",
+          "source": "https://ewsdata.rightsindevelopment.org/projects/47954-kuku-fm/"
         }
       }
     },
@@ -9037,21 +9099,21 @@
           {
             "address": "vinod@kukufm.com",
             "pattern": "first",
-            "confidence": 0.684,
+            "confidence": 0.689,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "vinod.meena@kukufm.com",
             "pattern": "first.last",
-            "confidence": 0.156,
+            "confidence": 0.153,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
           {
             "address": "vmeena@kukufm.com",
             "pattern": "flast",
-            "confidence": 0.044,
+            "confidence": 0.043,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -9073,7 +9135,7 @@
         "best": {
           "address": "vinod@kukufm.com",
           "pattern": "first",
-          "confidence": 0.684,
+          "confidence": 0.689,
           "status": "guess",
           "why": "Common founder format {first}"
         }
@@ -9135,21 +9197,21 @@
           {
             "address": "vikas@kukufm.com",
             "pattern": "first",
-            "confidence": 0.684,
+            "confidence": 0.689,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "vikas.goyal@kukufm.com",
             "pattern": "first.last",
-            "confidence": 0.156,
+            "confidence": 0.153,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
           {
             "address": "vgoyal@kukufm.com",
             "pattern": "flast",
-            "confidence": 0.044,
+            "confidence": 0.043,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -9171,7 +9233,7 @@
         "best": {
           "address": "vikas@kukufm.com",
           "pattern": "first",
-          "confidence": 0.684,
+          "confidence": 0.689,
           "status": "guess",
           "why": "Common founder format {first}"
         }
@@ -9249,21 +9311,21 @@
           {
             "address": "mohit@ultrahuman.com",
             "pattern": "first",
-            "confidence": 0.684,
+            "confidence": 0.689,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "mohit.kumar@ultrahuman.com",
             "pattern": "first.last",
-            "confidence": 0.156,
+            "confidence": 0.153,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
           {
             "address": "mkumar@ultrahuman.com",
             "pattern": "flast",
-            "confidence": 0.044,
+            "confidence": 0.043,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -9285,7 +9347,7 @@
         "best": {
           "address": "mohit@ultrahuman.com",
           "pattern": "first",
-          "confidence": 0.684,
+          "confidence": 0.689,
           "status": "guess",
           "why": "Common founder format {first}"
         }
@@ -9357,21 +9419,21 @@
           {
             "address": "vatsal@ultrahuman.com",
             "pattern": "first",
-            "confidence": 0.684,
+            "confidence": 0.689,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "vatsal.singhal@ultrahuman.com",
             "pattern": "first.last",
-            "confidence": 0.156,
+            "confidence": 0.153,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
           {
             "address": "vsinghal@ultrahuman.com",
             "pattern": "flast",
-            "confidence": 0.044,
+            "confidence": 0.043,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -9393,7 +9455,7 @@
         "best": {
           "address": "vatsal@ultrahuman.com",
           "pattern": "first",
-          "confidence": 0.684,
+          "confidence": 0.689,
           "status": "guess",
           "why": "Common founder format {first}"
         }
@@ -9480,21 +9542,21 @@
           {
             "address": "nirmit@apna.co",
             "pattern": "first",
-            "confidence": 0.684,
+            "confidence": 0.689,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "nirmit.parikh@apna.co",
             "pattern": "first.last",
-            "confidence": 0.156,
+            "confidence": 0.153,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
           {
             "address": "nparikh@apna.co",
             "pattern": "flast",
-            "confidence": 0.044,
+            "confidence": 0.043,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -9516,7 +9578,7 @@
         "best": {
           "address": "nirmit@apna.co",
           "pattern": "first",
-          "confidence": 0.684,
+          "confidence": 0.689,
           "status": "guess",
           "why": "Common founder format {first}"
         }
@@ -9599,7 +9661,7 @@
           {
             "address": "niraj.singh@spinny.com",
             "pattern": "first.last",
-            "confidence": 0.138,
+            "confidence": 0.137,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
@@ -9613,7 +9675,7 @@
           {
             "address": "singh@spinny.com",
             "pattern": "last",
-            "confidence": 0.021,
+            "confidence": 0.022,
             "status": "guess",
             "why": "Common founder format {last}"
           },
@@ -9697,7 +9759,7 @@
           {
             "address": "ramanshu.mahaur@spinny.com",
             "pattern": "first.last",
-            "confidence": 0.138,
+            "confidence": 0.137,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
@@ -9711,7 +9773,7 @@
           {
             "address": "mahaur@spinny.com",
             "pattern": "last",
-            "confidence": 0.021,
+            "confidence": 0.022,
             "status": "guess",
             "why": "Common founder format {last}"
           },
@@ -9782,15 +9844,14 @@
           {
             "address": "mohit@spinny.com",
             "pattern": "first",
-            "confidence": 0.95,
-            "status": "published",
-            "why": "Published on MCA company filing (via companydetails.in)",
-            "source": "https://www.companydetails.in/company/spinny-capital-private-limited"
+            "confidence": 0.72,
+            "status": "likely",
+            "why": "Matches the format published on spinny.com"
           },
           {
             "address": "mohit.gupta@spinny.com",
             "pattern": "first.last",
-            "confidence": 0.138,
+            "confidence": 0.137,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
@@ -9804,7 +9865,7 @@
           {
             "address": "gupta@spinny.com",
             "pattern": "last",
-            "confidence": 0.021,
+            "confidence": 0.022,
             "status": "guess",
             "why": "Common founder format {last}"
           },
@@ -9819,10 +9880,9 @@
         "best": {
           "address": "mohit@spinny.com",
           "pattern": "first",
-          "confidence": 0.95,
-          "status": "published",
-          "why": "Published on MCA company filing (via companydetails.in)",
-          "source": "https://www.companydetails.in/company/spinny-capital-private-limited"
+          "confidence": 0.72,
+          "status": "likely",
+          "why": "Matches the format published on spinny.com"
         }
       }
     },
@@ -9883,7 +9943,7 @@
           {
             "address": "ganesh.pawar@spinny.com",
             "pattern": "first.last",
-            "confidence": 0.138,
+            "confidence": 0.137,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
@@ -9897,7 +9957,7 @@
           {
             "address": "pawar@spinny.com",
             "pattern": "last",
-            "confidence": 0.021,
+            "confidence": 0.022,
             "status": "guess",
             "why": "Common founder format {last}"
           },
@@ -9980,6 +10040,14 @@
       "email": {
         "candidates": [
           {
+            "address": "abhimanyu@interviewbit.com",
+            "pattern": "first",
+            "confidence": 0.95,
+            "status": "published",
+            "why": "Published on MCA company filing (via indiafilings.com)",
+            "source": "https://www.indiafilings.com/search/interviewbit-technologies-private-limited-cin-U80902PN2019PTC183880"
+          },
+          {
             "address": "abhimanyu.saxena@scaler.com",
             "pattern": "first.last",
             "confidence": 0.85,
@@ -10006,21 +10074,15 @@
             "confidence": 0.004,
             "status": "guess",
             "why": "Common founder format {first}{last}"
-          },
-          {
-            "address": "saxena@scaler.com",
-            "pattern": "last",
-            "confidence": 0.004,
-            "status": "guess",
-            "why": "Common founder format {last}"
           }
         ],
         "best": {
-          "address": "abhimanyu.saxena@scaler.com",
-          "pattern": "first.last",
-          "confidence": 0.85,
-          "status": "likely",
-          "why": "Matches the format published on scaler.com"
+          "address": "abhimanyu@interviewbit.com",
+          "pattern": "first",
+          "confidence": 0.95,
+          "status": "published",
+          "why": "Published on MCA company filing (via indiafilings.com)",
+          "source": "https://www.indiafilings.com/search/interviewbit-technologies-private-limited-cin-U80902PN2019PTC183880"
         }
       }
     },
@@ -10201,7 +10263,7 @@
           {
             "address": "nishant.chandra@newtonschool.co",
             "pattern": "first.last",
-            "confidence": 0.138,
+            "confidence": 0.137,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
@@ -10215,7 +10277,7 @@
           {
             "address": "chandra@newtonschool.co",
             "pattern": "last",
-            "confidence": 0.021,
+            "confidence": 0.022,
             "status": "guess",
             "why": "Common founder format {last}"
           },
@@ -10310,7 +10372,7 @@
           {
             "address": "siddharth.maheshwari@newtonschool.co",
             "pattern": "first.last",
-            "confidence": 0.138,
+            "confidence": 0.137,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
@@ -10324,7 +10386,7 @@
           {
             "address": "maheshwari@newtonschool.co",
             "pattern": "last",
-            "confidence": 0.021,
+            "confidence": 0.022,
             "status": "guess",
             "why": "Common founder format {last}"
           },
@@ -10411,7 +10473,7 @@
             "pattern": "first",
             "confidence": 0.95,
             "status": "published",
-            "why": "Published on inspace.gov.in",
+            "why": "Published on IN-SPACe filing (India's space regulator)",
             "source": "https://www.inspace.gov.in/sys_attachment.do?sys_id=9edfb79487451250d66165350cbb3529"
           },
           {
@@ -10431,14 +10493,14 @@
           {
             "address": "chandana@skyroot.in",
             "pattern": "last",
-            "confidence": 0.011,
+            "confidence": 0.012,
             "status": "guess",
             "why": "Common founder format {last}"
           },
           {
             "address": "pawanchandana@skyroot.in",
             "pattern": "firstlast",
-            "confidence": 0.009,
+            "confidence": 0.01,
             "status": "guess",
             "why": "Common founder format {first}{last}"
           }
@@ -10448,7 +10510,7 @@
           "pattern": "first",
           "confidence": 0.95,
           "status": "published",
-          "why": "Published on inspace.gov.in",
+          "why": "Published on IN-SPACe filing (India's space regulator)",
           "source": "https://www.inspace.gov.in/sys_attachment.do?sys_id=9edfb79487451250d66165350cbb3529"
         }
       }
@@ -10538,14 +10600,14 @@
           {
             "address": "daka@skyroot.in",
             "pattern": "last",
-            "confidence": 0.011,
+            "confidence": 0.012,
             "status": "guess",
             "why": "Common founder format {last}"
           },
           {
             "address": "nagadaka@skyroot.in",
             "pattern": "firstlast",
-            "confidence": 0.009,
+            "confidence": 0.01,
             "status": "guess",
             "why": "Common founder format {first}{last}"
           }
@@ -10658,7 +10720,7 @@
             "pattern": "first",
             "confidence": 0.95,
             "status": "published",
-            "why": "Published on inspace.gov.in",
+            "why": "Published on IN-SPACe filing (India's space regulator)",
             "source": "https://www.inspace.gov.in/sys_attachment.do?sys_id=9edfb79487451250d66165350cbb3529"
           },
           {
@@ -10678,14 +10740,14 @@
           {
             "address": "ravichandran@agnikul.in",
             "pattern": "last",
-            "confidence": 0.011,
+            "confidence": 0.012,
             "status": "guess",
             "why": "Common founder format {last}"
           },
           {
             "address": "srinathravichandran@agnikul.in",
             "pattern": "firstlast",
-            "confidence": 0.009,
+            "confidence": 0.01,
             "status": "guess",
             "why": "Common founder format {first}{last}"
           }
@@ -10695,7 +10757,7 @@
           "pattern": "first",
           "confidence": 0.95,
           "status": "published",
-          "why": "Published on inspace.gov.in",
+          "why": "Published on IN-SPACe filing (India's space regulator)",
           "source": "https://www.inspace.gov.in/sys_attachment.do?sys_id=9edfb79487451250d66165350cbb3529"
         }
       }
@@ -10769,7 +10831,7 @@
             "pattern": "first",
             "confidence": 0.95,
             "status": "published",
-            "why": "Published on inspace.gov.in",
+            "why": "Published on IN-SPACe filing (India's space regulator)",
             "source": "https://www.inspace.gov.in/sys_attachment.do?sys_id=9edfb79487451250d66165350cbb3529"
           }
         ],
@@ -10778,7 +10840,7 @@
           "pattern": "first",
           "confidence": 0.95,
           "status": "published",
-          "why": "Published on inspace.gov.in",
+          "why": "Published on IN-SPACe filing (India's space regulator)",
           "source": "https://www.inspace.gov.in/sys_attachment.do?sys_id=9edfb79487451250d66165350cbb3529"
         }
       }
@@ -10873,14 +10935,14 @@
           {
             "address": "chakravarthy@agnikul.in",
             "pattern": "last",
-            "confidence": 0.011,
+            "confidence": 0.012,
             "status": "guess",
             "why": "Common founder format {last}"
           },
           {
             "address": "satyanarayananchakravarthy@agnikul.in",
             "pattern": "firstlast",
-            "confidence": 0.009,
+            "confidence": 0.01,
             "status": "guess",
             "why": "Common founder format {first}{last}"
           }
@@ -10956,47 +11018,49 @@
       "email": {
         "candidates": [
           {
-            "address": "awais@pixxel.space",
+            "address": "awais@pixxel.co.in",
             "pattern": "first",
-            "confidence": 0.684,
-            "status": "guess",
-            "why": "Common founder format {first}"
+            "confidence": 0.95,
+            "status": "published",
+            "why": "Published on IN-SPACe filing (India's space regulator)",
+            "source": "https://www.inspace.gov.in/sys_attachment.do?sys_id=48f6bc5087f8de50d66165350cbb353e&sysparm_viewer_id=792313e387e1b550de76a8660cbb357e&sysparm_viewer_table=kb_knowledge"
           },
           {
-            "address": "awais.ahmed@pixxel.space",
+            "address": "awais.ahmed@pixxel.co.in",
             "pattern": "first.last",
-            "confidence": 0.156,
+            "confidence": 0.137,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
           {
-            "address": "aahmed@pixxel.space",
+            "address": "aahmed@pixxel.co.in",
             "pattern": "flast",
-            "confidence": 0.044,
+            "confidence": 0.039,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
           {
-            "address": "ahmed@pixxel.space",
+            "address": "ahmed@pixxel.co.in",
             "pattern": "last",
-            "confidence": 0.024,
+            "confidence": 0.022,
             "status": "guess",
             "why": "Common founder format {last}"
           },
           {
-            "address": "awaisahmed@pixxel.space",
+            "address": "awaisahmed@pixxel.co.in",
             "pattern": "firstlast",
-            "confidence": 0.02,
+            "confidence": 0.018,
             "status": "guess",
             "why": "Common founder format {first}{last}"
           }
         ],
         "best": {
-          "address": "awais@pixxel.space",
+          "address": "awais@pixxel.co.in",
           "pattern": "first",
-          "confidence": 0.684,
-          "status": "guess",
-          "why": "Common founder format {first}"
+          "confidence": 0.95,
+          "status": "published",
+          "why": "Published on IN-SPACe filing (India's space regulator)",
+          "source": "https://www.inspace.gov.in/sys_attachment.do?sys_id=48f6bc5087f8de50d66165350cbb353e&sysparm_viewer_id=792313e387e1b550de76a8660cbb357e&sysparm_viewer_table=kb_knowledge"
         }
       }
     },
@@ -11056,47 +11120,47 @@
       "email": {
         "candidates": [
           {
-            "address": "kshitij@pixxel.space",
+            "address": "kshitij@pixxel.co.in",
             "pattern": "first",
-            "confidence": 0.684,
-            "status": "guess",
-            "why": "Common founder format {first}"
+            "confidence": 0.72,
+            "status": "likely",
+            "why": "Matches the format published on pixxel.co.in"
           },
           {
-            "address": "kshitij.khandelwal@pixxel.space",
+            "address": "kshitij.khandelwal@pixxel.co.in",
             "pattern": "first.last",
-            "confidence": 0.156,
+            "confidence": 0.137,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
           {
-            "address": "kkhandelwal@pixxel.space",
+            "address": "kkhandelwal@pixxel.co.in",
             "pattern": "flast",
-            "confidence": 0.044,
+            "confidence": 0.039,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
           {
-            "address": "khandelwal@pixxel.space",
+            "address": "khandelwal@pixxel.co.in",
             "pattern": "last",
-            "confidence": 0.024,
+            "confidence": 0.022,
             "status": "guess",
             "why": "Common founder format {last}"
           },
           {
-            "address": "kshitijkhandelwal@pixxel.space",
+            "address": "kshitijkhandelwal@pixxel.co.in",
             "pattern": "firstlast",
-            "confidence": 0.02,
+            "confidence": 0.018,
             "status": "guess",
             "why": "Common founder format {first}{last}"
           }
         ],
         "best": {
-          "address": "kshitij@pixxel.space",
+          "address": "kshitij@pixxel.co.in",
           "pattern": "first",
-          "confidence": 0.684,
-          "status": "guess",
-          "why": "Common founder format {first}"
+          "confidence": 0.72,
+          "status": "likely",
+          "why": "Matches the format published on pixxel.co.in"
         }
       }
     },
@@ -11155,14 +11219,14 @@
           {
             "address": "anirudh@digantara.co.in",
             "pattern": "first",
-            "confidence": 0.227,
+            "confidence": 0.228,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "asharma@digantara.co.in",
             "pattern": "flast",
-            "confidence": 0.015,
+            "confidence": 0.014,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -11245,14 +11309,14 @@
           {
             "address": "rahul@digantara.co.in",
             "pattern": "first",
-            "confidence": 0.227,
+            "confidence": 0.228,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "rrawat@digantara.co.in",
             "pattern": "flast",
-            "confidence": 0.015,
+            "confidence": 0.014,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -11334,14 +11398,14 @@
           {
             "address": "tanveer@digantara.co.in",
             "pattern": "first",
-            "confidence": 0.227,
+            "confidence": 0.228,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "tahmed@digantara.co.in",
             "pattern": "flast",
-            "confidence": 0.015,
+            "confidence": 0.014,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -11431,7 +11495,7 @@
           {
             "address": "arun.vinayak@exponent.energy",
             "pattern": "first.last",
-            "confidence": 0.138,
+            "confidence": 0.137,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
@@ -11445,7 +11509,7 @@
           {
             "address": "vinayak@exponent.energy",
             "pattern": "last",
-            "confidence": 0.021,
+            "confidence": 0.022,
             "status": "guess",
             "why": "Common founder format {last}"
           },
@@ -11539,7 +11603,7 @@
           {
             "address": "sanjay.jagannath@exponent.energy",
             "pattern": "first.last",
-            "confidence": 0.138,
+            "confidence": 0.137,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
@@ -11553,7 +11617,7 @@
           {
             "address": "jagannath@exponent.energy",
             "pattern": "last",
-            "confidence": 0.021,
+            "confidence": 0.022,
             "status": "guess",
             "why": "Common founder format {last}"
           },
@@ -11663,14 +11727,14 @@
           {
             "address": "saurav@eulermotors.com",
             "pattern": "first",
-            "confidence": 0.227,
+            "confidence": 0.228,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "skumar@eulermotors.com",
             "pattern": "flast",
-            "confidence": 0.015,
+            "confidence": 0.014,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -11841,7 +11905,7 @@
           {
             "address": "nikhil.ramaswamy@cynlr.com",
             "pattern": "first.last",
-            "confidence": 0.138,
+            "confidence": 0.137,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
@@ -11855,7 +11919,7 @@
           {
             "address": "ramaswamy@cynlr.com",
             "pattern": "last",
-            "confidence": 0.021,
+            "confidence": 0.022,
             "status": "guess",
             "why": "Common founder format {last}"
           },
@@ -11939,7 +12003,7 @@
           {
             "address": "mukul.rustagi@classplus.co",
             "pattern": "first.last",
-            "confidence": 0.138,
+            "confidence": 0.137,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
@@ -11953,7 +12017,7 @@
           {
             "address": "rustagi@classplus.co",
             "pattern": "last",
-            "confidence": 0.021,
+            "confidence": 0.022,
             "status": "guess",
             "why": "Common founder format {last}"
           },
@@ -12036,7 +12100,7 @@
           {
             "address": "bhaswat.agarwal@classplus.co",
             "pattern": "first.last",
-            "confidence": 0.138,
+            "confidence": 0.137,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
@@ -12050,7 +12114,7 @@
           {
             "address": "agarwal@classplus.co",
             "pattern": "last",
-            "confidence": 0.021,
+            "confidence": 0.022,
             "status": "guess",
             "why": "Common founder format {last}"
           },
@@ -12142,7 +12206,7 @@
           {
             "address": "rohit.choudhary@seekhoapp.com",
             "pattern": "first.last",
-            "confidence": 0.138,
+            "confidence": 0.137,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
@@ -12156,7 +12220,7 @@
           {
             "address": "choudhary@seekhoapp.com",
             "pattern": "last",
-            "confidence": 0.021,
+            "confidence": 0.022,
             "status": "guess",
             "why": "Common founder format {last}"
           },
@@ -12229,13 +12293,13 @@
             "pattern": "first",
             "confidence": 0.95,
             "status": "published",
-            "why": "Published on apps.apple.com",
+            "why": "Published on App Store developer contact",
             "source": "https://apps.apple.com/ie/app/seekho-short-learning-videos/id6670752585"
           },
           {
             "address": "keertay.agarwal@seekhoapp.com",
             "pattern": "first.last",
-            "confidence": 0.138,
+            "confidence": 0.137,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
@@ -12249,7 +12313,7 @@
           {
             "address": "agarwal@seekhoapp.com",
             "pattern": "last",
-            "confidence": 0.021,
+            "confidence": 0.022,
             "status": "guess",
             "why": "Common founder format {last}"
           },
@@ -12266,7 +12330,7 @@
           "pattern": "first",
           "confidence": 0.95,
           "status": "published",
-          "why": "Published on apps.apple.com",
+          "why": "Published on App Store developer contact",
           "source": "https://apps.apple.com/ie/app/seekho-short-learning-videos/id6670752585"
         }
       }
@@ -12328,7 +12392,7 @@
           {
             "address": "yash.banwani@seekhoapp.com",
             "pattern": "first.last",
-            "confidence": 0.138,
+            "confidence": 0.137,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
@@ -12342,7 +12406,7 @@
           {
             "address": "banwani@seekhoapp.com",
             "pattern": "last",
-            "confidence": 0.021,
+            "confidence": 0.022,
             "status": "guess",
             "why": "Common founder format {last}"
           },
@@ -12444,14 +12508,14 @@
           {
             "address": "asthana@postman.com",
             "pattern": "last",
-            "confidence": 0.011,
+            "confidence": 0.012,
             "status": "guess",
             "why": "Common founder format {last}"
           },
           {
             "address": "abhinavasthana@postman.com",
             "pattern": "firstlast",
-            "confidence": 0.009,
+            "confidence": 0.01,
             "status": "guess",
             "why": "Common founder format {first}{last}"
           }
@@ -12556,14 +12620,14 @@
           {
             "address": "sobti@postman.com",
             "pattern": "last",
-            "confidence": 0.011,
+            "confidence": 0.012,
             "status": "guess",
             "why": "Common founder format {last}"
           },
           {
             "address": "ankitsobti@postman.com",
             "pattern": "firstlast",
-            "confidence": 0.009,
+            "confidence": 0.01,
             "status": "guess",
             "why": "Common founder format {first}{last}"
           }
@@ -12662,14 +12726,14 @@
           {
             "address": "kane@postman.com",
             "pattern": "last",
-            "confidence": 0.011,
+            "confidence": 0.012,
             "status": "guess",
             "why": "Common founder format {last}"
           },
           {
             "address": "abhijitkane@postman.com",
             "pattern": "firstlast",
-            "confidence": 0.009,
+            "confidence": 0.01,
             "status": "guess",
             "why": "Common founder format {first}{last}"
           }
@@ -12765,14 +12829,14 @@
           {
             "address": "arora@browserstack.com",
             "pattern": "last",
-            "confidence": 0.011,
+            "confidence": 0.012,
             "status": "guess",
             "why": "Common founder format {last}"
           },
           {
             "address": "ritesharora@browserstack.com",
             "pattern": "firstlast",
-            "confidence": 0.009,
+            "confidence": 0.01,
             "status": "guess",
             "why": "Common founder format {first}{last}"
           }
@@ -12862,14 +12926,14 @@
           {
             "address": "aggarwal@browserstack.com",
             "pattern": "last",
-            "confidence": 0.011,
+            "confidence": 0.012,
             "status": "guess",
             "why": "Common founder format {last}"
           },
           {
             "address": "nakulaggarwal@browserstack.com",
             "pattern": "firstlast",
-            "confidence": 0.009,
+            "confidence": 0.01,
             "status": "guess",
             "why": "Common founder format {first}{last}"
           }
@@ -12938,15 +13002,14 @@
           {
             "address": "tanmai@hasura.io",
             "pattern": "first",
-            "confidence": 0.95,
-            "status": "published",
-            "why": "Published on slideshare.net",
-            "source": "https://www.slideshare.net/slideshow/hasura-20-webinar/243902146"
+            "confidence": 0.72,
+            "status": "likely",
+            "why": "Matches the format published on hasura.io"
           },
           {
             "address": "tanmai.gopal@hasura.io",
             "pattern": "first.last",
-            "confidence": 0.138,
+            "confidence": 0.137,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
@@ -12960,7 +13023,7 @@
           {
             "address": "gopal@hasura.io",
             "pattern": "last",
-            "confidence": 0.021,
+            "confidence": 0.022,
             "status": "guess",
             "why": "Common founder format {last}"
           },
@@ -12975,10 +13038,9 @@
         "best": {
           "address": "tanmai@hasura.io",
           "pattern": "first",
-          "confidence": 0.95,
-          "status": "published",
-          "why": "Published on slideshare.net",
-          "source": "https://www.slideshare.net/slideshow/hasura-20-webinar/243902146"
+          "confidence": 0.72,
+          "status": "likely",
+          "why": "Matches the format published on hasura.io"
         }
       }
     },
@@ -13043,7 +13105,7 @@
           {
             "address": "rajoshi.ghosh@hasura.io",
             "pattern": "first.last",
-            "confidence": 0.138,
+            "confidence": 0.137,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
@@ -13057,7 +13119,7 @@
           {
             "address": "ghosh@hasura.io",
             "pattern": "last",
-            "confidence": 0.021,
+            "confidence": 0.022,
             "status": "guess",
             "why": "Common founder format {last}"
           },
@@ -13160,14 +13222,14 @@
           {
             "address": "nayak@appsmith.com",
             "pattern": "last",
-            "confidence": 0.011,
+            "confidence": 0.012,
             "status": "guess",
             "why": "Common founder format {last}"
           },
           {
             "address": "abhisheknayak@appsmith.com",
             "pattern": "firstlast",
-            "confidence": 0.009,
+            "confidence": 0.01,
             "status": "guess",
             "why": "Common founder format {first}{last}"
           }
@@ -13276,14 +13338,14 @@
           {
             "address": "mohan@appsmith.com",
             "pattern": "last",
-            "confidence": 0.011,
+            "confidence": 0.012,
             "status": "guess",
             "why": "Common founder format {last}"
           },
           {
             "address": "arpitmohan@appsmith.com",
             "pattern": "firstlast",
-            "confidence": 0.009,
+            "confidence": 0.01,
             "status": "guess",
             "why": "Common founder format {first}{last}"
           }
@@ -13366,14 +13428,14 @@
           {
             "address": "nandagopal@appsmith.com",
             "pattern": "last",
-            "confidence": 0.011,
+            "confidence": 0.012,
             "status": "guess",
             "why": "Common founder format {last}"
           },
           {
             "address": "nikhilnandagopal@appsmith.com",
             "pattern": "firstlast",
-            "confidence": 0.009,
+            "confidence": 0.01,
             "status": "guess",
             "why": "Common founder format {first}{last}"
           }
@@ -13454,14 +13516,14 @@
           {
             "address": "kalathil@tooljet.com",
             "pattern": "last",
-            "confidence": 0.011,
+            "confidence": 0.012,
             "status": "guess",
             "why": "Common founder format {last}"
           },
           {
             "address": "navaneethkalathil@tooljet.com",
             "pattern": "firstlast",
-            "confidence": 0.009,
+            "confidence": 0.01,
             "status": "guess",
             "why": "Common founder format {first}{last}"
           }
@@ -13531,14 +13593,14 @@
           {
             "address": "gupta@tooljet.com",
             "pattern": "last",
-            "confidence": 0.011,
+            "confidence": 0.012,
             "status": "guess",
             "why": "Common founder format {last}"
           },
           {
             "address": "shubhamgupta@tooljet.com",
             "pattern": "firstlast",
-            "confidence": 0.009,
+            "confidence": 0.01,
             "status": "guess",
             "why": "Common founder format {first}{last}"
           }
@@ -13629,14 +13691,14 @@
           {
             "address": "prateek@signoz.io",
             "pattern": "last",
-            "confidence": 0.011,
+            "confidence": 0.012,
             "status": "guess",
             "why": "Common founder format {last}"
           },
           {
             "address": "pranayprateek@signoz.io",
             "pattern": "firstlast",
-            "confidence": 0.009,
+            "confidence": 0.01,
             "status": "guess",
             "why": "Common founder format {first}{last}"
           }
@@ -13727,14 +13789,14 @@
           {
             "address": "nayan@signoz.io",
             "pattern": "last",
-            "confidence": 0.011,
+            "confidence": 0.012,
             "status": "guess",
             "why": "Common founder format {last}"
           },
           {
             "address": "ankitnayan@signoz.io",
             "pattern": "firstlast",
-            "confidence": 0.009,
+            "confidence": 0.01,
             "status": "guess",
             "why": "Common founder format {first}{last}"
           }
@@ -13786,15 +13848,14 @@
           {
             "address": "vamsi@plane.so",
             "pattern": "first",
-            "confidence": 0.95,
-            "status": "published",
-            "why": "Published on play.google.com",
-            "source": "https://play.google.com/store/apps/details?hl=en_US&id=com.plane.so"
+            "confidence": 0.72,
+            "status": "likely",
+            "why": "Matches the format published on plane.so"
           },
           {
             "address": "vamsi.kurama@plane.so",
             "pattern": "first.last",
-            "confidence": 0.138,
+            "confidence": 0.137,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
@@ -13808,7 +13869,7 @@
           {
             "address": "kurama@plane.so",
             "pattern": "last",
-            "confidence": 0.021,
+            "confidence": 0.022,
             "status": "guess",
             "why": "Common founder format {last}"
           },
@@ -13823,10 +13884,9 @@
         "best": {
           "address": "vamsi@plane.so",
           "pattern": "first",
-          "confidence": 0.95,
-          "status": "published",
-          "why": "Published on play.google.com",
-          "source": "https://play.google.com/store/apps/details?hl=en_US&id=com.plane.so"
+          "confidence": 0.72,
+          "status": "likely",
+          "why": "Matches the format published on plane.so"
         }
       }
     },
@@ -13887,7 +13947,7 @@
           {
             "address": "vihar.kurama@plane.so",
             "pattern": "first.last",
-            "confidence": 0.138,
+            "confidence": 0.137,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
@@ -13901,7 +13961,7 @@
           {
             "address": "kurama@plane.so",
             "pattern": "last",
-            "confidence": 0.021,
+            "confidence": 0.022,
             "status": "guess",
             "why": "Common founder format {last}"
           },
@@ -14000,21 +14060,21 @@
           {
             "address": "prukalpa@atlan.com",
             "pattern": "first",
-            "confidence": 0.684,
+            "confidence": 0.689,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "prukalpa.sankar@atlan.com",
             "pattern": "first.last",
-            "confidence": 0.156,
+            "confidence": 0.153,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
           {
             "address": "psankar@atlan.com",
             "pattern": "flast",
-            "confidence": 0.044,
+            "confidence": 0.043,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -14106,21 +14166,21 @@
           {
             "address": "varun@atlan.com",
             "pattern": "first",
-            "confidence": 0.684,
+            "confidence": 0.689,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "varun.banka@atlan.com",
             "pattern": "first.last",
-            "confidence": 0.156,
+            "confidence": 0.153,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
           {
             "address": "vbanka@atlan.com",
             "pattern": "flast",
-            "confidence": 0.044,
+            "confidence": 0.043,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -14142,7 +14202,7 @@
         "best": {
           "address": "varun@atlan.com",
           "pattern": "first",
-          "confidence": 0.684,
+          "confidence": 0.689,
           "status": "guess",
           "why": "Common founder format {first}"
         }
@@ -14205,7 +14265,7 @@
           {
             "address": "srikrishnan.ganesan@rocketlane.com",
             "pattern": "first.last",
-            "confidence": 0.138,
+            "confidence": 0.137,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
@@ -14219,7 +14279,7 @@
           {
             "address": "ganesan@rocketlane.com",
             "pattern": "last",
-            "confidence": 0.021,
+            "confidence": 0.022,
             "status": "guess",
             "why": "Common founder format {last}"
           },
@@ -14293,7 +14353,7 @@
           {
             "address": "vignesh.girishankar@rocketlane.com",
             "pattern": "first.last",
-            "confidence": 0.138,
+            "confidence": 0.137,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
@@ -14307,7 +14367,7 @@
           {
             "address": "girishankar@rocketlane.com",
             "pattern": "last",
-            "confidence": 0.021,
+            "confidence": 0.022,
             "status": "guess",
             "why": "Common founder format {last}"
           },
@@ -14382,7 +14442,7 @@
           {
             "address": "deepak.bala@rocketlane.com",
             "pattern": "first.last",
-            "confidence": 0.138,
+            "confidence": 0.137,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
@@ -14396,7 +14456,7 @@
           {
             "address": "bala@rocketlane.com",
             "pattern": "last",
-            "confidence": 0.021,
+            "confidence": 0.022,
             "status": "guess",
             "why": "Common founder format {last}"
           },
@@ -14478,21 +14538,21 @@
           {
             "address": "manish@hevodata.com",
             "pattern": "first",
-            "confidence": 0.684,
+            "confidence": 0.689,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "manish.jethani@hevodata.com",
             "pattern": "first.last",
-            "confidence": 0.156,
+            "confidence": 0.153,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
           {
             "address": "mjethani@hevodata.com",
             "pattern": "flast",
-            "confidence": 0.044,
+            "confidence": 0.043,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -14514,7 +14574,7 @@
         "best": {
           "address": "manish@hevodata.com",
           "pattern": "first",
-          "confidence": 0.684,
+          "confidence": 0.689,
           "status": "guess",
           "why": "Common founder format {first}"
         }
@@ -14566,21 +14626,21 @@
           {
             "address": "sourabh@hevodata.com",
             "pattern": "first",
-            "confidence": 0.684,
+            "confidence": 0.689,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "sourabh.agarwal@hevodata.com",
             "pattern": "first.last",
-            "confidence": 0.156,
+            "confidence": 0.153,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
           {
             "address": "sagarwal@hevodata.com",
             "pattern": "flast",
-            "confidence": 0.044,
+            "confidence": 0.043,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -14602,7 +14662,7 @@
         "best": {
           "address": "sourabh@hevodata.com",
           "pattern": "first",
-          "confidence": 0.684,
+          "confidence": 0.689,
           "status": "guess",
           "why": "Common founder format {first}"
         }
@@ -14664,7 +14724,7 @@
             "pattern": "first",
             "confidence": 0.96,
             "status": "verified",
-            "why": "A Gravatar account is registered to this exact address, and Gravatar only accepts addresses their owner verified; also published on ttabvue.uspto.gov",
+            "why": "A Gravatar account is registered to this exact address, and Gravatar only accepts addresses their owner verified",
             "source": "https://gravatar.com/harshil130218"
           },
           {
@@ -14684,14 +14744,14 @@
           {
             "address": "mathur@razorpay.com",
             "pattern": "last",
-            "confidence": 0.011,
+            "confidence": 0.012,
             "status": "guess",
             "why": "Common founder format {last}"
           },
           {
             "address": "harshilmathur@razorpay.com",
             "pattern": "firstlast",
-            "confidence": 0.009,
+            "confidence": 0.01,
             "status": "guess",
             "why": "Common founder format {first}{last}"
           }
@@ -14701,7 +14761,7 @@
           "pattern": "first",
           "confidence": 0.96,
           "status": "verified",
-          "why": "A Gravatar account is registered to this exact address, and Gravatar only accepts addresses their owner verified; also published on ttabvue.uspto.gov",
+          "why": "A Gravatar account is registered to this exact address, and Gravatar only accepts addresses their owner verified",
           "source": "https://gravatar.com/harshil130218"
         }
       }
@@ -14782,14 +14842,14 @@
           {
             "address": "kumar@razorpay.com",
             "pattern": "last",
-            "confidence": 0.011,
+            "confidence": 0.012,
             "status": "guess",
             "why": "Common founder format {last}"
           },
           {
             "address": "shashankkumar@razorpay.com",
             "pattern": "firstlast",
-            "confidence": 0.009,
+            "confidence": 0.01,
             "status": "guess",
             "why": "Common founder format {first}{last}"
           }
@@ -14866,7 +14926,7 @@
           {
             "address": "nithin.kamath@zerodha.com",
             "pattern": "first.last",
-            "confidence": 0.138,
+            "confidence": 0.137,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
@@ -14880,7 +14940,7 @@
           {
             "address": "kamath@zerodha.com",
             "pattern": "last",
-            "confidence": 0.021,
+            "confidence": 0.022,
             "status": "guess",
             "why": "Common founder format {last}"
           },
@@ -14953,7 +15013,7 @@
           {
             "address": "nikhil.kamath@zerodha.com",
             "pattern": "first.last",
-            "confidence": 0.138,
+            "confidence": 0.137,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
@@ -14967,7 +15027,7 @@
           {
             "address": "kamath@zerodha.com",
             "pattern": "last",
-            "confidence": 0.021,
+            "confidence": 0.022,
             "status": "guess",
             "why": "Common founder format {last}"
           },
@@ -15069,21 +15129,21 @@
           {
             "address": "kunal@cred.club",
             "pattern": "first",
-            "confidence": 0.684,
+            "confidence": 0.689,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "kunal.shah@cred.club",
             "pattern": "first.last",
-            "confidence": 0.156,
+            "confidence": 0.153,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
           {
             "address": "kshah@cred.club",
             "pattern": "flast",
-            "confidence": 0.044,
+            "confidence": 0.043,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -15105,7 +15165,7 @@
         "best": {
           "address": "kunal@cred.club",
           "pattern": "first",
-          "confidence": 0.684,
+          "confidence": 0.689,
           "status": "guess",
           "why": "Common founder format {first}"
         }
@@ -15171,21 +15231,21 @@
           {
             "address": "akash@cashfree.com",
             "pattern": "first",
-            "confidence": 0.684,
+            "confidence": 0.689,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "akash.sinha@cashfree.com",
             "pattern": "first.last",
-            "confidence": 0.156,
+            "confidence": 0.153,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
           {
             "address": "asinha@cashfree.com",
             "pattern": "flast",
-            "confidence": 0.044,
+            "confidence": 0.043,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -15207,7 +15267,7 @@
         "best": {
           "address": "akash@cashfree.com",
           "pattern": "first",
-          "confidence": 0.684,
+          "confidence": 0.689,
           "status": "guess",
           "why": "Common founder format {first}"
         }
@@ -15269,21 +15329,21 @@
           {
             "address": "reeju@cashfree.com",
             "pattern": "first",
-            "confidence": 0.684,
+            "confidence": 0.689,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "reeju.datta@cashfree.com",
             "pattern": "first.last",
-            "confidence": 0.156,
+            "confidence": 0.153,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
           {
             "address": "rdatta@cashfree.com",
             "pattern": "flast",
-            "confidence": 0.044,
+            "confidence": 0.043,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -15305,7 +15365,7 @@
         "best": {
           "address": "reeju@cashfree.com",
           "pattern": "first",
-          "confidence": 0.684,
+          "confidence": 0.689,
           "status": "guess",
           "why": "Common founder format {first}"
         }
@@ -15384,14 +15444,14 @@
           {
             "address": "vimal@juspay.in",
             "pattern": "first",
-            "confidence": 0.227,
+            "confidence": 0.228,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "vkumar@juspay.in",
             "pattern": "flast",
-            "confidence": 0.015,
+            "confidence": 0.014,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -15488,14 +15548,14 @@
           {
             "address": "sheetal@juspay.in",
             "pattern": "first",
-            "confidence": 0.227,
+            "confidence": 0.228,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "slalwani@juspay.in",
             "pattern": "flast",
-            "confidence": 0.015,
+            "confidence": 0.014,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -15665,21 +15725,21 @@
           {
             "address": "sahil@setu.co",
             "pattern": "first",
-            "confidence": 0.684,
+            "confidence": 0.689,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "sahil.kini@setu.co",
             "pattern": "first.last",
-            "confidence": 0.156,
+            "confidence": 0.153,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
           {
             "address": "skini@setu.co",
             "pattern": "flast",
-            "confidence": 0.044,
+            "confidence": 0.043,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -15701,7 +15761,7 @@
         "best": {
           "address": "sahil@setu.co",
           "pattern": "first",
-          "confidence": 0.684,
+          "confidence": 0.689,
           "status": "guess",
           "why": "Common founder format {first}"
         }
@@ -15789,21 +15849,21 @@
           {
             "address": "nikhil@setu.co",
             "pattern": "first",
-            "confidence": 0.684,
+            "confidence": 0.689,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "nikhil.kumar@setu.co",
             "pattern": "first.last",
-            "confidence": 0.156,
+            "confidence": 0.153,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
           {
             "address": "nkumar@setu.co",
             "pattern": "flast",
-            "confidence": 0.044,
+            "confidence": 0.043,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -15825,7 +15885,7 @@
         "best": {
           "address": "nikhil@setu.co",
           "pattern": "first",
-          "confidence": 0.684,
+          "confidence": 0.689,
           "status": "guess",
           "why": "Common founder format {first}"
         }
@@ -15907,14 +15967,14 @@
           {
             "address": "kamath@smallcase.com",
             "pattern": "last",
-            "confidence": 0.011,
+            "confidence": 0.012,
             "status": "guess",
             "why": "Common founder format {last}"
           },
           {
             "address": "vasanthkamath@smallcase.com",
             "pattern": "firstlast",
-            "confidence": 0.009,
+            "confidence": 0.01,
             "status": "guess",
             "why": "Common founder format {first}{last}"
           }
@@ -16014,14 +16074,14 @@
           {
             "address": "shrivastava@smallcase.com",
             "pattern": "last",
-            "confidence": 0.011,
+            "confidence": 0.012,
             "status": "guess",
             "why": "Common founder format {last}"
           },
           {
             "address": "anugrahshrivastava@smallcase.com",
             "pattern": "firstlast",
-            "confidence": 0.009,
+            "confidence": 0.01,
             "status": "guess",
             "why": "Common founder format {first}{last}"
           }
@@ -16111,14 +16171,14 @@
           {
             "address": "gupta@smallcase.com",
             "pattern": "last",
-            "confidence": 0.011,
+            "confidence": 0.012,
             "status": "guess",
             "why": "Common founder format {last}"
           },
           {
             "address": "rohangupta@smallcase.com",
             "pattern": "firstlast",
-            "confidence": 0.009,
+            "confidence": 0.01,
             "status": "guess",
             "why": "Common founder format {first}{last}"
           }
@@ -16256,21 +16316,21 @@
           {
             "address": "misbah@changejar.in",
             "pattern": "first",
-            "confidence": 0.684,
+            "confidence": 0.689,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "misbah.ashraf@changejar.in",
             "pattern": "first.last",
-            "confidence": 0.156,
+            "confidence": 0.153,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
           {
             "address": "mashraf@changejar.in",
             "pattern": "flast",
-            "confidence": 0.044,
+            "confidence": 0.043,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -16292,7 +16352,7 @@
         "best": {
           "address": "misbah@changejar.in",
           "pattern": "first",
-          "confidence": 0.684,
+          "confidence": 0.689,
           "status": "guess",
           "why": "Common founder format {first}"
         }
@@ -16358,21 +16418,21 @@
           {
             "address": "ravish@khatabook.com",
             "pattern": "first",
-            "confidence": 0.684,
+            "confidence": 0.689,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "ravish.naresh@khatabook.com",
             "pattern": "first.last",
-            "confidence": 0.156,
+            "confidence": 0.153,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
           {
             "address": "rnaresh@khatabook.com",
             "pattern": "flast",
-            "confidence": 0.044,
+            "confidence": 0.043,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -16394,7 +16454,7 @@
         "best": {
           "address": "ravish@khatabook.com",
           "pattern": "first",
-          "confidence": 0.684,
+          "confidence": 0.689,
           "status": "guess",
           "why": "Common founder format {first}"
         }
@@ -16433,21 +16493,21 @@
           {
             "address": "vaibhav@khatabook.com",
             "pattern": "first",
-            "confidence": 0.684,
+            "confidence": 0.689,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "vaibhav.kalpe@khatabook.com",
             "pattern": "first.last",
-            "confidence": 0.156,
+            "confidence": 0.153,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
           {
             "address": "vkalpe@khatabook.com",
             "pattern": "flast",
-            "confidence": 0.044,
+            "confidence": 0.043,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -16469,7 +16529,7 @@
         "best": {
           "address": "vaibhav@khatabook.com",
           "pattern": "first",
-          "confidence": 0.684,
+          "confidence": 0.689,
           "status": "guess",
           "why": "Common founder format {first}"
         }
@@ -16527,21 +16587,21 @@
           {
             "address": "jaideep@khatabook.com",
             "pattern": "first",
-            "confidence": 0.684,
+            "confidence": 0.689,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "jaideep.poonia@khatabook.com",
             "pattern": "first.last",
-            "confidence": 0.156,
+            "confidence": 0.153,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
           {
             "address": "jpoonia@khatabook.com",
             "pattern": "flast",
-            "confidence": 0.044,
+            "confidence": 0.043,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -16563,7 +16623,7 @@
         "best": {
           "address": "jaideep@khatabook.com",
           "pattern": "first",
-          "confidence": 0.684,
+          "confidence": 0.689,
           "status": "guess",
           "why": "Common founder format {first}"
         }
@@ -16615,21 +16675,21 @@
           {
             "address": "dhanesh@khatabook.com",
             "pattern": "first",
-            "confidence": 0.684,
+            "confidence": 0.689,
             "status": "guess",
             "why": "Common founder format {first}"
           },
           {
             "address": "dhanesh.kumar@khatabook.com",
             "pattern": "first.last",
-            "confidence": 0.156,
+            "confidence": 0.153,
             "status": "guess",
             "why": "Common founder format {first}.{last}"
           },
           {
             "address": "dkumar@khatabook.com",
             "pattern": "flast",
-            "confidence": 0.044,
+            "confidence": 0.043,
             "status": "guess",
             "why": "Common founder format {f}{last}"
           },
@@ -16651,7 +16711,7 @@
         "best": {
           "address": "dhanesh@khatabook.com",
           "pattern": "first",
-          "confidence": 0.684,
+          "confidence": 0.689,
           "status": "guess",
           "why": "Common founder format {first}"
         }
@@ -16673,16 +16733,16 @@
       "Microsoft 365": 7,
       "Barracuda gateway": 1
     },
-    "patternsFound": 30,
+    "patternsFound": 31,
     "githubOrgs": 34,
     "email": {
       "founders": 94,
       "candidates": 450,
       "best": {
-        "published": 29,
+        "published": 28,
         "verified": 10,
-        "likely": 28,
-        "guess": 27,
+        "likely": 32,
+        "guess": 24,
         "risky": 0,
         "invalid": 0
       },
@@ -16706,8 +16766,8 @@
         {
           "id": "web",
           "label": "Exact-match web search",
-          "detail": "Candidate addresses searched in quotes across talks, papers, filings and blogs. Every hit is re-fetched and string-matched by a script.",
-          "found": 32,
+          "detail": "Candidate addresses searched in quotes across talks, papers, filings and blogs. A script re-fetches every hit; the address must appear on a page that names the founder.",
+          "found": 30,
           "checked": 94,
           "unit": "founders"
         },
@@ -16764,10 +16824,10 @@
   },
   "emailStats": {
     "priors": {
-      "first": 0.684,
-      "first.last": 0.156,
+      "first": 0.69,
+      "first.last": 0.153,
       "firstlast": 0.02,
-      "flast": 0.044,
+      "flast": 0.043,
       "f.last": 0.016,
       "firstl": 0.012,
       "first_last": 0.008,
@@ -16778,14 +16838,14 @@
       "fl": 0.008
     },
     "observed": {
-      "first": 25,
+      "first": 26,
       "first.last": 5
     },
     "statusCounts": {
-      "published": 29,
+      "published": 28,
       "verified": 10,
-      "likely": 32,
-      "guess": 35,
+      "likely": 36,
+      "guess": 32,
       "risky": 0,
       "invalid": 0
     }

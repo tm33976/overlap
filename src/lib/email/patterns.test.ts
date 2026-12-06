@@ -26,6 +26,15 @@ describe("rankCandidates evidence", () => {
     expect(custom).toMatchObject({ pattern: "other", status: "published" });
   });
 
+  it("accepts evidenced addresses on the company's other mail domains, but never guesses there", () => {
+    const evidence = { ...live, altDomains: ["interviewbit.com"] };
+    const list = rankCandidates("Abhimanyu Saxena", "scaler.com", evidence, undefined, {}, { "abhimanyu@interviewbit.com": { label: "MCA company filing" } });
+    expect(list[0]).toMatchObject({ address: "abhimanyu@interviewbit.com", status: "published" });
+    expect(list.filter((c) => c.address.endsWith("@interviewbit.com"))).toHaveLength(1);
+    const elsewhere = rankCandidates("Abhimanyu Saxena", "scaler.com", live, undefined, {}, { "abhimanyu@interviewbit.com": { label: "MCA company filing" } });
+    expect(elsewhere.some((c) => c.address.endsWith("@interviewbit.com"))).toBe(false);
+  });
+
   it("treats an independent confirmation as verified, above published", () => {
     const list = rankCandidates(
       "Sudarshan Kamath",

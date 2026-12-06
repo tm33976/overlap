@@ -7,5 +7,18 @@
   "excludeFromRecommendations": {
     "CRED": "Kunal Shah, the sole founder, now leads WhatsApp at Meta, so there is no founder at CRED to write to.",
     "Setu": "Acquired by Pine Labs; both co-founders have moved on to other roles."
+  },
+  "founderAliases": {
+    "Moin SPM": ["Syed Peer Mohamed Shah Khadri"]
+  },
+  "altMailDomains": {
+    "Pixxel": {
+      "domains": ["pixxel.space"],
+      "why": "The website domain. The founders' own addresses (an IN-SPACe filing, an FCC filing) use pixxel.co.in, so that is the mail domain used for them; both run on Google Workspace."
+    },
+    "Scaler": {
+      "domains": ["interviewbit.com"],
+      "why": "Scaler's legal entity is InterviewBit Technologies; its company filing lists a founder at interviewbit.com, which still has Google Workspace MX."
+    }
   }
 }

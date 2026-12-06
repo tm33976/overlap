@@ -17,9 +17,24 @@ const AGGREGATOR = /(^|\.)(vcnewsdaily\.com|zoominfo\.com|rocketreach\.co|apollo
 const REGISTRY = /(^|\.)(indiafilings\.com|companydetails\.in|insiderbiz\.in|zaubacorp\.com|tofler\.in|thecompanycheck\.com|falconebiz\.com)$/;
 
 const db = await readJson("src/data/db.json");
+const curation = await readJson("data/curation.json", {});
 const companyById = new Map(db.companies.map((c) => [c.id, c]));
 const norm = (s) => s.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z]+/g, " ").trim();
 const people = db.people.map((p) => ({ ...p, key: norm(p.name), company: companyById.get(p.companyId) }));
+const ownedDomains = (company) => [company.emailDomain, company.domain, ...(curation.altMailDomains?.[company.name]?.domains ?? [])].filter(Boolean);
+
+// The page must name the founder, not just show an address that starts with
+// their first name: a registry entry for "mohit@" proves nothing about which
+// Mohit. Addresses are removed first so the address itself cannot count.
+function namesFounder(text, person) {
+  const plain = ` ${norm(text.replace(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g, " "))} `;
+  return [person.name, ...(curation.founderAliases?.[person.name] ?? [])].some((name) => {
+    const tokens = norm(name).split(" ").filter((t) => t.length > 1);
+    if (plain.includes(` ${tokens.join(" ")} `)) return true;
+    const last = tokens.at(-1);
+    return tokens.length > 1 && last.length >= 3 && plain.includes(` ${last} `);
+  });
+}
 
 function findPerson(name, company) {
   const byName = people.filter((p) => p.key === norm(name));
@@ -63,18 +78,27 @@ async function pageText(url) {
   return result;
 }
 
-async function recheck(url, address) {
+async function recheck(url, address, person) {
   const page = await pageText(url);
   if (page.state !== "ok") return page.state;
-  return page.text.includes(address.toLowerCase()) ? "found" : "absent";
+  if (!page.text.includes(address.toLowerCase())) return "absent";
+  return !person || namesFounder(page.text, person) ? "found" : "unnamed";
 }
+
+const KNOWN_HOSTS = {
+  "arxiv.org": "arXiv paper (author block)",
+  "inspace.gov.in": "IN-SPACe filing (India's space regulator)",
+  "ttabvue.uspto.gov": "USPTO trademark filing",
+  "play.google.com": "Google Play developer contact",
+  "apps.apple.com": "App Store developer contact",
+  "fcc.report": "FCC filing",
+};
 
 function sourceLabel(host, company) {
   if (REGISTRY.test(host)) return `MCA company filing (via ${host})`;
   const domains = [company?.domain, company?.emailDomain].filter(Boolean);
   if (domains.some((d) => host === d || host.endsWith(`.${d}`))) return `${company.name}'s own site`;
-  if (host === "arxiv.org") return "arXiv paper (author block)";
-  return host;
+  return KNOWN_HOSTS[host] ?? host;
 }
 
 const batches = (await readdir("data/raw")).filter((f) => /^web-evidence-\d+\.json$/.test(f)).sort();
@@ -86,22 +110,27 @@ for (const file of batches) {
   const batch = await readJson(`data/raw/${file}`);
   searched.push(...(batch.searched ?? []));
 
-  for (const h of batch.hits ?? []) {
+  // A named founder's own address filed under "format evidence" (because it
+  // follows no common format, like lcbisu@) is a hit like any other.
+  const founderFormat = (batch.formatEvidence ?? []).filter((f) => f.personName && findPerson(f.personName, f.company ?? "")?.current);
+  const candidates = [...(batch.hits ?? []), ...founderFormat.map((f) => ({ ...f, founder: f.personName, company: f.company ?? "" }))];
+
+  for (const h of candidates) {
     const address = h.address.trim().toLowerCase();
     const person = findPerson(h.founder, h.company);
     const host = new URL(h.url).hostname.replace(/^www\./, "");
     const domain = address.split("@")[1];
-    const onCompanyDomain = person && [person.company.emailDomain, person.company.domain].includes(domain);
-    const state = await recheck(h.url, address);
+    const onCompanyDomain = person && ownedDomains(person.company).includes(domain);
+    const state = await recheck(h.url, address, person);
     const aggregator = AGGREGATOR.test(host);
-    const use = !person || !onCompanyDomain || isRoleAddress(address.split("@")[0]) ? "rejected" : state !== "found" ? "unconfirmed" : aggregator ? "corroboration" : "published";
+    const use = !person || !onCompanyDomain || isRoleAddress(address.split("@")[0]) ? "rejected" : state === "unnamed" || (state === "found" && aggregator) ? "corroboration" : state !== "found" ? "unconfirmed" : "published";
     hits.push({
       personId: person?.id ?? null,
       founder: h.founder,
       address,
       url: h.url,
       host,
-      sourceLabel: aggregator ? `${host} listing (source not stated)` : sourceLabel(host, person?.company),
+      sourceLabel: aggregator ? `${host} listing (source not stated)` : state === "unnamed" ? `${sourceLabel(host, person?.company)}, without naming the founder` : sourceLabel(host, person?.company),
       snippet: h.snippet,
       recheck: state,
       use,
@@ -110,6 +139,7 @@ for (const file of batches) {
   }
 
   for (const f of batch.formatEvidence ?? []) {
+    if (founderFormat.includes(f)) continue;
     const address = f.address.trim().toLowerCase();
     const [local, domain] = address.split("@");
     const patterns = matchPatterns(local, f.personName ?? "");

@@ -20,7 +20,7 @@ Built by Tushar Mishra for the Proofr founding engineer assignment, using [Mappe
 | Review and send | A grounded email per founder with tone and length controls and an optional open-source AI rewrite. A live truth check flags anything not backed by a fact. Test sends go only to you |
 | Track outreach | Pipeline board (To send, Sent, Replied, Meeting, Closed), follow-up reminders, follow-up drafts, notes, timeline, CSV export |
 
-**Founder emails.** 39 of the 94 founders have a confirmed address: 10 verified (a Gravatar account on that exact address) and 29 published (printed on their own site, a talk, a paper, a government filing, an app listing or the company's DNS, and re-checked on the live page by a script). Another 28 fit a format proven for their company, and 27 are ranked guesses. See [the method](docs/METHODOLOGY.md#3-email-finding-method).
+**Founder emails.** 38 of the 94 founders have a confirmed address: 10 verified (a Gravatar account on that exact address) and 28 published (printed on their own site, a talk, a paper, a government filing or the company's DNS, and re-checked by a script on a live page that names them). Another 32 fit a format proven for their company, and 24 are ranked guesses. See [the method](docs/METHODOLOGY.md#3-email-finding-method).
 
 ## Run it locally
 

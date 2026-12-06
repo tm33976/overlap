@@ -121,6 +121,7 @@ for (const r of research) {
     pattern: format?.pattern ?? di?.inferredPattern ?? null,
     patternSupport: format ? Math.max(format.support, 1) + (di?.inferredPattern === format.pattern ? di.patternSupport ?? 0 : 0) : di?.patternSupport ?? 0,
     catchAll,
+    altDomains: curation.altMailDomains?.[r.name]?.domains ?? [],
   };
 
   const founders = [];
@@ -244,6 +245,7 @@ for (const r of research) {
       patternSupport: evidence.patternSupport,
       evidence: (di?.patternEvidence ?? []).filter((e) => e.patterns?.length).map((e) => ({ masked: e.masked, patterns: e.patterns, page: e.page })),
       formatSources: (format?.sources ?? []).slice(0, 4),
+      altDomains: evidence.altDomains.length ? { domains: evidence.altDomains, why: curation.altMailDomains[r.name].why } : null,
       roleAddresses: (di?.roleAddresses ?? []).slice(0, 4),
       pagesChecked: di?.pagesFetched?.length ?? 0,
       robotsBlocked: di?.robotsBlocked?.length ?? 0,
@@ -288,7 +290,7 @@ const emailFunnel = {
   methods: [
     { id: "dns", label: "DNS: MX, SPF and DMARC", detail: "Who hosts each company's mail, and whether the domain takes mail at all.", found: companies.filter((c) => c.emailIntel.acceptsMail).length, checked: companies.length, unit: "domains" },
     { id: "pages", label: "The company's own pages", detail: "Named addresses on its site reveal the format; role inboxes are skipped, robots.txt obeyed.", found: companies.filter((c) => intel[c.emailIntel.domain]?.patternBasis === "named").length, checked: companies.length, unit: "domains" },
-    { id: "web", label: "Exact-match web search", detail: "Candidate addresses searched in quotes across talks, papers, filings and blogs. Every hit is re-fetched and string-matched by a script.", found: distinct(web.hits.filter((h) => h.use === "published").map((h) => h.personId)), checked: web.foundersSearched, unit: "founders" },
+    { id: "web", label: "Exact-match web search", detail: "Candidate addresses searched in quotes across talks, papers, filings and blogs. A script re-fetches every hit; the address must appear on a page that names the founder.", found: distinct(web.hits.filter((h) => h.use === "published").map((h) => h.personId)), checked: web.foundersSearched, unit: "founders" },
     { id: "founder-sites", label: "Founders' own sites", detail: "Personal homepages linked from bios, checked for a contact address.", found: Object.keys(founderSites).length, checked: 0, unit: "founders" },
     { id: "dns-records", label: "Addresses inside DNS records", detail: "DMARC, TLS-RPT and SOA contacts a company publishes about itself.", found: signals.founderHits.filter((h) => h.kind === "published").length, checked: 0, unit: "founders" },
     { id: "gravatar", label: "Gravatar", detail: "A public avatar tied to the exact address proves the mailbox exists: Gravatar makes owners verify it.", found: signals.gravatarHits, checked: signals.gravatarChecked, unit: "addresses" },

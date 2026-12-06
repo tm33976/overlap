@@ -59,6 +59,7 @@ export type EmailIntel = {
   patternSupport: number;
   evidence: { masked: string; patterns: PatternId[]; page: string }[];
   formatSources?: { label: string; url: string | null }[];
+  altDomains?: { domains: string[]; why: string } | null;
   roleAddresses: { email: string; page: string }[];
   pagesChecked: number;
   robotsBlocked: number;

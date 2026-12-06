@@ -129,6 +129,9 @@ export type DomainEvidence = {
   pattern?: PatternId | null;
   patternSupport?: number;
   catchAll?: boolean | null;
+  // Other mail domains the company owns; only addresses with direct evidence
+  // are accepted on them, never pattern guesses.
+  altDomains?: string[];
 };
 
 export type SmtpResult = Record<string, "accepted" | "rejected" | "unknown">;
@@ -170,7 +173,7 @@ export function rankCandidates(
   // common format (e.g. soham.g@).
   for (const address of [...Object.keys(published), ...Object.keys(confirmed)]) {
     const [local, d] = address.split("@");
-    if (d === domain) entries.push([matchPatterns(local, fullName)[0] ?? "other", 0, address]);
+    if (d === domain || evidence.altDomains?.includes(d)) entries.push([matchPatterns(local, fullName)[0] ?? "other", 0, address]);
   }
   for (const [id, prior, address] of entries) {
     if (seen.has(address)) continue;
