@@ -14,7 +14,7 @@ export function RequireProfile({ children }: { children: ReactNode }) {
       icon={<FileUser className="size-5" />}
       title="Start with your background"
       action={
-        <Link href="/app/onboarding" className="inline-flex h-9 items-center rounded-lg bg-brand-600 px-3.5 text-sm font-medium text-white hover:bg-brand-700">
+        <Link href="/app/onboarding" className="inline-flex h-9 items-center rounded-lg bg-ink px-3.5 text-sm font-medium text-white hover:bg-night-700">
           Upload your CV
         </Link>
       }

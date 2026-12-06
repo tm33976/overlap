@@ -11,12 +11,21 @@ export const metadata: Metadata = {
 export default function DataPage() {
   return (
     <div className="min-h-dvh bg-canvas">
-      <div className="border-b border-line bg-white">
-        <SiteHeader tone="dark" />
-      </div>
-      <main className="mx-auto max-w-6xl px-5 py-10 md:px-8">
-        <h1 className="font-display text-5xl tracking-tight text-ink">The database</h1>
-        <p className="mt-3 mb-8 max-w-3xl text-[15px] leading-relaxed text-slate-600">{databaseSummary()}</p>
+      <SiteHeader />
+      <header className="grain relative overflow-hidden bg-night-950 text-cream">
+        <div aria-hidden className="pointer-events-none absolute -top-64 left-1/3 h-[640px] w-[1000px] bg-[radial-gradient(closest-side,rgb(242_107_22_/_0.2),transparent)]" />
+        <div className="relative mx-auto max-w-6xl px-5 pt-36 pb-16 md:px-8 md:pt-44 md:pb-20">
+          <p className="eyebrow flex items-center gap-3 text-brand-300">
+            <span className="h-px w-8 bg-brand-400/60" />
+            Open data, every source linked
+          </p>
+          <h1 className="mt-5 font-display text-[56px] leading-[0.95] tracking-[-0.015em] md:text-[84px]">
+            The <em className="saffron-text pr-2">database.</em>
+          </h1>
+          <p className="mt-6 max-w-3xl text-[16px] leading-relaxed text-night-300">{databaseSummary()}</p>
+        </div>
+      </header>
+      <main className="mx-auto max-w-6xl px-5 py-14 md:px-8">
         <DatabaseView />
       </main>
       <SiteFooter />

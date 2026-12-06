@@ -9,7 +9,7 @@ import type { Company, Database, Match, Person } from "./types";
 let dbPromise: Promise<Database> | null = null;
 
 export function loadDb(): Promise<Database> {
-  dbPromise ??= fetch("/db.json").then((r) => {
+  dbPromise ??= fetch("/db.json", { cache: "no-cache" }).then((r) => {
     if (!r.ok) throw new Error(`Could not load the founder database (${r.status}).`);
     return r.json() as Promise<Database>;
   });

@@ -112,11 +112,17 @@ export type CandidateStatus = "published" | "verified" | "likely" | "guess" | "r
 
 export type EmailCandidate = {
   address: string;
-  pattern: PatternId;
+  pattern: PatternId | "other";
   confidence: number;
   status: CandidateStatus;
   why: string;
+  source?: string;
 };
+
+// Evidence about one exact address: where it was printed (published) or what
+// independently proves the mailbox exists (confirmed, e.g. a Gravatar account,
+// which requires verifying the address).
+export type Proof = { label: string; url?: string };
 
 export type DomainEvidence = {
   acceptsMail: boolean;
@@ -133,7 +139,8 @@ export function rankCandidates(
   evidence: DomainEvidence,
   priors: Record<PatternId, number> = DEFAULT_PRIORS,
   smtp: SmtpResult = {},
-  published: Record<string, string> = {},
+  published: Record<string, Proof> = {},
+  confirmed: Record<string, Proof> = {},
 ): EmailCandidate[] {
   const parts = splitName(fullName);
   if (!parts || !domain) return [];
@@ -154,25 +161,32 @@ export function rankCandidates(
 
   const seen = new Set<string>();
   const out: EmailCandidate[] = [];
+  const entries: [PatternId | "other", number, string][] = [];
   for (const [id, w] of weights) {
     const local = buildLocal(id, parts);
-    if (!local) continue;
-    const address = `${local}@${domain}`;
+    if (local) entries.push([id, w / total, `${local}@${domain}`]);
+  }
+  // Addresses with direct evidence join the list even when they follow no
+  // common format (e.g. soham.g@).
+  for (const address of [...Object.keys(published), ...Object.keys(confirmed)]) {
+    const [local, d] = address.split("@");
+    if (d === domain) entries.push([matchPatterns(local, fullName)[0] ?? "other", 0, address]);
+  }
+  for (const [id, prior, address] of entries) {
     if (seen.has(address)) continue;
     seen.add(address);
-    let confidence = w / total;
+    let confidence = prior;
     let status: CandidateStatus = "guess";
-    let why = `Common founder format ${PATTERNS.find((p) => p.id === id)?.label}`;
+    let why = `Common founder format ${PATTERNS.find((p) => p.id === id)?.label ?? address.split("@")[0]}`;
+    let source: string | undefined;
     if (evidence.pattern === id) {
       status = "likely";
       why = `Matches the format published on ${domain}`;
     }
     const probe = smtp[address];
-    if (published[address] && evidence.acceptsMail && probe !== "rejected") {
-      status = "published";
-      confidence = 0.95;
-      why = `Published by ${fullName} on ${published[address]}`;
-    } else if (!evidence.acceptsMail) {
+    const pub = published[address];
+    const conf = confirmed[address];
+    if (!evidence.acceptsMail) {
       status = "invalid";
       confidence = 0;
       why = `${domain} has no mail server (no MX record)`;
@@ -180,15 +194,26 @@ export function rankCandidates(
       status = "invalid";
       confidence = 0;
       why = "Mail server rejected this mailbox";
+    } else if (conf) {
+      status = "verified";
+      confidence = 0.96;
+      why = pub ? `${conf.label}; also published on ${pub.label}` : conf.label;
+      source = conf.url ?? pub?.url;
     } else if (probe === "accepted" && evidence.catchAll === false) {
       status = "verified";
       confidence = 0.97;
-      why = "Mail server accepted this mailbox and rejects made-up ones";
+      why = pub ? `Published on ${pub.label}, and the mail server accepts it` : "Mail server accepted this mailbox and rejects made-up ones";
+      source = pub?.url;
+    } else if (pub) {
+      status = "published";
+      confidence = 0.95;
+      why = `Published on ${pub.label}`;
+      source = pub.url;
     } else if (probe === "accepted" && evidence.catchAll) {
       status = status === "likely" ? "likely" : "risky";
       why += "; domain accepts every address, so the server check cannot confirm it";
     }
-    out.push({ address, pattern: id, confidence: Math.round(confidence * 1000) / 1000, status, why });
+    out.push({ address, pattern: id, confidence: Math.round(confidence * 1000) / 1000, status, why, ...(source ? { source } : {}) });
   }
   return out.sort((a, b) => b.confidence - a.confidence);
 }

@@ -1,0 +1,1217 @@
+{
+  "checkedAt": "2026-12-06T20:47:04.408Z",
+  "domains": {
+    "agnikul.in": {
+      "dmarc": null,
+      "tlsrpt": null,
+      "soaContact": "dns@jomax.net",
+      "rdapEmails": [
+        "reg_admin@godaddy.com",
+        "abuse@godaddy.com"
+      ],
+      "addresses": [
+        {
+          "address": "dns@jomax.net",
+          "source": "SOA contact"
+        },
+        {
+          "address": "reg_admin@godaddy.com",
+          "source": "RDAP"
+        },
+        {
+          "address": "abuse@godaddy.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "apna.co": {
+      "dmarc": "v=DMARC1; p=quarantine; pct=50; rua=mailto:security-dmarc@apna.co; ruf=mailto:security-dmarc@apna.co",
+      "tlsrpt": null,
+      "soaContact": "dns@jomax.net",
+      "rdapEmails": [],
+      "addresses": [
+        {
+          "address": "security-dmarc@apna.co",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "security-dmarc@apna.co",
+          "source": "DMARC ruf"
+        },
+        {
+          "address": "dns@jomax.net",
+          "source": "SOA contact"
+        }
+      ]
+    },
+    "appsmith.com": {
+      "dmarc": "v=DMARC1;p=quarantine;pct=25;rua=mailto:dmarcreports@appsmith.com",
+      "tlsrpt": null,
+      "soaContact": "awsdns-hostmaster@amazon.com",
+      "rdapEmails": [
+        "trustandsafety@support.aws.com"
+      ],
+      "addresses": [
+        {
+          "address": "dmarcreports@appsmith.com",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "awsdns-hostmaster@amazon.com",
+          "source": "SOA contact"
+        },
+        {
+          "address": "trustandsafety@support.aws.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "atlan.com": {
+      "dmarc": "v=DMARC1; p=quarantine; rua=mailto:eeaea8551b6442e1a5aba11ffde7d98f@dmarc-reports.cloudflare.net,mailto:dmarc@atlan.com; pct=100",
+      "tlsrpt": null,
+      "soaContact": "dns@cloudflare.com",
+      "rdapEmails": [
+        "abuse@godaddy.com"
+      ],
+      "addresses": [
+        {
+          "address": "eeaea8551b6442e1a5aba11ffde7d98f@dmarc-reports.cloudflare.net",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "dmarc@atlan.com",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "dns@cloudflare.com",
+          "source": "SOA contact"
+        },
+        {
+          "address": "abuse@godaddy.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "atomicwork.com": {
+      "dmarc": "v=DMARC1; p=quarantine; rua=mailto:dmarcreports@atomicwork.com,mailto:dmarc_agg@vali.email,mailto:dmarc@atomicwork.uriports.com; ruf=mailto:dmarcreports@atomicwork.com,mailto:dmarc@atomicwork.uriports.com;",
+      "tlsrpt": null,
+      "soaContact": "awsdns-hostmaster@amazon.com",
+      "rdapEmails": [
+        "trustandsafety@support.aws.com"
+      ],
+      "addresses": [
+        {
+          "address": "dmarcreports@atomicwork.com",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "dmarc_agg@vali.email",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "dmarc@atomicwork.uriports.com",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "dmarcreports@atomicwork.com",
+          "source": "DMARC ruf"
+        },
+        {
+          "address": "dmarc@atomicwork.uriports.com",
+          "source": "DMARC ruf"
+        },
+        {
+          "address": "awsdns-hostmaster@amazon.com",
+          "source": "SOA contact"
+        },
+        {
+          "address": "trustandsafety@support.aws.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "bolna.ai": {
+      "dmarc": "v=DMARC1;p=none;sp=none;pct=100;rua=mailto:founders@bolna.ai;ruf=mailto:founders@bolna.ai;ri=86400;aspf=s;adkim=s;fo=1",
+      "tlsrpt": null,
+      "soaContact": "awsdns-hostmaster@amazon.com",
+      "rdapEmails": [
+        "403a0b60e6aa4b12a19ed5b34b8de681.protect@withheldforprivacy.com",
+        "abuse@namecheap.com"
+      ],
+      "addresses": [
+        {
+          "address": "founders@bolna.ai",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "founders@bolna.ai",
+          "source": "DMARC ruf"
+        },
+        {
+          "address": "awsdns-hostmaster@amazon.com",
+          "source": "SOA contact"
+        },
+        {
+          "address": "403a0b60e6aa4b12a19ed5b34b8de681.protect@withheldforprivacy.com",
+          "source": "RDAP"
+        },
+        {
+          "address": "abuse@namecheap.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "browserstack.com": {
+      "dmarc": "v=DMARC1; p=reject; rua=mailto:dmarcreport@browserstack.com,mailto:dmarc_agg@dmarc.everest.email; ruf=mailto:dmarcforensicreport@browserstack.com,mailto:dmarc_fr@dmarc.everest.email; sp=reject; fo=1;",
+      "tlsrpt": null,
+      "soaContact": "awsdns-hostmaster@amazon.com",
+      "rdapEmails": [
+        "abuse@godaddy.com"
+      ],
+      "addresses": [
+        {
+          "address": "dmarcreport@browserstack.com",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "dmarc_agg@dmarc.everest.email",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "dmarcforensicreport@browserstack.com",
+          "source": "DMARC ruf"
+        },
+        {
+          "address": "dmarc_fr@dmarc.everest.email",
+          "source": "DMARC ruf"
+        },
+        {
+          "address": "awsdns-hostmaster@amazon.com",
+          "source": "SOA contact"
+        },
+        {
+          "address": "abuse@godaddy.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "cashfree.com": {
+      "dmarc": "v=DMARC1; p=none;",
+      "tlsrpt": "v=TLSRPTv1; rua=mailto:it.support@cashfree.com",
+      "soaContact": "awsdns-hostmaster@amazon.com",
+      "rdapEmails": [
+        "abuse@bigrock.com"
+      ],
+      "addresses": [
+        {
+          "address": "it.support@cashfree.com",
+          "source": "TLS-RPT rua"
+        },
+        {
+          "address": "awsdns-hostmaster@amazon.com",
+          "source": "SOA contact"
+        },
+        {
+          "address": "abuse@bigrock.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "classplus.co": {
+      "dmarc": "v=DMARC1; p=none; pct=50;",
+      "tlsrpt": null,
+      "soaContact": "dns@cloudflare.com",
+      "rdapEmails": [],
+      "addresses": [
+        {
+          "address": "dns@cloudflare.com",
+          "source": "SOA contact"
+        }
+      ]
+    },
+    "composio.dev": {
+      "dmarc": "v=DMARC1; p=reject; rua=mailto:04a595e4337a42d29b6f30fef5a92037@dmarc-reports.cloudflare.net,mailto:dmarc@composio.dev; fo=1;",
+      "tlsrpt": null,
+      "soaContact": "dns@cloudflare.com",
+      "rdapEmails": [
+        "abuse@godaddy.com"
+      ],
+      "addresses": [
+        {
+          "address": "04a595e4337a42d29b6f30fef5a92037@dmarc-reports.cloudflare.net",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "dmarc@composio.dev",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "dns@cloudflare.com",
+          "source": "SOA contact"
+        },
+        {
+          "address": "abuse@godaddy.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "cred.club": {
+      "dmarc": "v=DMARC1; p=quarantine; rua=mailto:dmarcreports@cred.club; pct=100; sp=quarantine",
+      "tlsrpt": null,
+      "soaContact": "awsdns-hostmaster@amazon.com",
+      "rdapEmails": [
+        "domainops@godaddy.com",
+        "abuse@godaddy.com"
+      ],
+      "addresses": [
+        {
+          "address": "dmarcreports@cred.club",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "awsdns-hostmaster@amazon.com",
+          "source": "SOA contact"
+        },
+        {
+          "address": "domainops@godaddy.com",
+          "source": "RDAP"
+        },
+        {
+          "address": "abuse@godaddy.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "cynlr.com": {
+      "dmarc": "v=DMARC1; p=quarantine; rua=mailto:palamalai.k@cynlr.com; pct=100; sp=quarantine",
+      "tlsrpt": null,
+      "soaContact": "dns@jomax.net",
+      "rdapEmails": [
+        "abuse@godaddy.com"
+      ],
+      "addresses": [
+        {
+          "address": "palamalai.k@cynlr.com",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "dns@jomax.net",
+          "source": "SOA contact"
+        },
+        {
+          "address": "abuse@godaddy.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "digantara.co.in": {
+      "dmarc": "v=DMARC1; p=none;",
+      "tlsrpt": null,
+      "soaContact": "anirudhsharma@540.gmail.com",
+      "rdapEmails": [
+        "apac-tldadmin@endurance.com"
+      ],
+      "addresses": [
+        {
+          "address": "anirudhsharma@540.gmail.com",
+          "source": "SOA contact"
+        },
+        {
+          "address": "apac-tldadmin@endurance.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "eka.care": {
+      "dmarc": "v=DMARC1; p=quarantine; rua=mailto:devops@eka.care; ruf=mailto:devops@eka.care; fo=1; adkim=r; aspf=r; pct=100",
+      "tlsrpt": null,
+      "soaContact": "awsdns-hostmaster@amazon.com",
+      "rdapEmails": [
+        "abuse@namecheap.com"
+      ],
+      "addresses": [
+        {
+          "address": "devops@eka.care",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "devops@eka.care",
+          "source": "DMARC ruf"
+        },
+        {
+          "address": "awsdns-hostmaster@amazon.com",
+          "source": "SOA contact"
+        },
+        {
+          "address": "abuse@namecheap.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "eulermotors.com": {
+      "dmarc": "v=DMARC1; p=quarantine; rua=mailto:dmarc@eulermotors.com",
+      "tlsrpt": null,
+      "soaContact": "awsdns-hostmaster@amazon.com",
+      "rdapEmails": [
+        "abuse@bigrock.com"
+      ],
+      "addresses": [
+        {
+          "address": "dmarc@eulermotors.com",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "awsdns-hostmaster@amazon.com",
+          "source": "SOA contact"
+        },
+        {
+          "address": "abuse@bigrock.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "exponent.energy": {
+      "dmarc": "v=DMARC1; P=none",
+      "tlsrpt": null,
+      "soaContact": "dns@jomax.net",
+      "rdapEmails": [
+        "abuse@godaddy.com"
+      ],
+      "addresses": [
+        {
+          "address": "dns@jomax.net",
+          "source": "SOA contact"
+        },
+        {
+          "address": "abuse@godaddy.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "gnani.ai": {
+      "dmarc": "v=DMARC1;p=quarantine;pct=50",
+      "tlsrpt": null,
+      "soaContact": "dns@cloudflare.com",
+      "rdapEmails": [
+        "3157dc.ryol8noypbxm@digitalprivacy.co",
+        "abuse@101domain.com"
+      ],
+      "addresses": [
+        {
+          "address": "dns@cloudflare.com",
+          "source": "SOA contact"
+        },
+        {
+          "address": "3157dc.ryol8noypbxm@digitalprivacy.co",
+          "source": "RDAP"
+        },
+        {
+          "address": "abuse@101domain.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "hasura.io": {
+      "dmarc": "v=DMARC1;p=reject;rua=mailto:147a824a@mxtoolbox.dmarc-report.com,mailto:dmarc-aggregate@hasura.io; ruf=mailto:147a824a@forensics.dmarc-report.com",
+      "tlsrpt": null,
+      "soaContact": "dns@cloudflare.com",
+      "rdapEmails": [],
+      "addresses": [
+        {
+          "address": "147a824a@mxtoolbox.dmarc-report.com",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "dmarc-aggregate@hasura.io",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "147a824a@forensics.dmarc-report.com",
+          "source": "DMARC ruf"
+        },
+        {
+          "address": "dns@cloudflare.com",
+          "source": "SOA contact"
+        }
+      ]
+    },
+    "hevodata.com": {
+      "dmarc": "v=DMARC1; p=reject; rua=mailto:dmarc@hevodata.uriports.com; ruf=mailto:dmarc@hevodata.uriports.com; fo=1:d:s",
+      "tlsrpt": null,
+      "soaContact": "awsdns-hostmaster@amazon.com",
+      "rdapEmails": [
+        "trustandsafety@support.aws.com"
+      ],
+      "addresses": [
+        {
+          "address": "dmarc@hevodata.uriports.com",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "dmarc@hevodata.uriports.com",
+          "source": "DMARC ruf"
+        },
+        {
+          "address": "awsdns-hostmaster@amazon.com",
+          "source": "SOA contact"
+        },
+        {
+          "address": "trustandsafety@support.aws.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "changejar.in": {
+      "dmarc": "v=DMARC1; p=reject; rua=mailto:dmarc@changejar.in; pct=100; adkim=s; aspf=s",
+      "tlsrpt": null,
+      "soaContact": "dns@cloudflare.com",
+      "rdapEmails": [
+        "reg_admin@godaddy.com",
+        "abuse@godaddy.com"
+      ],
+      "addresses": [
+        {
+          "address": "dmarc@changejar.in",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "dns@cloudflare.com",
+          "source": "SOA contact"
+        },
+        {
+          "address": "reg_admin@godaddy.com",
+          "source": "RDAP"
+        },
+        {
+          "address": "abuse@godaddy.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "juspay.in": {
+      "dmarc": "v=DMARC1; p=quarantine; rua=mailto:dmarc@juspay.in",
+      "tlsrpt": null,
+      "soaContact": "awsdns-hostmaster@amazon.com",
+      "rdapEmails": [
+        "reg_admin@godaddy.com",
+        "abuse@godaddy.com"
+      ],
+      "addresses": [
+        {
+          "address": "dmarc@juspay.in",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "awsdns-hostmaster@amazon.com",
+          "source": "SOA contact"
+        },
+        {
+          "address": "reg_admin@godaddy.com",
+          "source": "RDAP"
+        },
+        {
+          "address": "abuse@godaddy.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "khatabook.com": {
+      "dmarc": "v=DMARC1; p=quarantine; rua=mailto:dmarc@khatabook.com; ruf=mailto:dmarc@khatabook.com; pct=100; fo=1",
+      "tlsrpt": null,
+      "soaContact": "awsdns-hostmaster@amazon.com",
+      "rdapEmails": [
+        "abuse@namecheap.com"
+      ],
+      "addresses": [
+        {
+          "address": "dmarc@khatabook.com",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "dmarc@khatabook.com",
+          "source": "DMARC ruf"
+        },
+        {
+          "address": "awsdns-hostmaster@amazon.com",
+          "source": "SOA contact"
+        },
+        {
+          "address": "abuse@namecheap.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "kukufm.com": {
+      "dmarc": "v=DMARC1; p=none;",
+      "tlsrpt": null,
+      "soaContact": "awsdns-hostmaster@amazon.com",
+      "rdapEmails": [
+        "abuse@godaddy.com"
+      ],
+      "addresses": [
+        {
+          "address": "awsdns-hostmaster@amazon.com",
+          "source": "SOA contact"
+        },
+        {
+          "address": "abuse@godaddy.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "newtonschool.co": {
+      "dmarc": "v=DMARC1; p=reject; sp=reject; rua=mailto:tech@newtonschool.co!10m; ruf=mailto:tech@newtonschool.co!10m; rf=afrf; pct=100; ri=86400",
+      "tlsrpt": null,
+      "soaContact": "dns@cloudflare.com",
+      "rdapEmails": [],
+      "addresses": [
+        {
+          "address": "tech@newtonschool.co",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "tech@newtonschool.co",
+          "source": "DMARC ruf"
+        },
+        {
+          "address": "dns@cloudflare.com",
+          "source": "SOA contact"
+        }
+      ]
+    },
+    "neysa.ai": {
+      "dmarc": "v=DMARC1; p=quarantine; rua=mailto:anindya.das@neysa.ai",
+      "tlsrpt": null,
+      "soaContact": "dns@jomax.net",
+      "rdapEmails": [
+        "8a0c4974b22141b89f2bbe356e7345f6@domainsbyproxy.com",
+        "abuse@godaddy.com"
+      ],
+      "addresses": [
+        {
+          "address": "anindya.das@neysa.ai",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "dns@jomax.net",
+          "source": "SOA contact"
+        },
+        {
+          "address": "8a0c4974b22141b89f2bbe356e7345f6@domainsbyproxy.com",
+          "source": "RDAP"
+        },
+        {
+          "address": "abuse@godaddy.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "pixxel.space": {
+      "dmarc": "v=DMARC1; p=reject; pct=100; rua=mailto:italerts@pixxel.co.in; adkim=r; aspf=r",
+      "tlsrpt": null,
+      "soaContact": "dns@cloudflare.com",
+      "rdapEmails": [
+        "tho@godaddy.com",
+        "abuse@godaddy.com"
+      ],
+      "addresses": [
+        {
+          "address": "italerts@pixxel.co.in",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "dns@cloudflare.com",
+          "source": "SOA contact"
+        },
+        {
+          "address": "tho@godaddy.com",
+          "source": "RDAP"
+        },
+        {
+          "address": "abuse@godaddy.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "plane.so": {
+      "dmarc": "v=DMARC1; p=quarantine; pct=100; rua=mailto:admin@plane.so; fo=1",
+      "tlsrpt": "v=TLSRPTv1; rua=mailto:legal@plane.so",
+      "soaContact": "dns@cloudflare.com",
+      "rdapEmails": [],
+      "addresses": [
+        {
+          "address": "admin@plane.so",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "legal@plane.so",
+          "source": "TLS-RPT rua"
+        },
+        {
+          "address": "dns@cloudflare.com",
+          "source": "SOA contact"
+        }
+      ]
+    },
+    "pocketfm.com": {
+      "dmarc": "v=DMARC1;p=reject;pct=100;rua=mailto:fd0d6bb6f4@rua.easydmarc.asia,mailto:postman@pocketfm.com;ruf=mailto:fd0d6bb6f4@ruf.easydmarc.asia,mailto:postman@pocketfm.com;ri=86400;aspf=s;adkim=s;fo=1;",
+      "tlsrpt": null,
+      "soaContact": "awsdns-hostmaster@amazon.com",
+      "rdapEmails": [
+        "abuse@godaddy.com"
+      ],
+      "addresses": [
+        {
+          "address": "fd0d6bb6f4@rua.easydmarc.asia",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "postman@pocketfm.com",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "fd0d6bb6f4@ruf.easydmarc.asia",
+          "source": "DMARC ruf"
+        },
+        {
+          "address": "postman@pocketfm.com",
+          "source": "DMARC ruf"
+        },
+        {
+          "address": "awsdns-hostmaster@amazon.com",
+          "source": "SOA contact"
+        },
+        {
+          "address": "abuse@godaddy.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "postman.com": {
+      "dmarc": "v=DMARC1; p=quarantine; pct=100; rua=mailto:dmarc_agg@vali.email",
+      "tlsrpt": "v=TLSRPTv1; rua=mailto:tls-report@vali.email",
+      "soaContact": "awsdns-hostmaster@amazon.com",
+      "rdapEmails": [
+        "trustandsafety@support.aws.com"
+      ],
+      "addresses": [
+        {
+          "address": "dmarc_agg@vali.email",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "tls-report@vali.email",
+          "source": "TLS-RPT rua"
+        },
+        {
+          "address": "awsdns-hostmaster@amazon.com",
+          "source": "SOA contact"
+        },
+        {
+          "address": "trustandsafety@support.aws.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "qure.ai": {
+      "dmarc": "v=DMARC1; p=quarantine; rua=mailto:bhavesh.prabhu@qure.ai,mailto:suchit.kotian@qure.ai; ruf=mailto:suchit.kotian@qure.ai,mailto:bhavesh.prabhu@qure.ai; fo=1; adkim=s; aspf=s;",
+      "tlsrpt": "v=TLSRPTv1; rua=mailto:it.alerts@qure.ai",
+      "soaContact": "awsdns-hostmaster@amazon.com",
+      "rdapEmails": [
+        "aidomains@instra.com",
+        "support@qure.ai",
+        "abuse@key-systems.net"
+      ],
+      "addresses": [
+        {
+          "address": "bhavesh.prabhu@qure.ai",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "suchit.kotian@qure.ai",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "suchit.kotian@qure.ai",
+          "source": "DMARC ruf"
+        },
+        {
+          "address": "bhavesh.prabhu@qure.ai",
+          "source": "DMARC ruf"
+        },
+        {
+          "address": "it.alerts@qure.ai",
+          "source": "TLS-RPT rua"
+        },
+        {
+          "address": "awsdns-hostmaster@amazon.com",
+          "source": "SOA contact"
+        },
+        {
+          "address": "aidomains@instra.com",
+          "source": "RDAP"
+        },
+        {
+          "address": "support@qure.ai",
+          "source": "RDAP"
+        },
+        {
+          "address": "abuse@key-systems.net",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "rapido.bike": {
+      "dmarc": "v=DMARC1; p=none; rua=mailto:itreports@rapido.bike;",
+      "tlsrpt": null,
+      "soaContact": "cloud-dns-hostmaster@google.com",
+      "rdapEmails": [
+        "abuse@godaddy.com"
+      ],
+      "addresses": [
+        {
+          "address": "itreports@rapido.bike",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "cloud-dns-hostmaster@google.com",
+          "source": "SOA contact"
+        },
+        {
+          "address": "abuse@godaddy.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "razorpay.com": {
+      "dmarc": "v=DMARC1; p=quarantine;",
+      "tlsrpt": null,
+      "soaContact": "awsdns-hostmaster@amazon.com",
+      "rdapEmails": [
+        "abuse@support.gandi.net"
+      ],
+      "addresses": [
+        {
+          "address": "awsdns-hostmaster@amazon.com",
+          "source": "SOA contact"
+        },
+        {
+          "address": "abuse@support.gandi.net",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "rocketlane.com": {
+      "dmarc": "v=DMARC1; p=quarantine; rua=mailto:bimi@rocketlane.com; pct=100;",
+      "tlsrpt": null,
+      "soaContact": "awsdns-hostmaster@amazon.com",
+      "rdapEmails": [
+        "abuse@godaddy.com"
+      ],
+      "addresses": [
+        {
+          "address": "bimi@rocketlane.com",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "awsdns-hostmaster@amazon.com",
+          "source": "SOA contact"
+        },
+        {
+          "address": "abuse@godaddy.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "sarvam.ai": {
+      "dmarc": "v=DMARC1; p=quarantine; rua=mailto:jayesh+dmarc@sarvam.ai;",
+      "tlsrpt": "v=TLSRPTv1; rua=mailto:tlsrpt@sarvam.ai",
+      "soaContact": "azuredns-hostmaster@microsoft.com",
+      "rdapEmails": [
+        "877bb09f837d4ae3b8eaeaa3f1ab1007@domainsbyproxy.com",
+        "abuse@godaddy.com"
+      ],
+      "addresses": [
+        {
+          "address": "jayesh+dmarc@sarvam.ai",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "tlsrpt@sarvam.ai",
+          "source": "TLS-RPT rua"
+        },
+        {
+          "address": "azuredns-hostmaster@microsoft.com",
+          "source": "SOA contact"
+        },
+        {
+          "address": "877bb09f837d4ae3b8eaeaa3f1ab1007@domainsbyproxy.com",
+          "source": "RDAP"
+        },
+        {
+          "address": "abuse@godaddy.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "scaler.com": {
+      "dmarc": "v=DMARC1;p=quarantine;rua=mailto:tech@interviewbit.com",
+      "tlsrpt": null,
+      "soaContact": "awsdns-hostmaster@amazon.com",
+      "rdapEmails": [
+        "trustandsafety@support.aws.com"
+      ],
+      "addresses": [
+        {
+          "address": "tech@interviewbit.com",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "awsdns-hostmaster@amazon.com",
+          "source": "SOA contact"
+        },
+        {
+          "address": "trustandsafety@support.aws.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "seekhoapp.com": {
+      "dmarc": "v=DMARC1; p=none;",
+      "tlsrpt": null,
+      "soaContact": "awsdns-hostmaster@amazon.com",
+      "rdapEmails": [
+        "trustandsafety@support.aws.com"
+      ],
+      "addresses": [
+        {
+          "address": "awsdns-hostmaster@amazon.com",
+          "source": "SOA contact"
+        },
+        {
+          "address": "trustandsafety@support.aws.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "setu.co": {
+      "dmarc": "v=DMARC1;p=quarantine; rua=mailto:dmarc@setu.co;pct=90;",
+      "tlsrpt": null,
+      "soaContact": "awsdns-hostmaster@amazon.com",
+      "rdapEmails": [],
+      "addresses": [
+        {
+          "address": "dmarc@setu.co",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "awsdns-hostmaster@amazon.com",
+          "source": "SOA contact"
+        }
+      ]
+    },
+    "signoz.io": {
+      "dmarc": "v=DMARC1; p=reject; pct=100; rua=mailto:bb818e8330634ea7a5c673cc4044f5f0@dmarc-reports.cloudflare.net,mailto:re+vvmew4vijjv@dmarc.postmarkapp.com; sp=none; aspf=r;",
+      "tlsrpt": null,
+      "soaContact": "dns@cloudflare.com",
+      "rdapEmails": [],
+      "addresses": [
+        {
+          "address": "bb818e8330634ea7a5c673cc4044f5f0@dmarc-reports.cloudflare.net",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "re+vvmew4vijjv@dmarc.postmarkapp.com",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "dns@cloudflare.com",
+          "source": "SOA contact"
+        }
+      ]
+    },
+    "skyroot.in": {
+      "dmarc": "v=DMARC1; p=quarantine; rua=mailto:securityalert@skyroot.in; fo=1; pct=10",
+      "tlsrpt": null,
+      "soaContact": "dns@jomax.net",
+      "rdapEmails": [
+        "reg_admin@godaddy.com",
+        "abuse@godaddy.com"
+      ],
+      "addresses": [
+        {
+          "address": "securityalert@skyroot.in",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "dns@jomax.net",
+          "source": "SOA contact"
+        },
+        {
+          "address": "reg_admin@godaddy.com",
+          "source": "RDAP"
+        },
+        {
+          "address": "abuse@godaddy.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "smallcase.com": {
+      "dmarc": "v=DMARC1; p=quarantine; rua=mailto:re+6cb89f55043f@inbound.dmarcdigests.com; aspf=r; pct=100",
+      "tlsrpt": null,
+      "soaContact": "awsdns-hostmaster@amazon.com",
+      "rdapEmails": [
+        "abuse@godaddy.com"
+      ],
+      "addresses": [
+        {
+          "address": "re+6cb89f55043f@inbound.dmarcdigests.com",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "awsdns-hostmaster@amazon.com",
+          "source": "SOA contact"
+        },
+        {
+          "address": "abuse@godaddy.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "smallest.ai": {
+      "dmarc": "v=DMARC1; p=quarantine; pct=100; rua=mailto:support@smallest.ai",
+      "tlsrpt": null,
+      "soaContact": "awsdns-hostmaster@amazon.com",
+      "rdapEmails": [
+        "e4ad50fdd6f942798b5a8e4e3b8745b9.protect@withheldforprivacy.com",
+        "abuse@namecheap.com"
+      ],
+      "addresses": [
+        {
+          "address": "support@smallest.ai",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "awsdns-hostmaster@amazon.com",
+          "source": "SOA contact"
+        },
+        {
+          "address": "e4ad50fdd6f942798b5a8e4e3b8745b9.protect@withheldforprivacy.com",
+          "source": "RDAP"
+        },
+        {
+          "address": "abuse@namecheap.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "spinny.com": {
+      "dmarc": "v=DMARC1; p=reject; rua=mailto:dmarc-reports@spinny.com; fo=1; aspf=s; adkim=s; pct=100",
+      "tlsrpt": null,
+      "soaContact": "dns@cloudflare.com",
+      "rdapEmails": [
+        "abuse@godaddy.com"
+      ],
+      "addresses": [
+        {
+          "address": "dmarc-reports@spinny.com",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "dns@cloudflare.com",
+          "source": "SOA contact"
+        },
+        {
+          "address": "abuse@godaddy.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "tooljet.com": {
+      "dmarc": "v=DMARC1; p=quarantine;",
+      "tlsrpt": null,
+      "soaContact": "dns@cloudflare.com",
+      "rdapEmails": [
+        "abuse@namecheap.com"
+      ],
+      "addresses": [
+        {
+          "address": "dns@cloudflare.com",
+          "source": "SOA contact"
+        },
+        {
+          "address": "abuse@namecheap.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "ultrahuman.com": {
+      "dmarc": "v=DMARC1; p=none; rua=mailto:dmarc-reports@ultrahuman.com",
+      "tlsrpt": null,
+      "soaContact": "awsdns-hostmaster@amazon.com",
+      "rdapEmails": [
+        "abuse@bigrock.com"
+      ],
+      "addresses": [
+        {
+          "address": "dmarc-reports@ultrahuman.com",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "awsdns-hostmaster@amazon.com",
+          "source": "SOA contact"
+        },
+        {
+          "address": "abuse@bigrock.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "zepto.com": {
+      "dmarc": "v=DMARC1; p=quarantine; rua=mailto:aggergate@zepto.com; sp=quarantine; aspf=s;",
+      "tlsrpt": null,
+      "soaContact": "awsdns-hostmaster@amazon.com",
+      "rdapEmails": [
+        "trustandsafety@support.aws.com"
+      ],
+      "addresses": [
+        {
+          "address": "aggergate@zepto.com",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "awsdns-hostmaster@amazon.com",
+          "source": "SOA contact"
+        },
+        {
+          "address": "trustandsafety@support.aws.com",
+          "source": "RDAP"
+        }
+      ]
+    },
+    "zerodha.com": {
+      "dmarc": "v=DMARC1; p=quarantine; sp=quarantine; pct=100; rua=mailto:dmarc@zerodha.com",
+      "tlsrpt": null,
+      "soaContact": "dns@cloudflare.com",
+      "rdapEmails": [
+        "registrar-abuse@cloudflare.com"
+      ],
+      "addresses": [
+        {
+          "address": "dmarc@zerodha.com",
+          "source": "DMARC rua"
+        },
+        {
+          "address": "dns@cloudflare.com",
+          "source": "SOA contact"
+        },
+        {
+          "address": "registrar-abuse@cloudflare.com",
+          "source": "RDAP"
+        }
+      ]
+    }
+  },
+  "gravatarChecked": 446,
+  "gravatarHits": 10,
+  "openpgpChecked": 270,
+  "openpgpHits": 0,
+  "founderHits": [
+    {
+      "personId": "anindya-das-neysa",
+      "address": "anindya.das@neysa.ai",
+      "source": "DMARC rua",
+      "url": "dns:neysa.ai",
+      "kind": "published"
+    },
+    {
+      "personId": "sudarshan-kamath-smallest-ai",
+      "address": "sudarshan@smallest.ai",
+      "source": "Gravatar",
+      "url": "https://gravatar.com/sudarshanc2e71262c0",
+      "displayName": "Sudarshan Kamath",
+      "kind": "verified"
+    },
+    {
+      "personId": "ankit-sobti-postman",
+      "address": "ankit@postman.com",
+      "source": "Gravatar",
+      "url": "https://gravatar.com/postmansobti",
+      "displayName": "postmansobti",
+      "kind": "verified"
+    },
+    {
+      "personId": "abhijit-kane-postman",
+      "address": "abhijit@postman.com",
+      "source": "Gravatar",
+      "url": "https://gravatar.com/abhijit074056a05e",
+      "displayName": "Abhijit Kane",
+      "kind": "verified"
+    },
+    {
+      "personId": "navaneeth-padanna-kalathil-tooljet",
+      "address": "navaneeth@tooljet.com",
+      "source": "Gravatar",
+      "url": "https://gravatar.com/navaneethf327f3e497",
+      "displayName": "Navaneeth Padanna Kalathil",
+      "kind": "verified"
+    },
+    {
+      "personId": "shubham-gupta-tooljet",
+      "address": "shubham@tooljet.com",
+      "source": "Gravatar",
+      "url": "https://gravatar.com/shubham9cc59a8fbe",
+      "displayName": "Shubham Gupta",
+      "kind": "verified"
+    },
+    {
+      "personId": "harshil-mathur-razorpay",
+      "address": "harshil@razorpay.com",
+      "source": "Gravatar",
+      "url": "https://gravatar.com/harshil130218",
+      "displayName": "Harshil Mathur",
+      "kind": "verified"
+    },
+    {
+      "personId": "shashank-kumar-razorpay",
+      "address": "shashank@razorpay.com",
+      "source": "Gravatar",
+      "url": "https://gravatar.com/supershashank",
+      "displayName": "shk",
+      "kind": "verified"
+    },
+    {
+      "personId": "nithin-kamath-zerodha",
+      "address": "nithin@zerodha.com",
+      "source": "Gravatar",
+      "url": "https://gravatar.com/nithinkamath1",
+      "displayName": "nithinkamath1",
+      "kind": "verified"
+    },
+    {
+      "personId": "vasanth-kamath-smallcase",
+      "address": "vasanth@smallcase.com",
+      "source": "Gravatar",
+      "url": "https://gravatar.com/vasanthsmallcase",
+      "displayName": "vasanthsmallcase",
+      "kind": "verified"
+    },
+    {
+      "personId": "anugrah-shrivastava-smallcase",
+      "address": "anugrah@smallcase.com",
+      "source": "Gravatar",
+      "url": "https://gravatar.com/anugrah575199717",
+      "displayName": "Anugrah Shrivastava",
+      "kind": "verified"
+    }
+  ],
+  "formatEvidence": [
+    {
+      "domain": "neysa.ai",
+      "pattern": "first.last",
+      "address": "anindya.das@neysa.ai",
+      "source": "DMARC rua"
+    }
+  ]
+}

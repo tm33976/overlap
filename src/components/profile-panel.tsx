@@ -213,7 +213,14 @@ export function ProfilePanel({
                 <span className="font-mono text-sm text-ink">{person.email.best.address}</span>
                 <EmailStatus status={person.email.best.status} />
               </div>
-              <p className="mt-1 text-xs text-muted">{person.email.best.why}</p>
+              <p className="mt-1 text-xs text-muted">
+                {person.email.best.why}
+                {person.email.best.source && (
+                  <a href={person.email.best.source} target="_blank" rel="noreferrer" className="ml-1.5 inline-flex items-center gap-0.5 text-brand-700 hover:underline">
+                    proof <ExternalLink className="size-3" />
+                  </a>
+                )}
+              </p>
             </div>
           ) : (
             <p className="text-sm text-muted">No deliverable address.</p>
@@ -235,7 +242,11 @@ export function ProfilePanel({
             <span>Mail host</span>
             <span className="text-ink">{intel.provider}</span>
             <span>Format on {intel.domain}</span>
-            <span className="text-ink">{patternLabel ? `${patternLabel} (${intel.patternBasis === "published" ? "published by a founder" : intel.patternBasis === "named" ? "seen on their site" : "inferred"})` : "Not published; using priors"}</span>
+            <span className="text-ink">
+              {patternLabel
+                ? `${patternLabel} (${intel.patternBasis === "published" ? `confirmed by ${intel.patternSupport} known address${intel.patternSupport === 1 ? "" : "es"}` : intel.patternBasis === "named" ? "seen on their site" : "inferred"})`
+                : "Not published; using priors"}
+            </span>
             <span>SPF / DMARC</span>
             <span className="text-ink">
               {intel.spf ? "SPF" : "no SPF"} / {intel.dmarc ? `DMARC ${intel.dmarc}` : "no DMARC"}
@@ -282,7 +293,7 @@ export function ProfilePanel({
         <div className="sticky bottom-0 mt-auto flex items-center justify-between gap-2 border-t border-line bg-white px-5 py-3">
           <span className="text-xs text-muted">Match score {match?.score ?? "–"}/100</span>
           {hasDraft ? (
-            <Link href={`/app/drafts?person=${person.id}`} className="inline-flex h-9 items-center rounded-lg bg-brand-600 px-3.5 text-sm font-medium text-white hover:bg-brand-700">
+            <Link href={`/app/drafts?person=${person.id}`} className="inline-flex h-9 items-center rounded-lg bg-ink px-3.5 text-sm font-medium text-white hover:bg-night-700">
               Open draft
             </Link>
           ) : (

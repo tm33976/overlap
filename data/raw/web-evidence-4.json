@@ -1,0 +1,183 @@
+{
+  "batch": 4,
+  "checkedAt": "2026-12-07",
+  "hits": [
+    {
+      "founder": "Ankit Nayan",
+      "company": "SigNoz",
+      "address": "ankit@signoz.io",
+      "kind": "candidate-found",
+      "url": "https://signoz.io/legal/privacy/",
+      "snippet": "To ask questions or comment about this Privacy Policy ... contact us at: 1. Privacy Officer: Ankit Nayan 2. Email: ankit@signoz.io"
+    },
+    {
+      "founder": "Vamsi Kurama",
+      "company": "Plane",
+      "address": "vamsi@plane.so",
+      "kind": "candidate-found",
+      "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.plane.so",
+      "snippet": "Support email support@plane.so About the developer Plane Software, Inc. vamsi@plane.so"
+    },
+    {
+      "founder": "Prukalpa Sankar",
+      "company": "Atlan",
+      "address": "p@atlan.com",
+      "kind": "self-published",
+      "url": "https://prukalpa.com/",
+      "snippet": "I'm the co-founder and co-CEO of Atlan ... Connect @prukalpa LinkedIn Substack p@atlan.com"
+    },
+    {
+      "founder": "Srikrishnan Ganesan",
+      "company": "Rocketlane",
+      "address": "sri@rocketlane.com",
+      "kind": "self-published",
+      "url": "https://www.prnewswire.com/news-releases/rocketlane-introduces-subscriptions-feature-to-revolutionize-management-of-recurring-client-projects-302063196.html",
+      "snippet": "...and make informed decisions with confidence\", says Srikrishnan Ganesan (sri@rocketlane.com), CEO of Rocketlane."
+    },
+    {
+      "founder": "Deepak Bala",
+      "company": "Rocketlane",
+      "address": "deepak@rocketlane.com",
+      "kind": "candidate-found",
+      "url": "https://www.ssn.edu.in/wp-content/uploads/2025/03/5.4.1_Alumni-Contribution-List.pdf",
+      "snippet": "Name Email Graduation Year ... Deepak Bala deepak@rocketlane.com 2005 ... B.E/B.Tech Electrical and Electronics Engineering"
+    },
+    {
+      "founder": "Harshil Mathur",
+      "company": "Razorpay",
+      "address": "harshil@razorpay.com",
+      "kind": "candidate-found",
+      "url": "https://ttabvue.uspto.gov/ttabvue/v?pnam=Razorpay+Inc.++",
+      "snippet": "Defendant | Name: Razorpay Inc. | Correspondence: ... Palo Alto, CA 94306-1719 ..., harshil@razorpay.com | Mark: RAZORPAY"
+    },
+    {
+      "founder": "Shashank Kumar",
+      "company": "Razorpay",
+      "address": "shashank@razorpay.com",
+      "kind": "candidate-found",
+      "url": "https://shashankkr.com",
+      "snippet": "Hi, this is Shashank here, Founder & Managing Director at Razorpay. ... Other places to find me - Twitter, Linkedin, Email (shashank@razorpay.com)"
+    },
+    {
+      "founder": "Nithin Kamath",
+      "company": "Zerodha",
+      "address": "nithin@zerodha.com",
+      "kind": "candidate-found",
+      "url": "https://tradingqna.com/t/tradingview-charting-version/132717?page=4",
+      "snippet": "nithin May 10, 2023, 2:53pm 64 The easiest email to guess nithin@zerodha.com or even ceo@zerodha.com"
+    },
+    {
+      "founder": "Nithin Kamath",
+      "company": "Zerodha",
+      "address": "nithin.k@zerodha.com",
+      "kind": "self-published",
+      "url": "https://zerodha.com/contact/",
+      "snippet": "Key management personnel details Zerodha Broking Limited ... Nithin Kamath | Managing Director | ... | nithin.k@zerodha.com"
+    },
+    {
+      "founder": "Nikhil Kamath",
+      "company": "Zerodha",
+      "address": "nikhil.k@zerodha.com",
+      "kind": "self-published",
+      "url": "https://zerodha.com/contact/",
+      "snippet": "Key management personnel details Zerodha Broking Limited ... Nikhil Kamath | Chief Financial Officer | ... | nikhil.k@zerodha.com"
+    },
+    {
+      "founder": "Sheetal Lalwani",
+      "company": "Juspay",
+      "address": "sheetaloffice@juspay.in",
+      "kind": "self-published",
+      "url": "https://juspay.io/privacy-policy",
+      "snippet": "JUSPAY MENA - DIFC ... Appointed Data Protection Officer : Sheetal Lalwani DPO Email address: sheetaloffice@juspay.in"
+    }
+  ],
+  "formatEvidence": [
+    {
+      "company": "Zerodha",
+      "address": "pankthi.jain@zerodha.com",
+      "personName": "Pankathi H Jain",
+      "url": "https://enit.nseindia.com/MemDirWeb/brokerDetailPage_Beta?h_MemType=members&memID=2516&memName=ZERODHA+BROKING+LIMITED",
+      "snippet": "COMPLIANCE OFFICER DETAILS | Name | PANKATHI H JAIN | E-mail | pankthi.jain@zerodha.com"
+    },
+    {
+      "company": "Zerodha",
+      "address": "pankathi.h@zerodha.com",
+      "personName": "Pankathi H Jain",
+      "url": "https://zerodha.com/contact/",
+      "snippet": "Key management personnel details ... Pankathi H Jain | Compliance Officer | ... | pankathi.h@zerodha.com"
+    },
+    {
+      "company": "Zerodha",
+      "address": "seema.p@zerodha.com",
+      "personName": "Seema Patil",
+      "url": "https://zerodha.com/contact/",
+      "snippet": "Key management personnel details ... Seema Patil | Whole - Time Director | ... | seema.p@zerodha.com"
+    },
+    {
+      "company": "Zerodha",
+      "address": "karthik_r@zerodha.com",
+      "personName": "Karthik Rangappa",
+      "url": "https://zerodha.com/contact/",
+      "snippet": "Key management personnel details ... Karthik Rangappa | Whole - Time Director | ... | karthik_r@zerodha.com"
+    },
+    {
+      "company": "Zerodha",
+      "address": "venu.ks@zerodha.com",
+      "personName": "Venu Madhav K S",
+      "url": "https://zerodha.com/contact/",
+      "snippet": "Key management personnel details ... Venu Madhav K S | Chief Risk Officer | ... | venu.ks@zerodha.com"
+    },
+    {
+      "company": "Zerodha",
+      "address": "shravan.k@zerodha.com",
+      "personName": "Shravan B K",
+      "url": "https://zerodha.com/contact/",
+      "snippet": "Key management personnel details ... Shravan B K | Chief Information Security Officer | ... | shravan.k@zerodha.com"
+    },
+    {
+      "company": "Zerodha",
+      "address": "roopa.k@zerodha.com",
+      "personName": "Roopa K V",
+      "url": "https://zerodha.com/contact/",
+      "snippet": "Key management personnel details ... Roopa K V | Principal Officer | ... | roopa.k@zerodha.com"
+    },
+    {
+      "company": "Zerodha",
+      "address": "shikha.s@zerodha.com",
+      "personName": "Shikha Singh",
+      "url": "https://zerodha.com/contact/",
+      "snippet": "Key management personnel details ... Shikha Singh | Company Secretary | ... | shikha.s@zerodha.com"
+    },
+    {
+      "company": "Juspay",
+      "address": "parthiban.duraisamy@juspay.in",
+      "personName": "Parthiban Duraisamy",
+      "url": "https://juspay.io/privacy-policy",
+      "snippet": "Grievance Officer Name : Mr. Parthiban Duraisamy ... Email address: privacy@juspay.in cc: parthiban.duraisamy@juspay.in"
+    }
+  ],
+  "searched": [
+    { "founder": "Ankit Nayan", "queries": 3, "result": "hit" },
+    { "founder": "Vamsi Kurama", "queries": 2, "result": "hit" },
+    { "founder": "Vihar Kurama", "queries": 4, "result": "none" },
+    { "founder": "Prukalpa Sankar", "queries": 2, "result": "hit" },
+    { "founder": "Varun Banka", "queries": 4, "result": "none" },
+    { "founder": "Srikrishnan Ganesan", "queries": 2, "result": "hit" },
+    { "founder": "Vignesh Girishankar", "queries": 4, "result": "none" },
+    { "founder": "Deepak Bala", "queries": 1, "result": "hit" },
+    { "founder": "Manish Jethani", "queries": 4, "result": "none" },
+    { "founder": "Harshil Mathur", "queries": 2, "result": "hit" },
+    { "founder": "Shashank Kumar", "queries": 1, "result": "hit" },
+    { "founder": "Nithin Kamath", "queries": 1, "result": "hit" },
+    { "founder": "Nikhil Kamath", "queries": 3, "result": "hit" },
+    { "founder": "Akash Sinha", "queries": 4, "result": "none" },
+    { "founder": "Reeju Datta", "queries": 4, "result": "none" },
+    { "founder": "Vimal Kumar", "queries": 4, "result": "none" },
+    { "founder": "Sheetal Lalwani", "queries": 2, "result": "hit" },
+    { "founder": "Vasanth Kamath", "queries": 3, "result": "none" },
+    { "founder": "Anugrah Shrivastava", "queries": 4, "result": "none" },
+    { "founder": "Nishchay AG", "queries": 2, "result": "none" },
+    { "founder": "Misbah Ashraf", "queries": 4, "result": "none" },
+    { "founder": "Ravish Naresh", "queries": 4, "result": "none" }
+  ]
+}

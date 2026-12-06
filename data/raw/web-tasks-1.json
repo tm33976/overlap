@@ -1,0 +1,312 @@
+[
+  {
+    "founder": "Pratyush Kumar",
+    "role": "Co-founder & CEO",
+    "company": "Sarvam AI",
+    "website": "https://www.sarvam.ai",
+    "emailDomain": "sarvam.ai",
+    "candidates": [
+      "pratyush@sarvam.ai",
+      "pratyush.kumar@sarvam.ai",
+      "pkumar@sarvam.ai"
+    ],
+    "personalSite": null
+  },
+  {
+    "founder": "Vivek Raghavan",
+    "role": "Co-founder",
+    "company": "Sarvam AI",
+    "website": "https://www.sarvam.ai",
+    "emailDomain": "sarvam.ai",
+    "candidates": [
+      "vivek@sarvam.ai",
+      "vivek.raghavan@sarvam.ai",
+      "vraghavan@sarvam.ai"
+    ],
+    "personalSite": null
+  },
+  {
+    "founder": "Soham Ganatra",
+    "role": "Co-founder & CEO",
+    "company": "Composio",
+    "website": "https://composio.dev",
+    "emailDomain": "composio.dev",
+    "candidates": [
+      "soham@composio.dev",
+      "soham.ganatra@composio.dev",
+      "sganatra@composio.dev"
+    ],
+    "personalSite": null
+  },
+  {
+    "founder": "Karan Vaidya",
+    "role": "Co-founder & CTO",
+    "company": "Composio",
+    "website": "https://composio.dev",
+    "emailDomain": "composio.dev",
+    "candidates": [
+      "karan@composio.dev",
+      "karan.vaidya@composio.dev",
+      "kvaidya@composio.dev"
+    ],
+    "personalSite": "https://kvaidya.com/"
+  },
+  {
+    "founder": "Maitreya Wagh",
+    "role": "Founder & CEO",
+    "company": "Bolna",
+    "website": "https://www.bolna.ai",
+    "emailDomain": "bolna.ai",
+    "candidates": [
+      "maitreya@bolna.ai",
+      "maitreya.wagh@bolna.ai",
+      "mwagh@bolna.ai"
+    ],
+    "personalSite": null
+  },
+  {
+    "founder": "Prateek Sachan",
+    "role": "Founder & CTO",
+    "company": "Bolna",
+    "website": "https://www.bolna.ai",
+    "emailDomain": "bolna.ai",
+    "candidates": [
+      "prateek@bolna.ai",
+      "prateek.sachan@bolna.ai",
+      "psachan@bolna.ai"
+    ],
+    "personalSite": null
+  },
+  {
+    "founder": "Sudarshan Kamath",
+    "role": "Co-founder & CEO",
+    "company": "Smallest.ai",
+    "website": "https://smallest.ai",
+    "emailDomain": "smallest.ai",
+    "candidates": [
+      "sudarshan@smallest.ai",
+      "sudarshan.kamath@smallest.ai",
+      "skamath@smallest.ai"
+    ],
+    "personalSite": null
+  },
+  {
+    "founder": "Akshat Mandloi",
+    "role": "Co-founder & CTO",
+    "company": "Smallest.ai",
+    "website": "https://smallest.ai",
+    "emailDomain": "smallest.ai",
+    "candidates": [
+      "akshat@smallest.ai",
+      "akshat.mandloi@smallest.ai",
+      "amandloi@smallest.ai"
+    ],
+    "personalSite": null
+  },
+  {
+    "founder": "Ganesh Gopalan",
+    "role": "Co-founder & CEO",
+    "company": "Gnani.ai",
+    "website": "https://www.gnani.ai",
+    "emailDomain": "gnani.ai",
+    "candidates": [
+      "ganesh@gnani.ai",
+      "ganesh.gopalan@gnani.ai",
+      "ggopalan@gnani.ai"
+    ],
+    "personalSite": null
+  },
+  {
+    "founder": "Ananth Nagaraj",
+    "role": "Co-founder & CTO",
+    "company": "Gnani.ai",
+    "website": "https://www.gnani.ai",
+    "emailDomain": "gnani.ai",
+    "candidates": [
+      "ananth@gnani.ai",
+      "ananth.nagaraj@gnani.ai",
+      "anagaraj@gnani.ai"
+    ],
+    "personalSite": null
+  },
+  {
+    "founder": "Bharath Shankar",
+    "role": "Co-founder & Chief Product and Engineering Officer",
+    "company": "Gnani.ai",
+    "website": "https://www.gnani.ai",
+    "emailDomain": "gnani.ai",
+    "candidates": [
+      "bharath@gnani.ai",
+      "bharath.shankar@gnani.ai",
+      "bshankar@gnani.ai"
+    ],
+    "personalSite": null
+  },
+  {
+    "founder": "Vijay Rayapati",
+    "role": "Co-founder & CEO",
+    "company": "Atomicwork",
+    "website": "https://www.atomicwork.com",
+    "emailDomain": "atomicwork.com",
+    "candidates": [
+      "vijay@atomicwork.com",
+      "vijay.rayapati@atomicwork.com",
+      "vrayapati@atomicwork.com"
+    ],
+    "personalSite": null
+  },
+  {
+    "founder": "Kiran Darisi",
+    "role": "Co-founder & CTO",
+    "company": "Atomicwork",
+    "website": "https://www.atomicwork.com",
+    "emailDomain": "atomicwork.com",
+    "candidates": [
+      "kiran@atomicwork.com",
+      "kiran.darisi@atomicwork.com",
+      "kdarisi@atomicwork.com"
+    ],
+    "personalSite": null
+  },
+  {
+    "founder": "Parsuram Vijayasankar",
+    "role": "Co-founder & Chief Designer",
+    "company": "Atomicwork",
+    "website": "https://www.atomicwork.com",
+    "emailDomain": "atomicwork.com",
+    "candidates": [
+      "parsuram@atomicwork.com",
+      "parsuram.vijayasankar@atomicwork.com",
+      "pvijayasankar@atomicwork.com"
+    ],
+    "personalSite": null
+  },
+  {
+    "founder": "Sharad Sanghi",
+    "role": "Co-founder & CEO",
+    "company": "Neysa",
+    "website": "https://neysa.ai",
+    "emailDomain": "neysa.ai",
+    "candidates": [
+      "sharad@neysa.ai",
+      "sharad.sanghi@neysa.ai",
+      "ssanghi@neysa.ai"
+    ],
+    "personalSite": null
+  },
+  {
+    "founder": "Anindya Das",
+    "role": "Co-founder & CTO",
+    "company": "Neysa",
+    "website": "https://neysa.ai",
+    "emailDomain": "neysa.ai",
+    "candidates": [
+      "anindya@neysa.ai",
+      "anindya.das@neysa.ai",
+      "adas@neysa.ai"
+    ],
+    "personalSite": null
+  },
+  {
+    "founder": "Prashant Warier",
+    "role": "Co-founder & CEO",
+    "company": "Qure.ai",
+    "website": "https://www.qure.ai",
+    "emailDomain": "qure.ai",
+    "candidates": [
+      "prashant@qure.ai",
+      "prashant.warier@qure.ai",
+      "pwarier@qure.ai"
+    ],
+    "personalSite": null
+  },
+  {
+    "founder": "Vikalp Sahni",
+    "role": "Founder & CEO",
+    "company": "Eka Care",
+    "website": "https://www.eka.care",
+    "emailDomain": "eka.care",
+    "candidates": [
+      "vikalp@eka.care",
+      "vikalp.sahni@eka.care",
+      "vsahni@eka.care"
+    ],
+    "personalSite": null
+  },
+  {
+    "founder": "Deepak Tuli",
+    "role": "Co-founder & COO",
+    "company": "Eka Care",
+    "website": "https://www.eka.care",
+    "emailDomain": "eka.care",
+    "candidates": [
+      "deepak@eka.care",
+      "deepak.tuli@eka.care",
+      "dtuli@eka.care"
+    ],
+    "personalSite": null
+  },
+  {
+    "founder": "Aadit Palicha",
+    "role": "Co-founder, Managing Director & CEO",
+    "company": "Zepto",
+    "website": "https://www.zeptonow.com",
+    "emailDomain": "zepto.com",
+    "candidates": [
+      "aadit@zepto.com",
+      "aadit.palicha@zepto.com",
+      "apalicha@zepto.com"
+    ],
+    "personalSite": null
+  },
+  {
+    "founder": "Kaivalya Vohra",
+    "role": "Co-founder, Whole-time Director & President - Technology and Product",
+    "company": "Zepto",
+    "website": "https://www.zeptonow.com",
+    "emailDomain": "zepto.com",
+    "candidates": [
+      "kaivalya@zepto.com",
+      "kaivalya.vohra@zepto.com",
+      "kvohra@zepto.com"
+    ],
+    "personalSite": null
+  },
+  {
+    "founder": "Aravind Sanka",
+    "role": "Co-founder & CEO",
+    "company": "Rapido",
+    "website": "https://www.rapido.bike",
+    "emailDomain": "rapido.bike",
+    "candidates": [
+      "aravind@rapido.bike",
+      "aravind.sanka@rapido.bike",
+      "asanka@rapido.bike"
+    ],
+    "personalSite": null
+  },
+  {
+    "founder": "Pavan Guntupalli",
+    "role": "Co-founder",
+    "company": "Rapido",
+    "website": "https://www.rapido.bike",
+    "emailDomain": "rapido.bike",
+    "candidates": [
+      "pavan@rapido.bike",
+      "pavan.guntupalli@rapido.bike",
+      "pguntupalli@rapido.bike"
+    ],
+    "personalSite": null
+  },
+  {
+    "founder": "Rishikesh SR",
+    "role": "Co-founder",
+    "company": "Rapido",
+    "website": "https://www.rapido.bike",
+    "emailDomain": "rapido.bike",
+    "candidates": [
+      "rishikesh@rapido.bike"
+    ],
+    "personalSite": null
+  }
+]

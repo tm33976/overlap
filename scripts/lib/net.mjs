@@ -75,6 +75,32 @@ export async function fetchCached(
   return failed;
 }
 
+// HTTP status only (body discarded), cached like fetchCached. For lookups
+// where existence is the answer: Gravatar's d=404, keyserver by-email.
+export async function statusCached(url, { gapMs = 250, ttlHours = 24 * 14, timeoutMs = 15000 } = {}) {
+  const file = cachePath(`STATUS ${url}`);
+  try {
+    const cached = JSON.parse(await readFile(file, "utf8"));
+    if (Date.now() - cached.at < ttlHours * 3600_000) return cached.value;
+  } catch {
+    // cache miss
+  }
+  await throttle(url, gapMs);
+  let value;
+  try {
+    const res = await fetch(url, { headers: { "User-Agent": USER_AGENT }, redirect: "follow", signal: AbortSignal.timeout(timeoutMs) });
+    await res.arrayBuffer();
+    value = { status: res.status };
+  } catch (error) {
+    value = { status: 0, error: String(error?.message ?? error) };
+  }
+  if (value.status !== 0 && value.status !== 429) {
+    await mkdir(CACHE_DIR, { recursive: true });
+    await writeFile(file, JSON.stringify({ at: Date.now(), value }));
+  }
+  return value;
+}
+
 export async function sparql(query) {
   const url = "https://query.wikidata.org/sparql?format=json&query=" + encodeURIComponent(query);
   const res = await fetchCached(url, { headers: { Accept: "application/sparql-results+json" }, gapMs: 1000, timeoutMs: 60000 });

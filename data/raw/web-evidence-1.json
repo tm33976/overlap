@@ -1,0 +1,167 @@
+{
+  "batch": 1,
+  "checkedAt": "2026-12-07",
+  "hits": [
+    {
+      "founder": "Soham Ganatra",
+      "company": "Composio",
+      "address": "soham@composio.dev",
+      "kind": "candidate-found",
+      "url": "https://composio.dev/content/ai-agent-integration-platforms-ipaas-zapier-agent-native",
+      "snippet": "say 'hi from the composio quickstart' to soham@composio.dev",
+      "note": "Code sample in a post on Composio's own site; the code comment says 'we'll ship you free merch if you do'."
+    },
+    {
+      "founder": "Soham Ganatra",
+      "company": "Composio",
+      "address": "soham.g@composio.dev",
+      "kind": "self-published",
+      "url": "https://dev.to/sohamganatra",
+      "snippet": "San Francisco, CA Joined on Mar 16, 2024 soham.g@composio.dev https://composio.dev/",
+      "note": "Email field on his own DEV Community profile; not one of the generated candidates."
+    },
+    {
+      "founder": "Karan Vaidya",
+      "company": "Composio",
+      "address": "karan@composio.dev",
+      "kind": "self-published",
+      "url": "https://kvaidya.com/",
+      "snippet": "VIEW COMPOSIOPRESS & MEDIAFIND ME ON XGITHUBLINKEDINkaran@composio.dev",
+      "note": "Contact link on his personal site (the listed personalSite); the page text runs the link labels together."
+    },
+    {
+      "founder": "Sudarshan Kamath",
+      "company": "Smallest.ai",
+      "address": "sudarshan@smallest.ai",
+      "kind": "self-published",
+      "url": "https://arxiv.org/html/2604.03279",
+      "snippet": "Sudarshan Kamath Affiliation: CEO Affiliation: Smallest AI Email: sudarshan@smallest.ai",
+      "note": "Author block of an arXiv paper he co-authored; the same address is in arXiv 2608.00011."
+    },
+    {
+      "founder": "Akshat Mandloi",
+      "company": "Smallest.ai",
+      "address": "akshat@smallest.ai",
+      "kind": "self-published",
+      "url": "https://arxiv.org/html/2604.03279",
+      "snippet": "Akshat Mandloi Affiliation: CTO Affiliation: Smallest AI Email: akshat@smallest.ai",
+      "note": "Author block of an arXiv paper he co-authored; the same address is in arXiv 2608.00011."
+    },
+    {
+      "founder": "Prashant Warier",
+      "company": "Qure.ai",
+      "address": "prashant@qure.ai",
+      "kind": "candidate-found",
+      "url": "https://www.vcnewsdaily.com/Qure.ai/venture-funding.php",
+      "snippet": "Name Prashant Warier Title Co-founder and CEO E-Mail Prashant@qure.ai",
+      "note": "Listed as 'Key Contact' on VC News Daily's company funding page, capitalised there as Prashant@qure.ai; the site does not say where the address came from."
+    },
+    {
+      "founder": "Deepak Tuli",
+      "company": "Eka Care",
+      "address": "deepak@eka.care",
+      "kind": "candidate-found",
+      "url": "https://www.issuewire.com/goibibo-ex-cofounders-backed-eka-care-first-healthcare-platform-to-integrate-covid-vaccination-booking-1702744256753950",
+      "snippet": "Contact Information Deepak Tuli Co-founder deepak@eka.care",
+      "note": "Contact on a company-issued press release dated 18 Jun 2021 (source: Orbi Health, Eka Care's operating company)."
+    },
+    {
+      "founder": "Aravind Sanka",
+      "company": "Rapido",
+      "address": "aravind@rapido.bike",
+      "kind": "candidate-found",
+      "url": "https://www.indiafilings.com/search/roppen-transportation-services-private-limited-cin-U60231TG2015PTC097115",
+      "snippet": "Correspondence or inquiries may be sent to the official email address, aravind@rapido.bike.",
+      "note": "Registered email of Roppen Transportation Services Pvt Ltd (Rapido's legal entity) in MCA company data, where he is a listed director; record last updated 05-02-2020."
+    }
+  ],
+  "formatEvidence": [
+    {
+      "company": "Smallest.ai",
+      "address": "ranjith@smallest.ai",
+      "personName": "Ranjith M S",
+      "url": "https://arxiv.org/html/2604.03279",
+      "snippet": "Ranjith M S Affiliation: Senior AI Inference Performance Engineer Affiliation: Smallest AI Email: ranjith@smallest.ai"
+    },
+    {
+      "company": "Smallest.ai",
+      "address": "apoorv.singh@smallest.ai",
+      "personName": "Apoorv Singh",
+      "url": "https://arxiv.org/html/2608.00011",
+      "snippet": "hamees@smallest.ai, apoorv.singh@smallest.ai",
+      "note": "Name from the paper's author list (Apoorv Singh, Smallest AI). Some staff use first.last while the founders use first@."
+    },
+    {
+      "company": "Atomicwork",
+      "address": "sai@atomicwork.com",
+      "personName": "Sairam Krishnan",
+      "url": "https://www.globenewswire.com/news-release/2025/01/28/3016541/0/en/atomicwork-secures-25m-in-series-a-funding-to-transform-enterprise-it-with-agentic-ai.html",
+      "snippet": "Sairam Krishnan, Head of Marketing, Atomicwork on sai@atomicwork.com",
+      "note": "Press contact on a Jan 2025 release; uses a shortened first name (Sairam -> sai)."
+    },
+    {
+      "company": "Neysa",
+      "address": "sachin.nambiar@neysa.ai",
+      "personName": "Sachin Nambiar",
+      "url": "https://neysa.ai/press-release/neysa-raises-20-million-in-seed-funding-to-accelerate-generative-ai-adoption-for-enterprises/",
+      "snippet": "(sachin.nambiar@neysa.ai)",
+      "note": "In the Media Contact block of Neysa's own press releases, in brackets after the PR agency contact. The page does not name this person separately; the name is read from the address."
+    }
+  ],
+  "searched": [
+    {
+      "founder": "Pratyush Kumar",
+      "queries": 4,
+      "result": "none",
+      "note": "pratyush@sarvam.ai appears only on a third-party Blogspot post (myblogepage.blogspot.com, Hemen Parekh) that cites no source; the same blog lists several variants and webmail addresses for other people, so it is not counted."
+    },
+    {
+      "founder": "Vivek Raghavan",
+      "queries": 4,
+      "result": "none",
+      "note": "vivek@sarvam.ai appears only on the same third-party Blogspot post; not counted."
+    },
+    { "founder": "Soham Ganatra", "queries": 3, "result": "hit" },
+    { "founder": "Karan Vaidya", "queries": 2, "result": "hit" },
+    { "founder": "Maitreya Wagh", "queries": 4, "result": "none" },
+    { "founder": "Prateek Sachan", "queries": 4, "result": "none" },
+    { "founder": "Sudarshan Kamath", "queries": 3, "result": "hit" },
+    { "founder": "Akshat Mandloi", "queries": 3, "result": "hit" },
+    {
+      "founder": "Ganesh Gopalan",
+      "queries": 4,
+      "result": "none",
+      "note": "ganesh.gopalan@gnani.ai appears only on the same third-party Blogspot blog, listed beside webmail guesses; not counted."
+    },
+    { "founder": "Ananth Nagaraj", "queries": 6, "result": "none" },
+    { "founder": "Bharath Shankar", "queries": 4, "result": "none" },
+    { "founder": "Vijay Rayapati", "queries": 4, "result": "none" },
+    { "founder": "Kiran Darisi", "queries": 4, "result": "none" },
+    { "founder": "Parsuram Vijayasankar", "queries": 4, "result": "none" },
+    { "founder": "Sharad Sanghi", "queries": 4, "result": "none" },
+    { "founder": "Anindya Das", "queries": 4, "result": "none" },
+    {
+      "founder": "Prashant Warier",
+      "queries": 5,
+      "result": "hit",
+      "note": "Search results also show an RSNA 2017 abstract (hosted on ResearchGate) giving prashant.warier@qure.ai as the presentation contact, but the page timed out on every fetch, so it is not counted."
+    },
+    { "founder": "Vikalp Sahni", "queries": 4, "result": "none" },
+    { "founder": "Deepak Tuli", "queries": 3, "result": "hit" },
+    {
+      "founder": "Aadit Palicha",
+      "queries": 4,
+      "result": "none",
+      "note": "aadit@zepto.com and aadit.palicha@zepto.com appear only in Reddit complaint threads that list several permutations per person across two domains (guesses); not evidence. Zepto's SEBI prospectus confirms zepto.com is a company domain (cosec@zepto.com)."
+    },
+    {
+      "founder": "Kaivalya Vohra",
+      "queries": 4,
+      "result": "none",
+      "note": "kaivalya@zepto.com appears only in the same Reddit permutation lists; not evidence."
+    },
+    { "founder": "Aravind Sanka", "queries": 3, "result": "hit" },
+    { "founder": "Pavan Guntupalli", "queries": 4, "result": "none" },
+    { "founder": "Rishikesh SR", "queries": 2, "result": "none" }
+  ]
+}

@@ -32,8 +32,8 @@ function Sidebar() {
   const hydrated = useHydrated();
   const counts = useCounts();
   return (
-    <nav aria-label="App" className="z-20 flex shrink-0 border-line bg-white max-md:fixed max-md:inset-x-0 max-md:bottom-0 max-md:h-16 max-md:border-t md:h-dvh md:w-[76px] md:flex-col md:border-r">
-      <Link href="/" className="hidden h-16 items-center justify-center text-brand-600 md:flex" aria-label="Overlap home">
+    <nav aria-label="App" className="grain z-20 flex shrink-0 bg-night-950 max-md:fixed max-md:inset-x-0 max-md:bottom-0 max-md:h-16 max-md:border-t max-md:border-white/10 md:h-dvh md:w-[78px] md:flex-col">
+      <Link href="/" className="hidden h-16 items-center justify-center text-cream md:flex" aria-label="Overlap home">
         <LogoMark />
       </Link>
       <ul className="flex flex-1 items-stretch justify-around md:flex-col md:justify-start md:gap-1 md:px-2 md:pt-2">
@@ -47,13 +47,14 @@ function Sidebar() {
                 aria-current={active ? "page" : undefined}
                 className={cn(
                   "relative flex h-full flex-col items-center justify-center gap-1 rounded-xl py-2 text-[11px] font-medium transition-colors md:h-auto",
-                  active ? "text-brand-700 md:bg-brand-50" : "text-slate-500 hover:bg-slate-50 hover:text-ink",
+                  active ? "text-brand-300 md:bg-white/[0.07]" : "text-night-400 hover:bg-white/[0.04] hover:text-cream",
                 )}
               >
-                <Icon className="size-[19px]" aria-hidden />
+                {active && <span aria-hidden className="absolute top-1/2 left-[-8px] hidden h-6 w-[3px] -translate-y-1/2 rounded-r-full bg-brand-400 md:block" />}
+                <Icon className="size-[19px]" strokeWidth={1.75} aria-hidden />
                 {label}
                 {count > 0 && (
-                  <span className="absolute top-1 right-[calc(50%-20px)] min-w-4 rounded-full bg-brand-600 px-1 text-center text-[10px] leading-4 font-semibold text-white">{count}</span>
+                  <span className="absolute top-1 right-[calc(50%-20px)] min-w-4 rounded-full bg-brand-500 px-1 text-center text-[10px] leading-4 font-semibold text-night-950">{count}</span>
                 )}
               </Link>
             </li>
@@ -116,10 +117,10 @@ export function AppShell({ children }: { children: ReactNode }) {
 
 export function PageHeader({ title, subtitle, actions }: { title: string; subtitle?: ReactNode; actions?: ReactNode }) {
   return (
-    <header className="flex flex-wrap items-end justify-between gap-3 border-b border-line bg-white px-5 py-4 md:px-7">
+    <header className="flex flex-wrap items-end justify-between gap-3 border-b border-line bg-canvas px-5 pt-6 pb-4 md:px-7">
       <div>
-        <h1 className="text-xl font-semibold tracking-tight text-ink">{title}</h1>
-        {subtitle && <p className="mt-0.5 text-[13px] text-muted">{subtitle}</p>}
+        <h1 className="font-display text-[32px] leading-none tracking-[-0.01em] text-ink">{title}</h1>
+        {subtitle && <p className="mt-1.5 text-[13px] text-muted">{subtitle}</p>}
       </div>
       {actions && <div className="flex flex-wrap items-center gap-2">{actions}</div>}
     </header>

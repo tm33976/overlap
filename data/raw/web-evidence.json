@@ -1,0 +1,719 @@
+{
+  "checkedAt": "2026-12-06T21:00:13.955Z",
+  "batches": 4,
+  "foundersSearched": 94,
+  "queries": 292,
+  "hits": [
+    {
+      "personId": "soham-ganatra-composio",
+      "founder": "Soham Ganatra",
+      "address": "soham@composio.dev",
+      "url": "https://composio.dev/content/ai-agent-integration-platforms-ipaas-zapier-agent-native",
+      "host": "composio.dev",
+      "sourceLabel": "Composio's own site",
+      "snippet": "say 'hi from the composio quickstart' to soham@composio.dev",
+      "recheck": "found",
+      "use": "published"
+    },
+    {
+      "personId": "soham-ganatra-composio",
+      "founder": "Soham Ganatra",
+      "address": "soham.g@composio.dev",
+      "url": "https://dev.to/sohamganatra",
+      "host": "dev.to",
+      "sourceLabel": "dev.to",
+      "snippet": "San Francisco, CA Joined on Mar 16, 2024 soham.g@composio.dev https://composio.dev/",
+      "recheck": "found",
+      "use": "published"
+    },
+    {
+      "personId": "karan-vaidya-composio",
+      "founder": "Karan Vaidya",
+      "address": "karan@composio.dev",
+      "url": "https://kvaidya.com/",
+      "host": "kvaidya.com",
+      "sourceLabel": "kvaidya.com",
+      "snippet": "VIEW COMPOSIOPRESS & MEDIAFIND ME ON XGITHUBLINKEDINkaran@composio.dev",
+      "recheck": "found",
+      "use": "published"
+    },
+    {
+      "personId": "sudarshan-kamath-smallest-ai",
+      "founder": "Sudarshan Kamath",
+      "address": "sudarshan@smallest.ai",
+      "url": "https://arxiv.org/html/2604.03279",
+      "host": "arxiv.org",
+      "sourceLabel": "arXiv paper (author block)",
+      "snippet": "Sudarshan Kamath Affiliation: CEO Affiliation: Smallest AI Email: sudarshan@smallest.ai",
+      "recheck": "found",
+      "use": "published"
+    },
+    {
+      "personId": "akshat-mandloi-smallest-ai",
+      "founder": "Akshat Mandloi",
+      "address": "akshat@smallest.ai",
+      "url": "https://arxiv.org/html/2604.03279",
+      "host": "arxiv.org",
+      "sourceLabel": "arXiv paper (author block)",
+      "snippet": "Akshat Mandloi Affiliation: CTO Affiliation: Smallest AI Email: akshat@smallest.ai",
+      "recheck": "found",
+      "use": "published"
+    },
+    {
+      "personId": "prashant-warier-qure-ai",
+      "founder": "Prashant Warier",
+      "address": "prashant@qure.ai",
+      "url": "https://www.vcnewsdaily.com/Qure.ai/venture-funding.php",
+      "host": "vcnewsdaily.com",
+      "sourceLabel": "vcnewsdaily.com listing (source not stated)",
+      "snippet": "Name Prashant Warier Title Co-founder and CEO E-Mail Prashant@qure.ai",
+      "recheck": "found",
+      "use": "corroboration"
+    },
+    {
+      "personId": "deepak-tuli-eka-care",
+      "founder": "Deepak Tuli",
+      "address": "deepak@eka.care",
+      "url": "https://www.issuewire.com/goibibo-ex-cofounders-backed-eka-care-first-healthcare-platform-to-integrate-covid-vaccination-booking-1702744256753950",
+      "host": "issuewire.com",
+      "sourceLabel": "issuewire.com",
+      "snippet": "Contact Information Deepak Tuli Co-founder deepak@eka.care",
+      "recheck": "found",
+      "use": "published"
+    },
+    {
+      "personId": "aravind-sanka-rapido",
+      "founder": "Aravind Sanka",
+      "address": "aravind@rapido.bike",
+      "url": "https://www.indiafilings.com/search/roppen-transportation-services-private-limited-cin-U60231TG2015PTC097115",
+      "host": "indiafilings.com",
+      "sourceLabel": "MCA company filing (via indiafilings.com)",
+      "snippet": "Correspondence or inquiries may be sent to the official email address, aravind@rapido.bike.",
+      "recheck": "found",
+      "use": "published"
+    },
+    {
+      "personId": "rohan-nayak-pocket-fm",
+      "founder": "Rohan Nayak",
+      "address": "rohan@pocketfm.com",
+      "url": "https://www.vcnewsdaily.com/Pocket%20FM/venture-funding.php",
+      "host": "vcnewsdaily.com",
+      "sourceLabel": "vcnewsdaily.com listing (source not stated)",
+      "snippet": "Key Contact Name Rohan Nayak Title CEO E-Mail Rohan@pocketfm.com",
+      "recheck": "found",
+      "use": "corroboration"
+    },
+    {
+      "personId": "prateek-dixit-pocket-fm",
+      "founder": "Prateek Dixit",
+      "address": "prateek@pocketfm.com",
+      "url": "https://play.google.com/store/apps/details?hl=en&id=com.radio.pocketfm",
+      "host": "play.google.com",
+      "sourceLabel": "play.google.com",
+      "snippet": "About the developer Pocket FM Corp prateek@pocketfm.com",
+      "recheck": "found",
+      "use": "published"
+    },
+    {
+      "personId": "mohit-gupta-spinny",
+      "founder": "Mohit Gupta",
+      "address": "mohit@spinny.com",
+      "url": "https://www.companydetails.in/company/spinny-capital-private-limited",
+      "host": "companydetails.in",
+      "sourceLabel": "MCA company filing (via companydetails.in)",
+      "snippet": "The registered Email address of SPINNY CAPITAL PRIVATE LIMITED is mohit@spinny.com",
+      "recheck": "found",
+      "use": "published"
+    },
+    {
+      "personId": "nishant-chandra-newton-school",
+      "founder": "Nishant Chandra",
+      "address": "nishant@newtonschool.co",
+      "url": "https://www.tofler.in/incanus-technologies-private-limited/company/U80100KA2018PTC115606",
+      "host": "tofler.in",
+      "sourceLabel": "MCA company filing (via tofler.in)",
+      "snippet": "The company has two directors - Nishant Chandra and Siddharth Maheshwari .. … Company Email nishant@newtonschool.co",
+      "recheck": "found",
+      "use": "published"
+    },
+    {
+      "personId": "pawan-kumar-chandana-skyroot-aerospace",
+      "founder": "Pawan Kumar Chandana",
+      "address": "pawan@skyroot.in",
+      "url": "https://www.inspace.gov.in/sys_attachment.do?sys_id=9edfb79487451250d66165350cbb3529",
+      "host": "inspace.gov.in",
+      "sourceLabel": "inspace.gov.in",
+      "snippet": "Details of the Key Management … Pawan Kumar Chandana Co-Founder and CEO pawan@skyroot.in",
+      "recheck": "found",
+      "use": "published"
+    },
+    {
+      "personId": "srinath-ravichandran-agnikul-cosmos",
+      "founder": "Srinath Ravichandran",
+      "address": "srinath@agnikul.in",
+      "url": "https://www.inspace.gov.in/sys_attachment.do?sys_id=9edfb79487451250d66165350cbb3529",
+      "host": "inspace.gov.in",
+      "sourceLabel": "inspace.gov.in",
+      "snippet": "Details of the Key Management Srinath Ravichandran Co-Founder & CEO srinath@agnikul.in",
+      "recheck": "found",
+      "use": "published"
+    },
+    {
+      "personId": "moin-spm-agnikul-cosmos",
+      "founder": "Moin SPM",
+      "address": "moin@agnikul.in",
+      "url": "https://www.inspace.gov.in/sys_attachment.do?sys_id=9edfb79487451250d66165350cbb3529",
+      "host": "inspace.gov.in",
+      "sourceLabel": "inspace.gov.in",
+      "snippet": "Business Contact Syed Peer Mohamed Shah Khadri Co-Founder & COO moin@agnikul.in www.agnikul.in",
+      "recheck": "found",
+      "use": "published"
+    },
+    {
+      "personId": "awais-ahmed-pixxel",
+      "founder": "Awais Ahmed",
+      "address": "awais@pixxel.space",
+      "url": "https://geospatialworld.net/geointelligence/2022/pdfs/PIXXEL-HYPERSPECTRAL-SATELLITE-CONSTELLATION-Awais_Ahmed.pdf",
+      "host": "geospatialworld.net",
+      "sourceLabel": "geospatialworld.net",
+      "snippet": "Making satellite imagery actionable by seeing the unseen. … PROPRIETARY AND CONFIDENTIAL awais@pixxel.space",
+      "recheck": "fetch-failed",
+      "use": "unconfirmed"
+    },
+    {
+      "personId": "kshitij-khandelwal-pixxel",
+      "founder": "Kshitij Khandelwal",
+      "address": "kshitij@pixxel.co.in",
+      "url": "https://fcc.report/ELS/pixxel-space-technologies-inc-2/0886-EX-CN-2019",
+      "host": "fcc.report",
+      "sourceLabel": "fcc.report",
+      "snippet": "Signature (Authorized person filing form): Kshitij Khandelwal … Contact Information E-Mail Address: kshitij@pixxel.co.in",
+      "recheck": "fetch-failed",
+      "use": "rejected"
+    },
+    {
+      "personId": "anirudh-sharma-digantara",
+      "founder": "Anirudh Sharma",
+      "address": "anirudh.sharma@digantara.co.in",
+      "url": "https://innospace-masters.de/space-mission-assurance-platform/",
+      "host": "innospace-masters.de",
+      "sourceLabel": "innospace-masters.de",
+      "snippet": "Digantara Anirudh Sharma anirudh.sharma@digantara.co.in digantara.co.in",
+      "recheck": "found",
+      "use": "published"
+    },
+    {
+      "personId": "arun-vinayak-exponent-energy",
+      "founder": "Arun Vinayak",
+      "address": "arun@exponent.energy",
+      "url": "https://www.companydetails.in/company/exponent-energy-private-limited",
+      "host": "companydetails.in",
+      "sourceLabel": "MCA company filing (via companydetails.in)",
+      "snippet": "The registered Email address of EXPONENT ENERGY PRIVATE LIMITED is arun@exponent.energy",
+      "recheck": "found",
+      "use": "published"
+    },
+    {
+      "personId": "saurav-kumar-euler-motors",
+      "founder": "Saurav Kumar",
+      "address": "saurav.kumar@eulermotors.com",
+      "url": "https://www.insiderbiz.in/company/CUBE26-AUTOMOTIVE-RESEARCH-PRIVATE-LIMITED",
+      "host": "insiderbiz.in",
+      "sourceLabel": "MCA company filing (via insiderbiz.in)",
+      "snippet": "Directors of CUBE26 AUTOMOTIVE RESEARCH PRIVATE LIMITED are [...] SAURAV KUMAR [...] Email ID: saurav.kumar@eulermotors.com",
+      "recheck": "found",
+      "use": "published"
+    },
+    {
+      "personId": "nikhil-ramaswamy-cynlr",
+      "founder": "Nikhil Ramaswamy",
+      "address": "nikhil@cynlr.com",
+      "url": "https://luma.com/5zqmpjom",
+      "host": "luma.com",
+      "sourceLabel": "luma.com",
+      "snippet": "Contact for More Info: Nikhil Ramaswamy, Founder - GTM, Sales, Investments nikhil@cynlr.com",
+      "recheck": "found",
+      "use": "published"
+    },
+    {
+      "personId": "mukul-rustagi-classplus",
+      "founder": "Mukul Rustagi",
+      "address": "mukul@classplus.co",
+      "url": "https://stars.substack.com/p/mukul-rastogi-of-classplus",
+      "host": "stars.substack.com",
+      "sourceLabel": "stars.substack.com",
+      "snippet": "Btw, Classplus is hiring, you can find Mukul on LinkedIn and email via mukul@classplus.co",
+      "recheck": "found",
+      "use": "published"
+    },
+    {
+      "personId": "keertay-agarwal-seekho",
+      "founder": "Keertay Agarwal",
+      "address": "keertay@seekhoapp.com",
+      "url": "https://apps.apple.com/ie/app/seekho-short-learning-videos/id6670752585",
+      "host": "apps.apple.com",
+      "sourceLabel": "apps.apple.com",
+      "snippet": "Keyaro Edutech Private Limited has identified itself as a trader for this app [...] Email keertay@seekhoapp.com",
+      "recheck": "found",
+      "use": "published"
+    },
+    {
+      "personId": "abhinav-asthana-postman",
+      "founder": "Abhinav Asthana",
+      "address": "abhinav@postman.com",
+      "url": "https://cases.ra.kroll.com/takeoff/Home-DownloadPDF?id1=MjU3NDE1NA%3D%3D&id2=-1",
+      "host": "cases.ra.kroll.com",
+      "sourceLabel": "cases.ra.kroll.com",
+      "snippet": "Postman [...] Attn: Abhinav Asthana, CEO and co‐founder [...] EMAIL: info@postman.com; abhinav@postman.com",
+      "recheck": "fetch-failed",
+      "use": "unconfirmed"
+    },
+    {
+      "personId": "ritesh-arora-browserstack",
+      "founder": "Ritesh Arora",
+      "address": "ritesh@browserstack.com",
+      "url": "https://www.vcnewsdaily.com/BrowserStack/venture-funding.php",
+      "host": "vcnewsdaily.com",
+      "sourceLabel": "vcnewsdaily.com listing (source not stated)",
+      "snippet": "Key Contact Name Ritesh Arora Title CEO & Founder E-Mail ritesh@browserstack.com",
+      "recheck": "found",
+      "use": "corroboration"
+    },
+    {
+      "personId": "nakul-aggarwal-browserstack",
+      "founder": "Nakul Aggarwal",
+      "address": "nakul@browserstack.com",
+      "url": "https://www.browserstack.com/privacy-8-jan-2020",
+      "host": "browserstack.com",
+      "sourceLabel": "BrowserStack's own site",
+      "snippet": "Our European Union representative for purpose of this Privacy Policy is: Nakul Aggarwal BrowserStack Limited [...] nakul@browserstack.com",
+      "recheck": "found",
+      "use": "published"
+    },
+    {
+      "personId": "tanmai-gopal-hasura",
+      "founder": "Tanmai Gopal",
+      "address": "tanmai@hasura.io",
+      "url": "https://www.slideshare.net/slideshow/hasura-20-webinar/243902146",
+      "host": "slideshare.net",
+      "sourceLabel": "slideshare.net",
+      "snippet": "Get In Touch [...] Hasura Discord: hasura.io/discord - Email: tanmai@hasura.io - Twitter: twitter.com/tanmaigo",
+      "recheck": "found",
+      "use": "published"
+    },
+    {
+      "personId": "rajoshi-ghosh-hasura",
+      "founder": "Rajoshi Ghosh",
+      "address": "rajoshi@hasura.io",
+      "url": "https://www.businesswire.com/news/home/20200226005289/en/Hasura-Announces-%249.9M-in-Series-A-Funding-to-Accelerate-Product-Data-Delivery-Using-GraphQL",
+      "host": "businesswire.com",
+      "sourceLabel": "businesswire.com",
+      "snippet": "Hasura Announces $9.9M in Series A Funding [...] Contacts Rajoshi Ghosh rajoshi@hasura.io",
+      "recheck": "fetch-failed",
+      "use": "unconfirmed"
+    },
+    {
+      "personId": "abhishek-nayak-appsmith",
+      "founder": "Abhishek Nayak",
+      "address": "abhishek@appsmith.com",
+      "url": "https://themodernmanager.transistor.fm/243",
+      "host": "themodernmanager.transistor.fm",
+      "sourceLabel": "themodernmanager.transistor.fm",
+      "snippet": "KEEP UP WITH ABHISHEK Website: Appsmith.com Twitter: twitter.com/arey_abhishek LinkedIn: linkedin.com/in/abhisheknayak/ Email: abhishek@appsmith.com",
+      "recheck": "found",
+      "use": "published"
+    },
+    {
+      "personId": "arpit-mohan-appsmith",
+      "founder": "Arpit Mohan",
+      "address": "arpit@appsmith.com",
+      "url": "https://www.appsmith.com/blog/is-it-worth-joining-an-early-stage-startup",
+      "host": "appsmith.com",
+      "sourceLabel": "Appsmith's own site",
+      "snippet": "Happy to answer any other questions that you may have around early-stage startups. You can reach me at arpit@appsmith.com",
+      "recheck": "found",
+      "use": "published"
+    },
+    {
+      "personId": "nikhil-nandagopal-appsmith",
+      "founder": "Nikhil Nandagopal",
+      "address": "nikhil@appsmith.com",
+      "url": "https://www.buzzsprout.com/190346/episode_players/12386392-243-nikhil-nandagopal-cares-deeply-about-the-problems-we-solve?client_source=large_player&referrer=https%3A%2F%2Fwww.buzzsprout.com%2F190346.js%3Fartist%3D",
+      "host": "buzzsprout.com",
+      "sourceLabel": "buzzsprout.com",
+      "snippet": "#243 Nikhil Nandagopal cares deeply about the problems we solve [...] Here are the links from the show [...] nikhil@appsmith.com",
+      "recheck": "found",
+      "use": "published"
+    },
+    {
+      "personId": "navaneeth-padanna-kalathil-tooljet",
+      "founder": "Navaneeth Padanna Kalathil",
+      "address": "navaneeth@tooljet.com",
+      "url": "https://blog.tooljet.com/building-a-github-contributor-leaderboard-using-tooljet/",
+      "host": "blog.tooljet.com",
+      "sourceLabel": "ToolJet's own site",
+      "snippet": "Navaneeth Padanna Kalathil [...] Feel free to write to navaneeth@tooljet.com if you need any help.",
+      "recheck": "found",
+      "use": "published"
+    },
+    {
+      "personId": "pranay-prateek-signoz",
+      "founder": "Pranay Prateek",
+      "address": "pranay@signoz.io",
+      "url": "https://signoz.io/blog/why-are-we-building-signoz/",
+      "host": "signoz.io",
+      "sourceLabel": "SigNoz's own site",
+      "snippet": "Please share them by commenting below or writing to me at pranay@signoz.io",
+      "recheck": "found",
+      "use": "published"
+    },
+    {
+      "personId": "ankit-nayan-signoz",
+      "founder": "Ankit Nayan",
+      "address": "ankit@signoz.io",
+      "url": "https://signoz.io/legal/privacy/",
+      "host": "signoz.io",
+      "sourceLabel": "SigNoz's own site",
+      "snippet": "To ask questions or comment about this Privacy Policy ... contact us at: 1. Privacy Officer: Ankit Nayan 2. Email: ankit@signoz.io",
+      "recheck": "found",
+      "use": "published"
+    },
+    {
+      "personId": "vamsi-kurama-plane",
+      "founder": "Vamsi Kurama",
+      "address": "vamsi@plane.so",
+      "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.plane.so",
+      "host": "play.google.com",
+      "sourceLabel": "play.google.com",
+      "snippet": "Support email support@plane.so About the developer Plane Software, Inc. vamsi@plane.so",
+      "recheck": "found",
+      "use": "published"
+    },
+    {
+      "personId": "prukalpa-sankar-atlan",
+      "founder": "Prukalpa Sankar",
+      "address": "p@atlan.com",
+      "url": "https://prukalpa.com/",
+      "host": "prukalpa.com",
+      "sourceLabel": "prukalpa.com",
+      "snippet": "I'm the co-founder and co-CEO of Atlan ... Connect @prukalpa LinkedIn Substack p@atlan.com",
+      "recheck": "found",
+      "use": "published"
+    },
+    {
+      "personId": "srikrishnan-ganesan-rocketlane",
+      "founder": "Srikrishnan Ganesan",
+      "address": "sri@rocketlane.com",
+      "url": "https://www.prnewswire.com/news-releases/rocketlane-introduces-subscriptions-feature-to-revolutionize-management-of-recurring-client-projects-302063196.html",
+      "host": "prnewswire.com",
+      "sourceLabel": "prnewswire.com",
+      "snippet": "...and make informed decisions with confidence\", says Srikrishnan Ganesan (sri@rocketlane.com), CEO of Rocketlane.",
+      "recheck": "absent",
+      "use": "unconfirmed"
+    },
+    {
+      "personId": "deepak-bala-rocketlane",
+      "founder": "Deepak Bala",
+      "address": "deepak@rocketlane.com",
+      "url": "https://www.ssn.edu.in/wp-content/uploads/2025/03/5.4.1_Alumni-Contribution-List.pdf",
+      "host": "ssn.edu.in",
+      "sourceLabel": "ssn.edu.in",
+      "snippet": "Name Email Graduation Year ... Deepak Bala deepak@rocketlane.com 2005 ... B.E/B.Tech Electrical and Electronics Engineering",
+      "recheck": "found",
+      "use": "published"
+    },
+    {
+      "personId": "harshil-mathur-razorpay",
+      "founder": "Harshil Mathur",
+      "address": "harshil@razorpay.com",
+      "url": "https://ttabvue.uspto.gov/ttabvue/v?pnam=Razorpay+Inc.++",
+      "host": "ttabvue.uspto.gov",
+      "sourceLabel": "ttabvue.uspto.gov",
+      "snippet": "Defendant | Name: Razorpay Inc. | Correspondence: ... Palo Alto, CA 94306-1719 ..., harshil@razorpay.com | Mark: RAZORPAY",
+      "recheck": "found",
+      "use": "published"
+    },
+    {
+      "personId": "shashank-kumar-razorpay",
+      "founder": "Shashank Kumar",
+      "address": "shashank@razorpay.com",
+      "url": "https://shashankkr.com",
+      "host": "shashankkr.com",
+      "sourceLabel": "shashankkr.com",
+      "snippet": "Hi, this is Shashank here, Founder & Managing Director at Razorpay. ... Other places to find me - Twitter, Linkedin, Email (shashank@razorpay.com)",
+      "recheck": "found",
+      "use": "published"
+    },
+    {
+      "personId": "nithin-kamath-zerodha",
+      "founder": "Nithin Kamath",
+      "address": "nithin@zerodha.com",
+      "url": "https://tradingqna.com/t/tradingview-charting-version/132717?page=4",
+      "host": "tradingqna.com",
+      "sourceLabel": "tradingqna.com",
+      "snippet": "nithin May 10, 2023, 2:53pm 64 The easiest email to guess nithin@zerodha.com or even ceo@zerodha.com",
+      "recheck": "absent",
+      "use": "unconfirmed"
+    },
+    {
+      "personId": "nithin-kamath-zerodha",
+      "founder": "Nithin Kamath",
+      "address": "nithin.k@zerodha.com",
+      "url": "https://zerodha.com/contact/",
+      "host": "zerodha.com",
+      "sourceLabel": "Zerodha's own site",
+      "snippet": "Key management personnel details Zerodha Broking Limited ... Nithin Kamath | Managing Director | ... | nithin.k@zerodha.com",
+      "recheck": "absent",
+      "use": "unconfirmed"
+    },
+    {
+      "personId": "nikhil-kamath-zerodha",
+      "founder": "Nikhil Kamath",
+      "address": "nikhil.k@zerodha.com",
+      "url": "https://zerodha.com/contact/",
+      "host": "zerodha.com",
+      "sourceLabel": "Zerodha's own site",
+      "snippet": "Key management personnel details Zerodha Broking Limited ... Nikhil Kamath | Chief Financial Officer | ... | nikhil.k@zerodha.com",
+      "recheck": "absent",
+      "use": "unconfirmed"
+    },
+    {
+      "personId": "sheetal-lalwani-juspay",
+      "founder": "Sheetal Lalwani",
+      "address": "sheetaloffice@juspay.in",
+      "url": "https://juspay.io/privacy-policy",
+      "host": "juspay.io",
+      "sourceLabel": "juspay.io",
+      "snippet": "JUSPAY MENA - DIFC ... Appointed Data Protection Officer : Sheetal Lalwani DPO Email address: sheetaloffice@juspay.in",
+      "recheck": "found",
+      "use": "published"
+    }
+  ],
+  "formatEvidence": [
+    {
+      "domain": "smallest.ai",
+      "address": "ranjith@smallest.ai",
+      "personName": "Ranjith M S",
+      "patterns": [
+        "first"
+      ],
+      "url": "https://arxiv.org/html/2604.03279",
+      "host": "arxiv.org",
+      "recheck": "found",
+      "used": true
+    },
+    {
+      "domain": "smallest.ai",
+      "address": "apoorv.singh@smallest.ai",
+      "personName": "Apoorv Singh",
+      "patterns": [
+        "first.last"
+      ],
+      "url": "https://arxiv.org/html/2608.00011",
+      "host": "arxiv.org",
+      "recheck": "found",
+      "used": true
+    },
+    {
+      "domain": "atomicwork.com",
+      "address": "sai@atomicwork.com",
+      "personName": "Sairam Krishnan",
+      "patterns": [],
+      "url": "https://www.globenewswire.com/news-release/2025/01/28/3016541/0/en/atomicwork-secures-25m-in-series-a-funding-to-transform-enterprise-it-with-agentic-ai.html",
+      "host": "globenewswire.com",
+      "recheck": "no-pattern",
+      "used": false
+    },
+    {
+      "domain": "neysa.ai",
+      "address": "sachin.nambiar@neysa.ai",
+      "personName": "Sachin Nambiar",
+      "patterns": [
+        "first.last"
+      ],
+      "url": "https://neysa.ai/press-release/neysa-raises-20-million-in-seed-funding-to-accelerate-generative-ai-adoption-for-enterprises/",
+      "host": "neysa.ai",
+      "recheck": "found",
+      "used": true
+    },
+    {
+      "domain": "kukufm.com",
+      "address": "lcbisu@kukufm.com",
+      "personName": "Lal Chand Bisu",
+      "patterns": [],
+      "url": "https://ewsdata.rightsindevelopment.org/projects/47954-kuku-fm/",
+      "host": "ewsdata.rightsindevelopment.org",
+      "recheck": "no-pattern",
+      "used": false
+    },
+    {
+      "domain": "scaler.com",
+      "address": "pankaj.jha@scaler.com",
+      "personName": "Pankaj Jha",
+      "patterns": [
+        "first.last"
+      ],
+      "url": "https://fp.scaler.com/terms",
+      "host": "fp.scaler.com",
+      "recheck": "found",
+      "used": true
+    },
+    {
+      "domain": "scaler.com",
+      "address": "saurabh@scaler.com",
+      "personName": "Saurabh Saxena",
+      "patterns": [
+        "first"
+      ],
+      "url": "https://www.interviewbit.com/pages/terms/",
+      "host": "interviewbit.com",
+      "recheck": "found",
+      "used": true
+    },
+    {
+      "domain": "interviewbit.com",
+      "address": "abhimanyu@interviewbit.com",
+      "personName": "Abhimanyu Saxena",
+      "patterns": [
+        "first"
+      ],
+      "url": "https://www.indiafilings.com/search/interviewbit-technologies-private-limited-cin-U80902PN2019PTC183880",
+      "host": "indiafilings.com",
+      "recheck": "found",
+      "used": true
+    },
+    {
+      "domain": "skyroot.in",
+      "address": "sireesh@skyroot.in",
+      "personName": "Sireesh Pallikonda",
+      "patterns": [
+        "first"
+      ],
+      "url": "https://www.inspace.gov.in/sys_attachment.do?sys_id=9edfb79487451250d66165350cbb3529",
+      "host": "inspace.gov.in",
+      "recheck": "found",
+      "used": true
+    },
+    {
+      "domain": "pixxel.co.in",
+      "address": "awais@pixxel.co.in",
+      "personName": "Awais Ahmed",
+      "patterns": [
+        "first"
+      ],
+      "url": "https://www.inspace.gov.in/sys_attachment.do?sys_id=48f6bc5087f8de50d66165350cbb353e&sysparm_viewer_id=792313e387e1b550de76a8660cbb357e&sysparm_viewer_table=kb_knowledge",
+      "host": "inspace.gov.in",
+      "recheck": "found",
+      "used": true
+    },
+    {
+      "domain": "cynlr.com",
+      "address": "kaushik.badrinath@cynlr.com",
+      "personName": "Kaushik K B",
+      "patterns": [],
+      "url": "https://howtorobot.com/brand/19",
+      "host": "howtorobot.com",
+      "recheck": "no-pattern",
+      "used": false
+    },
+    {
+      "domain": "zerodha.com",
+      "address": "pankthi.jain@zerodha.com",
+      "personName": "Pankathi H Jain",
+      "patterns": [],
+      "url": "https://enit.nseindia.com/MemDirWeb/brokerDetailPage_Beta?h_MemType=members&memID=2516&memName=ZERODHA+BROKING+LIMITED",
+      "host": "enit.nseindia.com",
+      "recheck": "no-pattern",
+      "used": false
+    },
+    {
+      "domain": "zerodha.com",
+      "address": "pankathi.h@zerodha.com",
+      "personName": "Pankathi H Jain",
+      "patterns": [],
+      "url": "https://zerodha.com/contact/",
+      "host": "zerodha.com",
+      "recheck": "no-pattern",
+      "used": false
+    },
+    {
+      "domain": "zerodha.com",
+      "address": "seema.p@zerodha.com",
+      "personName": "Seema Patil",
+      "patterns": [],
+      "url": "https://zerodha.com/contact/",
+      "host": "zerodha.com",
+      "recheck": "no-pattern",
+      "used": false
+    },
+    {
+      "domain": "zerodha.com",
+      "address": "karthik_r@zerodha.com",
+      "personName": "Karthik Rangappa",
+      "patterns": [],
+      "url": "https://zerodha.com/contact/",
+      "host": "zerodha.com",
+      "recheck": "no-pattern",
+      "used": false
+    },
+    {
+      "domain": "zerodha.com",
+      "address": "venu.ks@zerodha.com",
+      "personName": "Venu Madhav K S",
+      "patterns": [],
+      "url": "https://zerodha.com/contact/",
+      "host": "zerodha.com",
+      "recheck": "no-pattern",
+      "used": false
+    },
+    {
+      "domain": "zerodha.com",
+      "address": "shravan.k@zerodha.com",
+      "personName": "Shravan B K",
+      "patterns": [],
+      "url": "https://zerodha.com/contact/",
+      "host": "zerodha.com",
+      "recheck": "no-pattern",
+      "used": false
+    },
+    {
+      "domain": "zerodha.com",
+      "address": "roopa.k@zerodha.com",
+      "personName": "Roopa K V",
+      "patterns": [],
+      "url": "https://zerodha.com/contact/",
+      "host": "zerodha.com",
+      "recheck": "no-pattern",
+      "used": false
+    },
+    {
+      "domain": "zerodha.com",
+      "address": "shikha.s@zerodha.com",
+      "personName": "Shikha Singh",
+      "patterns": [],
+      "url": "https://zerodha.com/contact/",
+      "host": "zerodha.com",
+      "recheck": "no-pattern",
+      "used": false
+    },
+    {
+      "domain": "juspay.in",
+      "address": "parthiban.duraisamy@juspay.in",
+      "personName": "Parthiban Duraisamy",
+      "patterns": [
+        "first.last"
+      ],
+      "url": "https://juspay.io/privacy-policy",
+      "host": "juspay.io",
+      "recheck": "found",
+      "used": true
+    }
+  ],
+  "counts": {
+    "reported": 44,
+    "published": 33,
+    "corroboration": 3,
+    "unconfirmed": 7,
+    "rejected": 1
+  }
+}

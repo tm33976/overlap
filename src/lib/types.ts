@@ -58,6 +58,7 @@ export type EmailIntel = {
   patternBasis: "published" | "named" | "shape" | null;
   patternSupport: number;
   evidence: { masked: string; patterns: PatternId[]; page: string }[];
+  formatSources?: { label: string; url: string | null }[];
   roleAddresses: { email: string; page: string }[];
   pagesChecked: number;
   robotsBlocked: number;
@@ -93,6 +94,16 @@ export type Company = {
   sources: Source[];
 };
 
+export type EmailMethod = { id: string; label: string; detail: string; found: number; checked: number; unit: string };
+
+export type EmailFunnel = {
+  founders: number;
+  candidates: number;
+  best: Record<CandidateStatus, number>;
+  methods: EmailMethod[];
+  smtp: { ran: boolean; checked: number; accepted: number; rejected: number; catchAllDomains: number; note: string };
+};
+
 export type Database = {
   version: string;
   generatedAt: string;
@@ -111,6 +122,7 @@ export type Database = {
     providers: Record<string, number>;
     patternsFound: number;
     githubOrgs: number;
+    email?: EmailFunnel;
   };
   emailStats: {
     priors: Record<PatternId, number>;
