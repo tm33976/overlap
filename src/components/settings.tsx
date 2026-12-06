@@ -7,6 +7,7 @@ import { useStore } from "@/lib/store";
 import type { AiEngine } from "@/lib/types";
 import { toast } from "@/lib/use-data";
 import { PageHeader } from "./app-shell";
+import { ConfirmDialog } from "./confirm-dialog";
 import { Badge, Button, Field, Input, Textarea, cn } from "./ui";
 
 const ENGINES: { id: AiEngine; title: string; body: string; icon: typeof Cpu }[] = [
@@ -25,6 +26,7 @@ export function SettingsView() {
   const [loading, setLoading] = useState(false);
   const [gpu, setGpu] = useState<string | null>(null);
   const [ollamaState, setOllamaState] = useState<string | null>(null);
+  const [confirmReset, setConfirmReset] = useState(false);
 
   const loadModel = async () => {
     const status = await webgpuStatus();
@@ -168,18 +170,33 @@ export function SettingsView() {
               size="sm"
               variant="danger"
               icon={<Trash2 className="size-3.5" />}
-              onClick={() => {
-                if (window.confirm("Delete your profile, drafts and pipeline from this browser?")) {
-                  resetAll();
-                  toast("Everything was deleted from this browser.", "success");
-                }
-              }}
+              onClick={() => setConfirmReset(true)}
             >
               Delete everything
             </Button>
             <input ref={fileRef} type="file" accept="application/json" className="sr-only" onChange={(e) => void importData(e.target.files?.[0])} aria-label="Import data" />
           </div>
         </section>
+
+        <ConfirmDialog
+          open={confirmReset}
+          tone="danger"
+          title="Delete everything?"
+          confirmLabel="Delete everything"
+          secondaryAction={
+            <Button size="sm" variant="ghost" icon={<Download className="size-3.5" />} onClick={exportData}>
+              Export a backup first
+            </Button>
+          }
+          onCancel={() => setConfirmReset(false)}
+          onConfirm={() => {
+            resetAll();
+            setConfirmReset(false);
+            toast("Everything was deleted from this browser.", "success");
+          }}
+        >
+          This removes your profile, drafts and outreach pipeline from this browser. It can&apos;t be undone, and nothing is stored anywhere else.
+        </ConfirmDialog>
       </div>
     </div>
   );

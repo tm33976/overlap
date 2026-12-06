@@ -12,9 +12,12 @@ import { useStore } from "@/lib/store";
 import type { Company, Draft, Length, Person, Tone } from "@/lib/types";
 import { toast, useLookup, useMatches } from "@/lib/use-data";
 import { PageHeader } from "./app-shell";
+import { ConfirmDialog } from "./confirm-dialog";
 import { Avatar, Badge, Button, EmailStatus, EmptyState, Input, Segmented, SourceLink, Textarea, cn } from "./ui";
 
 const STATUS_TONE = { draft: "neutral", approved: "brand", sent: "green" } as const;
+
+type RegenPatch = { tone?: Tone; length?: Length; variant?: number };
 
 export function DraftsView() {
   const { people, companies } = useLookup();
@@ -153,18 +156,23 @@ function Editor({ draft, person, company }: { draft: Draft; person: Person; comp
   const [sending, setSending] = useState(false);
   const [aiBusy, setAiBusy] = useState(false);
   const [suggestion, setSuggestion] = useState<{ subject: string; body: string; issues: TruthIssue[] } | null>(null);
+  const [pendingRegen, setPendingRegen] = useState<RegenPatch | null>(null);
   const [inbox, setInbox] = useState(settings.testInbox);
 
   const to = draft.to ?? person.email.best?.address ?? "";
   const issues = useMemo(() => truthCheck(`${draft.subject}\n${draft.body}`, profile, person, company), [draft.subject, draft.body, profile, person, company]);
   const words = draft.body.split(/\s+/).filter(Boolean).length;
 
-  const regenerate = (patch: { tone?: Tone; length?: Length; variant?: number }) => {
+  const applyRegenerate = (patch: RegenPatch) => {
     if (!match) return;
-    if (draft.edited && !window.confirm("You've edited this draft. Replace it with a fresh version?")) return;
     const next = makeDraft({ profile, person, company, match, tone: patch.tone ?? draft.tone, length: patch.length ?? draft.length, variant: patch.variant ?? draft.variant, signature: settings.signature, now: Date.now() });
     saveDraft({ ...next, createdAt: draft.createdAt, to: draft.to, status: draft.status === "sent" ? "sent" : "draft" });
     setSuggestion(null);
+  };
+
+  const regenerate = (patch: RegenPatch) => {
+    if (draft.edited) setPendingRegen(patch);
+    else applyRegenerate(patch);
   };
 
   const edit = (patch: Partial<Draft>) => patchDraft(person.id, { ...patch, edited: true, updatedAt: Date.now(), status: draft.status === "approved" ? "draft" : draft.status });
@@ -388,6 +396,20 @@ function Editor({ draft, person, company }: { draft: Draft; person: Person; comp
           <Inbox className="mt-0.5 size-3.5 shrink-0" /> Written by {draft.engine === "rules" ? "the rule-based composer" : draft.engine === "webllm" ? "an on-device open-source model" : "a local open-source model"}; nothing here was sent to a paid API.
         </p>
       </aside>
+
+      <ConfirmDialog
+        open={pendingRegen !== null}
+        title="Replace your edits?"
+        confirmLabel="Replace draft"
+        cancelLabel="Keep my edits"
+        onCancel={() => setPendingRegen(null)}
+        onConfirm={() => {
+          if (pendingRegen) applyRegenerate(pendingRegen);
+          setPendingRegen(null);
+        }}
+      >
+        You&apos;ve edited this draft. Changing the tone, length or wording writes a fresh version from your facts and replaces your changes.
+      </ConfirmDialog>
     </div>
   );
 }

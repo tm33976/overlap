@@ -8,7 +8,7 @@ import { cn } from "./ui-static";
 export { cn };
 
 type ButtonProps = ButtonHTMLAttributes<HTMLButtonElement> & {
-  variant?: "primary" | "secondary" | "ghost" | "subtle" | "danger";
+  variant?: "primary" | "secondary" | "ghost" | "subtle" | "danger" | "destructive";
   size?: "sm" | "md" | "lg";
   loading?: boolean;
   icon?: ReactNode;
@@ -29,6 +29,7 @@ export function Button({ variant = "secondary", size = "md", loading, icon, clas
         variant === "ghost" && "text-slate-600 hover:bg-slate-100 hover:text-ink",
         variant === "subtle" && "bg-brand-50 text-brand-700 hover:bg-brand-100",
         variant === "danger" && "border border-rose-200 bg-white text-rose-600 hover:bg-rose-50",
+        variant === "destructive" && "bg-rose-600 text-white shadow-[0_1px_2px_rgb(225_29_72_/_0.4),inset_0_1px_0_rgb(255_255_255_/_0.15)] hover:bg-rose-700",
         className,
       )}
     >
