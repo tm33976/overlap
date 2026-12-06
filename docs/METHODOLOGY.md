@@ -191,7 +191,9 @@ Offline pipeline (Node 24 scripts, cached HTTP)
 - **Rules first** keeps every email truthful, instant and free.
 - The email-pattern and normalisation modules are **plain TypeScript, shared by the app and the pipeline.** Node 24 runs them directly, so the website and the scripts can never disagree.
 
-Tests cover the parser (including a small-caps PDF regression), the ranking and the composer. A GitHub Actions workflow runs lint, the tests and a production build on every push.
+Tests cover the parser (including a small-caps PDF regression and degrees that look like web addresses), the ranking, the composer, and the email-evidence rules. Two of them generate every tone, length and wording variant for the top founders and require each email to pass the truth check, use correct articles, and never describe a graduate's finished internship as a current job. `scripts/check-db.mjs` checks the shipped database: every fact sourced, every confirmed address with a proof link, no address claimed by two founders. A GitHub Actions workflow runs lint, the tests and a production build on every push.
+
+**End-to-end test before submission.** I ran the live site as a new user with a generated PDF CV for a test persona, Rohan Verma (an IIT Roorkee 2026 graduate who interned at Microsoft and Hasura). I uploaded it, corrected the fact sheet, ranked and filtered founders, opened profiles, ran the live DNS check, drafted, edited and regenerated emails, approved them and test-sent to the Ethereal sandbox. I then checked the captured message (sent only to the test inbox, with the "written for" banner) and moved the founder through the tracker. That pass found and fixed six bugs: "B.Tech" read as a website, ".js" framework names read as JavaScript, a finished internship written as a current job, "a alum", a "Distributed …" project read as a verb, and a "bump" follow-up offered after the founder had replied.
 
 ## 7. Costs
 
